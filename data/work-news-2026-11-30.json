@@ -1,0 +1,225 @@
+{
+  "date": "2026-11-30",
+  "sub": "月",
+  "cat": "work",
+  "articles": [
+    {
+      "rank": 1,
+      "field": "econ",
+      "sec": "市場",
+      "badges": ["us"],
+      "title": "米株は11月27日の短縮取引で反発　S&P500が1.6%高、ナスダックは2.3%高",
+      "summary": "感謝祭翌日のブラックフライデーの半日取引で、S&P500種が1.6%高、ナスダック総合が2.3%高と反発。ダウ平均は1.2%高の50,774.94で引けた。AI関連株の持ち直しが相場を押し上げたが、11月は月間ではなお下落。",
+      "insight": "11月25日の急落（ダウ一時1,105ドル安）からの戻りが続いた形で、月末の持ち高調整が効いた可能性。",
+      "meta": ["11月27日終値（短縮取引）", "ダウ 50,774.94"],
+      "source": "The Company Chronicle",
+      "sourceUrl": "https://thecompanychronicle.com/story/stocks-close-sp500-up-1-6-percent-nasdaq-up-2-3-percent-vix-24-half-day-november-27-2026"
+    },
+    {
+      "rank": 2,
+      "field": "econ",
+      "sec": "市場",
+      "badges": ["jp"],
+      "title": "日経平均は11月27日に1,211円高と大幅続伸　5万8,700円台を回復、週間では4%高",
+      "summary": "東京市場は11月27日、日経平均が前日比1,211円高と大幅続伸し5万8,700円台を回復。AI・半導体株と金融株に買いが入った。週間では約4%高となり、約7カ月ぶりの安値圏から反発した。",
+      "meta": ["11月27日終値", "週間 約4%高"],
+      "source": "Media-IR",
+      "sourceUrl": "https://www.media-ir.com/news/?p=189674"
+    },
+    {
+      "rank": 3,
+      "field": "econ",
+      "sec": "中央銀行",
+      "badges": ["us"],
+      "title": "12月FOMCの「利上げ」織り込みが97.5%に　1月以降は不透明との見方",
+      "summary": "市場は12月のFOMCでの利上げをほぼ完全に織り込み、織り込み度は97.5%に達したと報じられた。一方で1月以降の道筋は不透明との指摘が続く。金は11月26日に3,569ドル近辺で停滞した後、27日は3,672ドル水準へ戻した。",
+      "insight": "利上げ観測が続く局面でAI関連株が反発しており、金利と株の綱引きが12月相場の軸になる。",
+      "meta": ["12月利上げ織り込み 97.5%", "金 約$3,672（11/27）"],
+      "source": "FinScans / Investing.com",
+      "sourceUrl": "https://finscans.com/news/2026/11/26/gold-stagnates-at-3569-as-fed-rate-hike-odds-hit-975-for"
+    },
+    {
+      "rank": 4,
+      "field": "AI",
+      "sec": "規制・ガバナンス",
+      "badges": ["us"],
+      "title": "米国の新チップ規則、Nvidia製品の販売だけでなくAIデータセンター向け融資にも波及",
+      "summary": "米国の新しい半導体規則の影響が、Nvidia製チップの輸出可否にとどまらず、AIデータセンター向けの融資にも及び始めたと報じられた。資金調達側が規制リスクを織り込むことで、案件の組成や条件に影響が出ている。",
+      "insight": "AIインフラの制約がチップ供給から資金供給へ広がれば、投資計画の後ろ倒しが設備・部品調達にも波及しうる。",
+      "meta": ["11月26日報道"],
+      "source": "24/7 Wall St.",
+      "sourceUrl": "https://247wallst.com/investing/2026/11/26/new-u-s-chip-rule-is-now-hitting-ai-data-center-loans-not-just-nvidia-chips/"
+    },
+    {
+      "rank": 5,
+      "field": "AI",
+      "sec": "企業・産業動向",
+      "badges": ["us"],
+      "title": "NvidiaのBlackwellチップ、中国のデータセンターで使用が判明と報道",
+      "summary": "Nvidiaの先進AIチップ「Blackwell」が、中国国内のデータセンターで稼働していることが判明したと報じられた。輸出規制対象の先進チップがどの経路で持ち込まれたかが焦点となる。詳細な数量・経路は(要確認)。",
+      "meta": ["11月27日報道"],
+      "source": "Bloomberg",
+      "sourceUrl": "https://bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang"
+    },
+    {
+      "rank": 6,
+      "field": "india",
+      "sec": "市場",
+      "badges": [],
+      "title": "センセックスが11月27日に989ポイント安の83,339.26　ニフティは25,607、4週続伸が途切れる",
+      "summary": "インド株は11月27日、センセックスが989ポイント安の83,339.26、ニフティ50は25,607で終了。IT・金融株の下落が主導し、4週続いた上昇が途切れた。原油高（ブレントが98ドル接近）と利益確定売りが重なった。シュリラム・ファイナンスが値下がり率上位。",
+      "meta": ["11月27日終値", "センセックス -1.17%"],
+      "source": "Business Today",
+      "sourceUrl": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-plunges-989-pts-nifty-ends-at-25607-what-fridays-market-fall-reflects-569980-2026-11-27",
+      "followup": {
+        "since": "2026-11-27",
+        "whatsNew": "前回掲載の11月26日の上昇（390ポイント高・ニフティ25,885）から反落し、IT主導の上昇局面が終わった。"
+      }
+    },
+    {
+      "rank": 7,
+      "field": "ad",
+      "sec": "事故・当局対応",
+      "badges": ["us"],
+      "title": "Waymo、リコールを2件届出　閉鎖された高速車線と警察の手信号への対応で、修正ソフトは未完成",
+      "summary": "Waymoがロボタクシーに関するリコールを2件届け出たと報じられた。対象は閉鎖された高速道路車線への進入と、警察官の手信号への対応に関する挙動。閉鎖車線に関する修正ソフトウェアはまだ用意できていないとされる。対象台数の内訳は(要確認)。",
+      "insight": "ソフト修正が間に合わないままリコールを届け出る形で、L4運行の是正プロセスが従来の部品リコールと異質であることが改めて示された。",
+      "meta": ["リコール2件", "閉鎖車線の修正ソフト未完成"],
+      "source": "TeslAnt",
+      "sourceUrl": "https://teslant.com/en/news/waymo-two-recalls-closed-freeway-lanes-police-hand-signals-2026-11",
+      "followup": {
+        "since": "2026-11-27",
+        "whatsNew": "前回掲載の「高速車線関連で4,488台リコール」が2件の届出だったことと、修正ソフトが未完成である点が新たに判明。"
+      }
+    },
+    {
+      "rank": 8,
+      "field": "auto",
+      "sec": "新車・EV",
+      "badges": ["us", "jp"],
+      "title": "トヨタ、初のレンジエクステンダーEV（EREV）を公開へ　ハイランダー系の外観と報道",
+      "summary": "トヨタが同社初のEREV（レンジエクステンダーEV）を公開する見通しと報じられた。外観はハイランダーに近いとされる。北米ではEREVの投入計画が各社で増えており、BEV一本足を避ける中間解として位置づけられる。スペック・投入時期は(要確認)。",
+      "insight": "日系がEREVに踏み込めば、発電用エンジン・大容量インバータ・熱マネなど部品構成が従来HEVと別系統になり、サプライヤー側の開発配分に影響する。",
+      "meta": ["11月25日報道"],
+      "source": "Electrek",
+      "sourceUrl": "https://electrek.co/2026/11/25/toyota-reveal-first-erev-looks-like-highlander"
+    },
+    {
+      "rank": 9,
+      "field": "india",
+      "sec": "マクロ・中央銀行",
+      "badges": [],
+      "title": "インドは週明けからRBI金融政策とGDP統計が焦点　原油高も重荷",
+      "summary": "今週のインド市場はRBIの金融政策決定とGDP統計、FII（海外機関投資家）の動向が主要な材料になるとされる。4週続伸が途切れた直後で、原油高が相場の重荷との指摘。政策金利の方向性は(要確認)。",
+      "meta": ["RBI政策・GDP統計が焦点"],
+      "source": "Business Today",
+      "sourceUrl": "https://www.businesstoday.in/markets/stocks/story/markets-next-week-sensex-nifty-snap-four-week-winning-run-crude-oil-rbi-policy-gdp-data-in-focus-570115-2026-11-29"
+    },
+    {
+      "rank": 10,
+      "field": "AI",
+      "sec": "企業・産業動向",
+      "badges": ["us"],
+      "title": "アマゾン、AIスタートアップDecartの技術を取得と報道　規模は約75億ドルとされる",
+      "summary": "アマゾンがAIスタートアップDecartの技術を取得することで合意したと報じられた。取引規模は約75億ドルとされるが、金額・取得範囲はいずれも(要確認)。生成系のリアルタイム処理技術を自社インフラに取り込む動きとみられる。",
+      "meta": ["報道ベース 約$7.5B（要確認）"],
+      "source": "Latin Times",
+      "sourceUrl": "https://www.latintimes.com/amazon-decart-ai-startup-acquisition-nvidia-601901"
+    },
+    {
+      "rank": 11,
+      "field": "ad",
+      "sec": "規制・市場",
+      "badges": [],
+      "title": "欧州のロボタクシー、普及はなお「低速車線」に足止め",
+      "summary": "欧州ではロボタクシーの実用展開が米中に比べて大きく遅れているとの分析が出た。認可制度の分断と都市ごとの運用ルールが障壁とされ、米中勢が商用運行を広げる一方で欧州は実証段階にとどまる構図。",
+      "insight": "欧州向けはL2+/L3のADAS強化が当面の主戦場で、センサ・ECUの要求仕様も米中案件と分けて見る必要がある。",
+      "meta": ["11月29日掲載"],
+      "source": "Forbes",
+      "sourceUrl": "https://www.forbes.com/sites/neilwinton/2026/11/29/robotaxis-in-europe-stranded-in-the-slow-lane-for-now/"
+    },
+    {
+      "rank": 12,
+      "field": "ad",
+      "sec": "ロボタクシー",
+      "badges": ["us"],
+      "title": "テキサス州のロボタクシー登録台数で、テスラがWaymoを上回ると報道（11月時点）",
+      "summary": "テキサス州におけるロボタクシー車両の登録台数で、テスラがWaymoを上回っているとの集計が報じられた（2026年11月時点）。登録台数は稼働台数と同義ではないため、実運行規模は(要確認)。",
+      "meta": ["2026年11月時点の登録ベース"],
+      "source": "ExplainX",
+      "sourceUrl": "https://explainx.ai/blog/tesla-leads-waymo-texas-robotaxi-registrations-november-2026"
+    },
+    {
+      "rank": 13,
+      "field": "auto",
+      "sec": "企業・産業動向",
+      "badges": ["jp"],
+      "title": "中国での「日本車離れ」が継続　広州モーターショーでトヨタ・日産・ホンダが反攻策",
+      "summary": "中国市場で日系ブランドの新車販売の減少が続いており、広州モーターショーでトヨタ・日産・ホンダがそれぞれ中国向けの次の一手を示したと報じられた。現地開発・現地ソフトへの傾斜が共通線。各社の販売台数は(要確認)。",
+      "insight": "中国向けが現地設計・現地サプライヤー前提に寄るほど、日本側Tier1の中国案件は現地法人主導になり本社の関与度が下がる。",
+      "meta": ["広州モーターショー"],
+      "source": "Yahoo!ニュース（浦上早苗）",
+      "sourceUrl": "https://news.yahoo.co.jp/expert/articles/4fc38658ea7b9d643c22da5e99d89e8e2a742cca"
+    },
+    {
+      "rank": 14,
+      "field": "india",
+      "sec": "EV・市場",
+      "badges": [],
+      "title": "インドのEV乗用車の年間販売が初めて30万台を突破",
+      "summary": "インドのEV乗用車の年間販売台数が2026年に初めて30万台（3ラク）を超えたと報じられた。10月は5カ月連続で月3万台超を記録しており、需要が供給を上回る状況が続いているとされる。",
+      "meta": ["年間30万台超（2026年）", "10月は5カ月連続で3万台超"],
+      "source": "Autocar India",
+      "sourceUrl": "https://www.autocarindia.com/car-news/annual-ev-sales-cross-3-lakh-mark-for-the-first-time-in-2026-441297"
+    },
+    {
+      "rank": 15,
+      "field": "india",
+      "sec": "価格・市場",
+      "badges": [],
+      "title": "タタ・モーターズが12月1日から値上げ　EVも対象、マルチ・ヒュンダイ・アウディも追随と報道",
+      "summary": "タタ・モーターズが12月1日から車両価格を引き上げると報じられた。EVも対象に含まれる。マルチ・スズキ、ヒュンダイ、アウディも値上げを示したとされる。引き上げ率は(要確認)。",
+      "meta": ["12月1日から", "引き上げ率は要確認"],
+      "source": "Uttam Hindu",
+      "sourceUrl": "https://www.uttamhindu.com/tata-motors-cars-to-become-costlier-from-december-1"
+    },
+    {
+      "rank": 16,
+      "field": "auto",
+      "sec": "リコール",
+      "badges": ["us"],
+      "title": "NHTSA、11月23日の週の商用車リコールを公表",
+      "summary": "NHTSAが11月23日の週に受理した商用車関連のリコールが取りまとめられた。対象メーカー・台数は個別届出ごとに異なり、内訳は原典参照。前週（11月16〜20日）はトヨタ・ホンダ・アキュラ・VWが対象だった。",
+      "meta": ["11月23日の週"],
+      "source": "Truck Parts & Service",
+      "sourceUrl": "https://www.truckpartsandservice.com/regulations/equipment/article/16542460/nhtsa-commercial-vehicle-recalls-for-the-week-of-nov-23-2026"
+    },
+    {
+      "rank": 17,
+      "field": "india",
+      "sec": "販売動向",
+      "badges": [],
+      "title": "インド11月の商用車販売は前年比2桁増の見込み　乗用車・二輪は1桁増とNuvama予想",
+      "summary": "Nuvamaは、インドの11月の商用車販売台数が前年同月比で2桁増、乗用車と二輪車は1桁増になるとの見通しを示した。あくまで予想値であり、確定値は各社の月次公表待ち（推定）。",
+      "meta": ["Nuvama予想（推定）", "11月28日報道"],
+      "source": "ANI News",
+      "sourceUrl": "https://aninews.in/news/business/commercial-vehicle-volumes-likely-to-grow-in-double-digits-yoy-in-november-pvs-and-two-wheelers-in-single-digits-nuvama20261128081914"
+    },
+    {
+      "rank": 18,
+      "field": "india",
+      "sec": "新車・EV",
+      "badges": ["jp"],
+      "title": "ホンダ、インド向けEV「Alpha」を12月2日にデビュー予定とティーザー公開",
+      "summary": "ホンダがインド市場向けEV「Alpha」のティーザーを公開し、12月2日のデビューを予告した。インドのEV乗用車市場が年間30万台を超えた局面での投入となる。価格・航続は(要確認)。",
+      "meta": ["12月2日デビュー予定"],
+      "source": "V3Cars",
+      "sourceUrl": "https://v3cars.com/news/honda-alpha-ev-teaser-india-debut-december-2"
+    }
+  ],
+  "weekly": [
+    "米株は11月27日の短縮取引で反発、S&P500が1.6%高・ナスダックが2.3%高",
+    "12月FOMCの利上げ織り込みが97.5%に達し、金利と株の綱引きが12月相場の軸",
+    "Waymoがロボタクシーのリコールを2件届出、閉鎖車線の修正ソフトは未完成"
+  ]
+}
