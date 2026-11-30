@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-01",
+  "sub": "火",
+  "cat": "work",
+  "articles": [
+    {
+      "rank": 1,
+      "field": "AI",
+      "sec": "モデル・製品",
+      "badges": ["us"],
+      "title": "Anthropic、次期フロンティアモデルの事前学習を1月まで延期　アモデイ氏は開発速度を抑える法整備を要求",
+      "summary": "Anthropicが次期モデルの事前学習(pretraining)開始を2027年1月まで遅らせると明らかにした。CEOのダリオ・アモデイ氏が新たな安全性に関する投稿で、フロンティア開発の速度を抑えるルールづくりを求めた。Bloombergによれば延期とルール要求は同時に打ち出されたもので、Fortuneは発表後に同社株(非公開株の取引価格)が上昇したと報じている。具体的なモデル名は示されていない。",
+      "insight": "最大手が自ら減速を宣言しつつ規制を求める構図は、競合の開発ペースと各国の規制議論の双方に影響する。",
+      "meta": ["事前学習開始 2027年1月", "モデル名 非公表"],
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+    },
+    {
+      "rank": 2,
+      "field": "india",
+      "sec": "マクロ",
+      "badges": [],
+      "title": "インドの7-9月期GDPは前年比7.9%増　市場予想(7.6%程度)を上回り、RBIの利上げ余地が拡大",
+      "summary": "インドのFY27第2四半期(7-9月)実質GDP成長率が前年同期比7.9%となり、事前予想の7.6%前後を上回った。CNBCは全予想を上回る伸びだとし、インフレ圧力とあわせてRBI(インド準備銀行)の利上げ余地が広がったと伝えた。RBIの金融政策決定は12月に予定されており、今週の最大の注目材料となる。",
+      "insight": "高成長と利上げ観測の併存は、対印投資判断では為替・金利コストの再計算を迫る。",
+      "meta": ["7-9月期 +7.9%", "予想 約7.6%"],
+      "source": "CNBC",
+      "sourceUrl": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html"
+    },
+    {
+      "rank": 3,
+      "field": "econ",
+      "sec": "中央銀行",
+      "badges": ["jp"],
+      "title": "日銀・植田総裁、12月利上げに含み　名古屋講演で「次回会合を含め毎回の会合で適切に判断」",
+      "summary": "植田和男日銀総裁が11月30日の名古屋での講演・記者会見で、利上げ判断について「次回会合を含め毎回の会合で適切に判断する」と述べ、12月会合での決定に含みを残した。Bloombergは12月利上げを示唆する発言と報じ、日経新聞は株価下落に対する警戒感は薄いと伝えた。市場の12月利上げ織り込みは7〜8割との見方がある(要確認)。",
+      "insight": "12月会合が現実的な選択肢に入ったことで、円金利・為替の前提を12月中に見直す必要がある。",
+      "meta": ["11月30日 名古屋講演", "次回会合 12月"],
+      "source": "Bloomberg",
+      "sourceUrl": "https://www.bloomberg.com/jp/news/articles/2026-11-30/TP5H7CKJH6V400"
+    },
+    {
+      "rank": 4,
+      "field": "econ",
+      "sec": "市場",
+      "badges": ["jp"],
+      "title": "日経平均は11月30日に1,359円高の6万70円　3営業日続伸で約2週間ぶりに6万円台を回復",
+      "summary": "11月30日の東京株式市場で日経平均株価は前営業日比1,359円高の6万70円で引け、終値として約2週間ぶりに6万円台を回復した。3営業日連続の上昇で、上げ幅は2%台(前営業日終値5万8,711円からの計算で約2.3%)。値下がり銘柄は776だった。AI関連株の反発と円安が支えとなった。",
+      "meta": ["終値 60,070円", "前日比 +1,359円", "3営業日続伸"],
+      "source": "OANDA証券(日経平均サマリー)",
+      "sourceUrl": "https://www.oanda.jp/lab-education/market_news/mn_1046414_202611301751/"
+    },
+    {
+      "rank": 5,
+      "field": "auto",
+      "sec": "リコール",
+      "badges": ["us", "jp"],
+      "title": "ホンダ、米国で81万台超をリコール　高湿度下でエアバッグインフレーターが破裂する恐れ",
+      "summary": "ホンダが米国で81万台超の車両をリコールすると発表した。高湿度環境でエアバッグのインフレーターが破裂し、金属片が飛散する恐れがあるとされる。所有者への通知は12月に行われる見込み。報道ではホンダとトヨタを合わせて米国で約110万台がエアバッグ関連リスクでリコール対象になったとされる(合算値は要確認)。",
+      "insight": "インフレーター起因の不具合が再燃した形で、サプライヤー側の製造ロット特定と顧客OEM対応が次の焦点。",
+      "meta": ["対象 81万台超(米国)", "通知 12月予定"],
+      "source": "Yahoo Autos",
+      "sourceUrl": "https://autos.yahoo.com/safety-and-recalls/articles/honda-recalls-over-800-000-143500704.html"
+    },
+    {
+      "rank": 6,
+      "field": "AI",
+      "sec": "企業・産業",
+      "badges": ["us"],
+      "title": "AWS、AIネイティブの「Quick Docs / Sheets / Slides」を投入　Microsoft 365・Google Workspaceに正面から対抗",
+      "summary": "AWSがAIネイティブのオフィススイート「Quick Docs」「Quick Sheets」「Quick Slides」を発表した。文書・表計算・プレゼンをAIエージェント前提で作る構成で、Microsoft 365 CopilotおよびGoogle Workspaceの直接的な競合となる。Docsのプレビューは12月開始とされる。",
+      "insight": "業務文書の生成・編集がクラウド3社の競争領域に完全移行し、社内の文書基盤選定に新たな選択肢が加わる。",
+      "meta": ["Docs プレビュー 12月開始", "対抗 Microsoft 365 / Google Workspace"],
+      "source": "TechRadar Pro",
+      "sourceUrl": "https://www.techradar.com/pro/aws-launches-its-rival-office-software-to-topple-microsoft-and-google-in-the-ai-boosted-workplace"
+    },
+    {
+      "rank": 7,
+      "field": "auto",
+      "sec": "EV・生産",
+      "badges": ["jp"],
+      "title": "トヨタ、福岡・苅田町のEV用電池工場の建設計画を3度目の延期　「EV需要が見通せない」",
+      "summary": "トヨタ自動車が福岡県苅田町で計画するEV用電池工場の建設について、福岡県に3度目の延期を申し入れた。電動車の世界需要を見極める必要があるとの説明で、用地は61億円で取得済み。県は協議を続ける意向を示している。",
+      "insight": "電池の国内増産投資が需要待ちで止まる構図は、電池・部材サプライヤーの設備計画にも直接影響する。",
+      "meta": ["3度目の延期", "用地取得 61億円", "福岡県苅田町"],
+      "source": "日本経済新聞",
+      "sourceUrl": "https://www.nikkei.com/article/DGXZQOFD267MT0W6A121C2000000/"
+    },
+    {
+      "rank": 8,
+      "field": "econ",
+      "sec": "為替・金利",
+      "badges": ["us"],
+      "title": "ドルが約20カ月ぶり高値圏　FRBの追加利上げ観測が維持され、AI関連株は反発継続",
+      "summary": "11月30日の市場でドルが約20カ月ぶりの高値圏で推移した。FRBの12月追加利上げ観測が維持されたことが支えで、同時にAI関連株の反発も続いた。米国市場は本稿執筆時点で11月30日の終値が未確定のため、直近の確定終値は11月27日の短縮取引分。",
+      "meta": ["ドル 約20カ月ぶり高値圏", "11月30日時点"],
+      "source": "ActionForex",
+      "sourceUrl": "https://www.actionforex.com/action-insight/market-overview/662547-dollar-near-20-month-high-as-fed-hike-bets-hold-ai-stocks-extend-rebound/",
+      "followup": {
+        "since": "2026-11-30",
+        "whatsNew": "12月FOMCの利上げ織り込みが高水準で維持される中、ドルが約20カ月ぶり高値圏まで上昇した点が新しい。"
+      }
+    },
+    {
+      "rank": 9,
+      "field": "ad",
+      "sec": "認可・実証",
+      "badges": [],
+      "title": "Pony.ai、中国・長沙で第7世代ロボタクシーの公道走行試験の認可を取得",
+      "summary": "Pony.ai(小馬智行)が中国・長沙市で第7世代(Gen-7)ロボタクシーの公道走行試験を開始する規制当局の認可を取得したと発表した。同社は量産世代の車両で都市内の実証を広げる段階に入る。",
+      "insight": "中国勢は世代更新ごとに都市単位で認可を積み増す方式で、認可取得のサイクルが米国勢より速い。",
+      "meta": ["都市 長沙(中国)", "車両 第7世代"],
+      "source": "PR Newswire",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/ponyai-secures-regulatory-approval-to-begin-robotaxi-on-road-testing-in-chinas-changsha-302952396.html"
+    },
+    {
+      "rank": 10,
+      "field": "ad",
+      "sec": "ロボタクシー",
+      "badges": ["us"],
+      "title": "テスラがCybercabをダラスに拡大、Waymoは再び高速道路での運行を停止",
+      "summary": "テスラがロボタクシー「Cybercab」の運行エリアをダラスへ拡大した一方、Waymoは再び高速道路での運行を停止した。Waymoの高速道路運行停止は、閉鎖された高速車線や警察の手信号への対応をめぐる先のリコール届出に関連する動きとみられる(因果の断定は要確認)。アナリストは、テスラの車両台数増加が有償乗車の増加を保証するものではないと指摘している。",
+      "meta": ["Cybercab ダラス拡大", "Waymo 高速道路運行を停止"],
+      "source": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/technology/articles/zero-sixty-tesla-expands-cybercab-004541551.html",
+      "followup": {
+        "since": "2026-11-30",
+        "whatsNew": "Waymoのリコール届出(高速車線・手信号)に続き、実際に高速道路での運行停止に至り、同時にテスラがダラスへ拡大した点が新しい。"
+      }
+    },
+    {
+      "rank": 11,
+      "field": "AI",
+      "sec": "規制・ガバナンス",
+      "badges": [],
+      "title": "EUの産業AI計画、ゲートキーパー規制の強化とAI法コンプライアンスの簡素化を同時に検討",
+      "summary": "EUが検討する産業AI計画では、大手プラットフォーム(ゲートキーパー)への規制強化と、AI法(AI Act)の遵守手続きの簡素化を同時に進める方向が示されている。規制を厳しくする対象と、企業負担を軽くする対象を切り分ける設計。詳細な適用範囲・時期は公表されていない(要確認)。",
+      "insight": "欧州でAIを使う側の手続き負担が軽くなる一方、提供側の大手には追加義務が乗る二層構造になる可能性。",
+      "source": "MLex",
+      "sourceUrl": "https://www.mlex.com/mlex/artificial-intelligence/articles/2560597"
+    },
+    {
+      "rank": 12,
+      "field": "AI",
+      "sec": "企業・産業",
+      "badges": ["us"],
+      "title": "米AI半導体規制の波及で、東南アジアのデータセンター融資4案件・約78億ドルが審査中または見送りに",
+      "summary": "米国のAI半導体規制の影響で、東南アジアのデータセンター向け融資のうち4案件・合計約78億ドルが審査中または見送りとなったと報じられた。フィッチはアジア太平洋地域でデータセンター投資の減速と融資審査の厳格化が進むと予測している。",
+      "insight": "チップの輸出可否が、建設前段階の資金調達で止める形に変わってきており、着工遅延が中期の供給計画に効く。",
+      "meta": ["4案件 約78億ドル", "地域 東南アジア"],
+      "source": "財経新聞",
+      "sourceUrl": "https://www.zaikei.co.jp/article/20261129/879594.html",
+      "followup": {
+        "since": "2026-11-30",
+        "whatsNew": "融資への波及が、東南アジア4案件・約78億ドルという具体的な規模として報じられた点が新しい。"
+      }
+    },
+    {
+      "rank": 13,
+      "field": "india",
+      "sec": "市場・IPO",
+      "badges": [],
+      "title": "タタ・グループ株が11月30日に上昇　タタ・サンズの上場観測が取締役会を控えて強まる",
+      "summary": "11月30日のインド市場でタタ・グループ各社の株価が上昇した。タタ・サンズ(Tata Sons)の上場・IPOをめぐる観測が取締役会開催を控えて強まったことが要因と報じられている。上場の正式決定・時期・規模はいずれも未公表(要確認)。",
+      "insight": "実現すればインド市場で屈指の規模となり、インド株全体の需給とグループ各社のバリュエーションに波及する。",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/markets/news/tata-group-stocks-rise-ahead-of-board-meeting-as-ipo-buzz-gathers-pace-126113001066_1.html"
+    },
+    {
+      "rank": 14,
+      "field": "econ",
+      "sec": "商品",
+      "badges": [],
+      "title": "金価格は3カ月連続の月間下落へ　FRB利上げ観測が地政学リスクを上回る",
+      "summary": "金価格が3カ月連続の月間下落に向かっている。FRBの追加利上げ観測が、中東などの地政学リスクによる買いを上回っている構図。11月30日時点では小幅上昇したものの、月間ではマイナス圏を維持した。",
+      "meta": ["3カ月連続の月間下落", "11月30日時点"],
+      "source": "Startup Fortune",
+      "sourceUrl": "https://startupfortune.com/gold-price-heads-for-third-monthly-fall-as-fed-hike-bets-swamp-war-fears/"
+    },
+    {
+      "rank": 15,
+      "field": "india",
+      "sec": "市場",
+      "badges": [],
+      "title": "センセックス・ニフティが11月30日に反発　ニフティは過去最高値に接近",
+      "summary": "11月30日のインド株式市場でセンセックスとニフティがそろって上昇し、ニフティは過去最高値に接近した。前週末11月27日の下落(センセックス989ポイント安)から切り返した形で、7-9月期GDPの上振れが買い材料となった。具体的な終値は出典により表記が分かれるため記載しない(要確認)。",
+      "source": "Kotak Neo",
+      "sourceUrl": "https://www.kotakneo.com/news/market-news/sensex-nifty-close-in-green-as-bulls-return-to-dalal-street/",
+      "followup": {
+        "since": "2026-11-30",
+        "whatsNew": "11月27日の989ポイント安から反発し、ニフティが過去最高値圏まで戻した点が新しい。"
+      }
+    },
+    {
+      "rank": 16,
+      "field": "auto",
+      "sec": "リコール",
+      "badges": ["us"],
+      "title": "NHTSA、11月30日の週のリコール警告を公表　BMW・Volvo・Mack・Dodge・Rivian・Genesis・Gilligが対象",
+      "summary": "NHTSAが11月30日の週のリコール警告を公表し、Gillig、BMW、Volvo、Mack、Dodge、Rivian、Genesisの各モデルが対象となった。Rivianは1,619台のR1S・R1T・R2でタイヤ空気圧ラベルの記載誤り、Genesisは188台のGV80でフロントサスペンションの分離の恐れが指摘されている。",
+      "meta": ["Rivian 1,619台", "Genesis GV80 188台"],
+      "source": "WBIW",
+      "sourceUrl": "https://www.wbiw.com/2026/11/30/nhtsa-issues-vehicle-recall-alerts-for-gillig-bmw-volvo-mack-dodge-rivian-and-genesis-models/"
+    },
+    {
+      "rank": 17,
+      "field": "econ",
+      "sec": "商品・地政学",
+      "badges": [],
+      "title": "原油は中東リスクで底堅く推移　中国の経済指標が資源国通貨の重荷",
+      "summary": "11月30日の市場では中東をめぐるリスクが原油価格を支えた一方、中国の経済指標の弱さが豪ドル・NZドルといった資源国通貨の重荷となった。",
+      "meta": ["11月30日時点"],
+      "source": "Moneta Markets",
+      "sourceUrl": "https://www.monetamarkets.com/markets/middle-east-risks-support-oil-as-china-data-weighs-on-antipodean-currencies-30th-november-2026/"
+    },
+    {
+      "rank": 18,
+      "field": "ad",
+      "sec": "認可・実証",
+      "badges": [],
+      "title": "Momentaがドイツ全域での認可を取得、Baiduがロンドンで試験を開始と業界ニュースレターが報道",
+      "summary": "業界ニュースレターの報道として、中国のMomentaがドイツ全域を対象とした認可を取得し、Baiduがロンドンで走行試験を開始したと伝えられた。いずれも一次情報での確認が取れていないため扱いは暫定(要確認)。",
+      "insight": "中国勢の欧州進出が認可段階に入りつつあり、欧州の認可枠組みが事実上の国際標準の試験場になる。",
+      "source": "AV Market Strategist",
+      "sourceUrl": "https://avmarketstrategist.substack.com/p/momenta-gets-all-of-germany-zoox"
+    },
+    {
+      "rank": 19,
+      "field": "AI",
+      "sec": "業務活用",
+      "badges": ["jp"],
+      "title": "SUPERNOVA、法人向け「Stella AI / for Biz」で「GPT-6.2 Sol」「Gemini 4 Neon」の提供を開始",
+      "summary": "SUPERNOVAが法人向け生成AIサービス「Stella AI / for Biz」で、OpenAIの「GPT-6.2 Sol」とGoogleの「Gemini 4 Neon」の提供を開始した。国内の法人向けAIサービスで最新世代モデルの取り込みが進んでいる。",
+      "meta": ["GPT-6.2 Sol", "Gemini 4 Neon"],
+      "source": "AI Watch(Impress)",
+      "sourceUrl": "https://ai.watch.impress.co.jp/docs/news/2160581.html"
+    }
+  ],
+  "weekly": [
+    "Anthropicが次期モデルの事前学習を2027年1月まで延期し、アモデイ氏はフロンティア開発を抑える法整備を要求",
+    "インドの7-9月期GDPが前年比7.9%増と予想を上回り、12月のRBI利上げ余地が拡大",
+    "日銀・植田総裁が名古屋講演で12月利上げに含み、日経平均は1,359円高の6万70円まで戻す"
+  ]
+}
