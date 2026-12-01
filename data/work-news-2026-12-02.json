@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-02",
+  "sub": "水",
+  "cat": "work",
+  "articles": [
+    {
+      "rank": 1,
+      "field": "auto",
+      "sec": "市場・販売",
+      "badges": ["jp"],
+      "title": "11月の国内新車販売は3.6%減　2カ月連続マイナス、新型車の反動で軽が不振",
+      "summary": "12月1日公表の11月の国内新車販売台数は前年同月比3.6%減となり、2カ月連続のマイナス。新型車投入の反動減が出た軽自動車の不振が全体を押し下げた。日経はトヨタが約1割減と報じている。",
+      "insight": "新型車効果の一巡で国内需要は減速局面。生産計画と在庫調整の前提見直しが必要。",
+      "meta": ["前年比 -3.6%", "2カ月連続マイナス", "軽が不振"],
+      "source": "時事ドットコム",
+      "sourceUrl": "https://www.jiji.com/jc/article?k=2026120100911&g=eco"
+    },
+    {
+      "rank": 2,
+      "field": "ad",
+      "sec": "センサ・半導体",
+      "badges": ["us"],
+      "title": "Waymo、自動運転システムの演算にAMD製チップを採用",
+      "summary": "Bloombergは12月1日、Waymoが自動運転システムを動かす半導体にAMD製チップを採用すると報じた。ロボタクシー向け車載演算基盤の調達先が、NVIDIA中心の構図から広がる動きとなる。",
+      "insight": "車載AI演算の調達がマルチベンダー化。Tier1の電子部品設計も供給元前提の見直しが必要になる。",
+      "meta": ["採用先 AMD", "車載演算基盤"],
+      "source": "Bloomberg",
+      "sourceUrl": "https://bloomberg.com/news/articles/2026-12-01/waymo-taps-amd-chips-to-power-its-autonomous-driving-system"
+    },
+    {
+      "rank": 3,
+      "field": "econ",
+      "sec": "マクロ・中央銀行",
+      "badges": ["us"],
+      "title": "FRBの12月9日利上げは市場でほぼ確実視　BNYは25bpの引き上げを予想",
+      "summary": "インフレの高止まりを背景に、12月9日のFOMCでの利上げが市場でほぼ確実視されている。BNYは25bpの引き上げを見込む一方、AI投資ブームが金融環境の読みを複雑にしていると指摘した。織り込み度は媒体により99%超とされるが数値は媒体推計(要確認)。",
+      "insight": "利上げ継続は円安圧力とドル建て調達コストの両面に効く。年度末の為替前提の再確認が要る。",
+      "meta": ["FOMC 12月9日", "予想 +25bp", "織り込みほぼ確実"],
+      "source": "Forbes / FinScans",
+      "sourceUrl": "https://www.forbes.com/sites/simonmoore/2026/11/30/fed-rate-hike-on-december-9-firmly-expected/"
+    },
+    {
+      "rank": 4,
+      "field": "AI",
+      "sec": "規制・ガバナンス",
+      "badges": ["us"],
+      "title": "OpenAI、超知能に段階的な上限を設ける構想を提示　「人間の統制を維持する」",
+      "summary": "OpenAIのアルトマン氏とブロックマン氏が、超知能AIの能力に段階的な上限（キャップ）を設ける構想を公表した。人間による統制を保つことを目的とし、AI研究所側から自主的な「速度制限」を提案する形になる。",
+      "insight": "開発側からの自主規制提案は、各国の法規制設計の前提になりやすい。業務AIの導入要件にも波及しうる。",
+      "meta": ["提案者 Altman・Brockman", "段階的な能力上限"],
+      "source": "People Matters",
+      "sourceUrl": "https://www.peoplematters.in/news/ai-and-emerging-tech/openai-proposes-limits-on-superintelligence-to-preserve-human-control-53666"
+    },
+    {
+      "rank": 5,
+      "field": "econ",
+      "sec": "市場",
+      "badges": ["us"],
+      "title": "米株は12月1日に反発　ナスダックが1.45%高、AI関連の買い戻しが主導",
+      "summary": "12月1日の米国市場でナスダック総合が1.45%上昇し、ダウも上昇して引けた。11月に売られたAI関連株への買い戻しが相場を押し上げた。NVIDIAの上昇が目立った。",
+      "meta": ["ナスダック +1.45%（12/1終値）", "ダウ 上昇"],
+      "source": "HDFC Sky",
+      "sourceUrl": "https://hdfcsky.com/news/nasdaq-rises-1-45percent-as-ai-rebound-drives-us-markets-higher-at-close-december-1-2026"
+    },
+    {
+      "rank": 6,
+      "field": "auto",
+      "sec": "リコール",
+      "badges": ["us"],
+      "title": "BMWの水ポンプ火災リコールが世界180万台超に拡大　ドイツ国内も対象に",
+      "summary": "BMWの水ポンプに起因する火災リスクのリコールが、ドイツ国内にも及び世界で180万台超の規模に達した。米国では約72万台が対象で、当局は屋外駐車を推奨している。2024年の対策後の車両も含まれる。",
+      "meta": ["世界 180万台超", "米国 約72万台", "屋外駐車を推奨"],
+      "source": "BMWBLOG",
+      "sourceUrl": "https://www.bmwblog.com/2026/11/27/bmw-water-pump-recall-germany/",
+      "followup": {
+        "since": "2026-12-01",
+        "whatsNew": "前回はNHTSAの週次リコール警告の一社として触れただけだったが、対象が世界180万台超・ドイツ国内まで拡大したことが判明。"
+      }
+    },
+    {
+      "rank": 7,
+      "field": "india",
+      "sec": "市場",
+      "badges": [],
+      "title": "センセックスが420ポイント安、ニフティは26,000割れ　RBI政策会合を控え利益確定売り",
+      "summary": "12月1日のインド市場はセンセックスが420ポイント下落し、ニフティは26,000を割り込んだ。今週のRBI金融政策決定会合を控えた利益確定売りと利上げ警戒が重し。前週発表の好調なGDPも下支えにはならなかった。",
+      "meta": ["センセックス -420pt（12/1）", "ニフティ 26,000割れ", "RBI会合を控え"],
+      "source": "ANI News",
+      "sourceUrl": "https://aninews.in/news/business/sensex-falls-420-points-nifty-slips-below-26000-as-profit-booking-rbi-rate-concerns-weigh20261201093622/",
+      "followup": {
+        "since": "2026-12-01",
+        "whatsNew": "前回は「反発・最高値接近」と伝えたが、RBI会合を前に反落し26,000を割り込んだ。"
+      }
+    },
+    {
+      "rank": 8,
+      "field": "AI",
+      "sec": "モデル・製品",
+      "badges": ["us"],
+      "title": "NVIDIA、オープンモデル「Nemotron 4」を発表",
+      "summary": "NVIDIAは12月1日、オープンモデル群の新版「Nemotron 4」を発表した。自社GPU上での推論効率を前面に出し、オープンウェイト陣営での主導権を狙う。CNBCはフアン氏が旗振り役に戻ったと伝えている。",
+      "insight": "オープンモデルの性能向上は、社内データを外に出せない業務での自前運用の選択肢を広げる。",
+      "meta": ["オープンモデル", "Nemotron 4"],
+      "source": "CNBC",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"
+    },
+    {
+      "rank": 9,
+      "field": "econ",
+      "sec": "市場",
+      "badges": ["jp"],
+      "title": "日経平均は12月1日に285円高　6万円台を維持し4営業日続伸",
+      "summary": "12月1日の東証は日経平均が285円高で引けた。寄り付きは24円安と小動きだったが、電気・ガスと保険株が主導して上げに転じた。半導体関連は失速した。6万円台を維持している。",
+      "meta": ["日経平均 +285円（12/1終値）", "6万円台維持", "電気・ガス・保険が主導"],
+      "source": "共同通信",
+      "sourceUrl": "https://news.yahoo.co.jp/articles/69e357196326832f54953f1446a162bc43f076ac",
+      "followup": {
+        "since": "2026-12-01",
+        "whatsNew": "前回の1,359円高・6万円台回復に続き、12月1日も285円高で続伸し6万円台を維持。"
+      }
+    },
+    {
+      "rank": 10,
+      "field": "ad",
+      "sec": "ロボタクシー",
+      "badges": ["us"],
+      "title": "テスラのCybercab車両数は急拡大も、アナリストは「収益を決めるのは需要」と指摘",
+      "summary": "テスラのCybercab車両数が急速に拡大している一方、著名アナリストは「無人車を増やしても有料乗客が増える保証はない。収益と利益を決めるのは需要だ」と指摘した。供給拡大先行の構図への警戒が出ている。",
+      "insight": "ロボタクシーの採算は車両数より稼働率。車両供給側の受注見通しも需要前提で割り引く必要がある。",
+      "meta": ["車両数は急拡大", "焦点は需要・稼働率"],
+      "source": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/technology/articles/teslas-cybercab-fleet-growing-fast-143007082.html"
+    },
+    {
+      "rank": 11,
+      "field": "india",
+      "sec": "自動車市場",
+      "badges": [],
+      "title": "インドの11月乗用車販売は前年比10.5%増　ただし主要各社は市場予想を下回る",
+      "summary": "インドの11月の乗用車販売は前年同月比10.5%増と堅調を維持した。輸出と商用車が伸びを牽引。一方でM&M・タタ・モーターズ（乗用車）・TVS・マルチは市場予想を下回り、タタのEVは前年から倍増したと報じられている。",
+      "meta": ["乗用車 前年比 +10.5%", "主要各社は予想未達", "タタEVは倍増"],
+      "source": "Autocar India",
+      "sourceUrl": "https://www.autocarindia.com/industry/november-2026-car-sales-pv-sales-grow-105-percent-yoy-441469"
+    },
+    {
+      "rank": 12,
+      "field": "econ",
+      "sec": "市場",
+      "badges": ["us"],
+      "title": "S&P500は11月に2008年以来最悪の月を記録、12月は3カ月続落からの反転を試す",
+      "summary": "S&P500は11月に2008年以来で最悪の月間下落となった。12月入り後はNVIDIA主導で反発を試しているが、FRBの追加利上げ観測が戻りを抑える要因として意識されている。",
+      "meta": ["11月は2008年以来最悪の月", "3カ月続落からの反転局面"],
+      "source": "24/7 Wall St.",
+      "sourceUrl": "https://247wallst.com/investing/2026/12/01/stock-market-today-sp-500-looks-to-put-worst-november-since-2008-behind-it-as-nvidia-surges/"
+    },
+    {
+      "rank": 13,
+      "field": "auto",
+      "sec": "リコール",
+      "badges": ["us"],
+      "title": "ポルシェ、エアバッグ配線の不具合で14,345台をリコール",
+      "summary": "ポルシェがエアバッグの配線に関する不具合で14,345台をリコールした。12月1日時点で報じられたもので、対象台数は小規模だが安全装備に直結する不具合。",
+      "meta": ["対象 14,345台", "エアバッグ配線"],
+      "source": "Wisevoter",
+      "sourceUrl": "https://wisevoter.com/world/us/2026/12/01/porsche-recalls-14345-vehicles-air-bag-wire"
+    },
+    {
+      "rank": 14,
+      "field": "econ",
+      "sec": "商品",
+      "badges": [],
+      "title": "金は12月1日に3,647ドルへ上昇　世界金協会が「ドル高の行き過ぎ」を指摘、銀は1.9%高",
+      "summary": "12月1日の貴金属市場で金が1トロイオンス3,647ドル前後まで上昇し、銀は1.9%高となった。世界金協会（WGC）がドルの割高を指摘したことが買いを支えた。FRB利上げ観測と綱引きの状態が続く。",
+      "meta": ["金 約$3,647（12/1時点）", "銀 +1.9%", "WGCがドル高を指摘"],
+      "source": "USAGOLD",
+      "sourceUrl": "https://www.usagold.com/daily-precious-metals-market-report-december-1-2026/",
+      "followup": {
+        "since": "2026-12-01",
+        "whatsNew": "前回は「3カ月連続の月間下落へ」と伝えたが、12月入り後は反発し3,600ドル台に戻した。"
+      }
+    },
+    {
+      "rank": 15,
+      "field": "auto",
+      "sec": "新車・EV",
+      "badges": ["jp"],
+      "title": "タイの自動車ショーで日本勢が新型モデルを相次ぎ投入",
+      "summary": "タイで開催された自動車ショーで、日本の自動車メーカーが新型モデルを相次いで公開した。中国EV勢の攻勢が続く東南アジア市場で、日本勢が新型投入でシェア維持を図る構図。",
+      "insight": "ASEANは中国勢との正面競合市場。現地向け派生車の部品調達・現地化要件を確認しておきたい。",
+      "meta": ["タイ自動車ショー", "日本勢が新型を投入"],
+      "source": "NHK",
+      "sourceUrl": "https://news.web.nhk/newsweb/na/nd-20261201de84653"
+    },
+    {
+      "rank": 16,
+      "field": "india",
+      "sec": "IT・AI",
+      "badges": [],
+      "title": "ニフティIT指数が1%超下落　世界のAI株高をよそにテック・マヒンドラやインフォシスが安い",
+      "summary": "インドのニフティIT指数が1%超下落した。世界的なAI関連株の反発局面にもかかわらず、テック・マヒンドラ、パーシステント・システムズ、インフォシスが下落した。インドIT各社はAI関連売上の伸びを示してきたが、足元は評価の見直し局面にある。",
+      "meta": ["ニフティIT -1%超", "Tech Mahindra・Persistent・Infosysが下落"],
+      "source": "Kotak Neo",
+      "sourceUrl": "https://www.kotakneo.com/news/sectors/nifty-it-falls-over-1-percent-as-tech-mahindra-persistent-systems-and-infosys-slide-despite-global-ai-rally/"
+    },
+    {
+      "rank": 17,
+      "field": "ad",
+      "sec": "市場展開",
+      "badges": ["us"],
+      "title": "Waymoとテスラ、2026年内にサンアントニオでも無人運転車の運行を開始　地元メディアが総括",
+      "summary": "12月1日の地元メディア報道によると、Waymoとテスラはいずれも2026年中にサンアントニオで無人運転車の運行を開始した。大都市圏に限らない中規模都市への展開が進んでいることを示す。",
+      "meta": ["サンアントニオ", "Waymo・テスラともに2026年内に展開"],
+      "source": "Texas Public Radio",
+      "sourceUrl": "https://www.tpr.org/transportation/2026-12-01/waymo-and-tesla-brought-driverless-cars-to-san-antonio-in-2026-heres-what-it-means"
+    },
+    {
+      "rank": 18,
+      "field": "AI",
+      "sec": "業務活用・セキュリティ",
+      "badges": ["us"],
+      "title": "AIエージェントのセキュリティ基盤Mint Securityが3,500万ドルを調達",
+      "summary": "AIエージェントのセキュリティを手掛けるMint Securityが、シリーズAを含む3,500万ドルの資金調達を12月1日に発表した。エージェントの業務導入が進むなかで、権限管理と行動監視の需要が投資テーマになっている。",
+      "insight": "エージェント導入は「何をさせないか」の統制設計が先。社内PoCでも権限境界の定義を先に置きたい。",
+      "meta": ["調達 3,500万ドル", "AIエージェントのセキュリティ"],
+      "source": "FinancialContent",
+      "sourceUrl": "https://markets.financialcontent.com/stocks/article/accwirecq-2026-12-1-mint-security-raises-35m-to-make-securing-ai-agents-as-easy-as-using-them"
+    }
+  ],
+  "weekly": [
+    "Waymoが自動運転システムの演算にAMD製チップを採用。車載AI半導体の調達がマルチベンダー化へ。",
+    "11月の国内新車販売は3.6%減で2カ月連続マイナス。新型車の反動減で軽が不振。",
+    "FRBの12月9日利上げが市場でほぼ確実視される一方、米株は12月1日にAI関連主導で反発。"
+  ]
+}
