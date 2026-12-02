@@ -14,6 +14,9 @@
 #   - publish: 最新を取得してからビルド／生成時刻だけの差分は skip／push を3回再試行
 #   - status : 件数と下限を表示、PAT の有効期限を確認
 #   - prev   : カテゴリごとに「記事を持つ直近日」を選ぶ（他カテゴリの0件ファイルに引きずられる不具合の修正）
+#
+# 2026-12-02 改定
+#   - add    : リモート有無を FETCH_HEAD のツリーで判定（未追跡の当日ファイルを「リモート」と誤認し push されない不具合の修正）
 set -uo pipefail
 
 # 実行中に git reset でこのファイル自体が書き換わっても壊れないよう、一時コピーから実行し直す
@@ -238,12 +241,15 @@ _push_data() {
     git -C "$REPO_DIR" reset -q --hard FETCH_HEAD
     changed=0
     for b in "$@"; do
-      local mine theirs
+      local mine theirs remote_copy
       mine="$(_count "$stage/$b")"
-      if [ -f "$DATA_DIR/$b" ]; then
-        theirs="$(_count "$DATA_DIR/$b")"
+      # 2026-12-02 修正: reset --hard は未追跡ファイルを消さないため、作業ツリーではなく
+      # FETCH_HEAD のツリーでリモート側の実体を判定する（初回投入が [skip] で空振りする不具合）
+      remote_copy="$stage/.remote.$b"
+      if git -C "$REPO_DIR" show "FETCH_HEAD:data/$b" > "$remote_copy" 2>/dev/null; then
+        theirs="$(_count "$remote_copy")"
         if [ "$theirs" -ge "$mine" ] && [ "${FORCE:-0}" != "1" ]; then
-          if cmp -s "$stage/$b" "$DATA_DIR/$b"; then
+          if cmp -s "$stage/$b" "$remote_copy"; then
             echo "[skip] data/$b はリモートと同一"
           else
             echo "[keep-remote] data/$b はリモート${theirs}件 ≥ こちら${mine}件のため上書きしない"
