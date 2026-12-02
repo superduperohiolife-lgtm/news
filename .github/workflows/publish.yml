@@ -1,0 +1,64 @@
+# 紙面の自動ビルド・公開（Claude の定期タスクに依存しない最終保証）
+# - data/ または tools/ に push が来たら即ビルドして index.html を更新
+# - 平日朝の定時実行で、データ到着の有無にかかわらず紙面の日付を進める（未着カテゴリは builder が直近4日以内の分で補完）
+# - GITHUB_TOKEN による push は新たなワークフローを起動しないため、ループしない
+name: publish
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/**'
+      - 'tools/**'
+  schedule:
+    # cron は UTC。平日 JST 05:27 / 06:43 / 08:13（GitHub の定時実行は遅延しうるため複数回）
+    - cron: '27 20 * * 0-4'
+    - cron: '43 21 * * 0-4'
+    - cron: '13 23 * * 0-4'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: build and push index.html
+        env:
+          TZ: Asia/Tokyo
+        run: |
+          set -uo pipefail
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            NEWSCTL_OFFLINE=1 bash tools/newsctl.sh build || exit 1
+            # 生成時刻の行だけの差分なら公開不要
+            if diff -q <(git show HEAD:index.html | sed -E 's/生成 [0-9: -]+JST//') \
+                       <(sed -E 's/生成 [0-9: -]+JST//' index.html) >/dev/null; then
+              echo "[skip] 変更なし（紙面は最新）"
+              exit 0
+            fi
+            git add index.html
+            git commit -q -m "update news $(date +%FT%H:%M)JST (actions)"
+            if git push -q origin HEAD:main; then
+              echo "[公開OK] $(git rev-parse --short HEAD)"
+              grep -oE '統合ニュース<span class="sub">[0-9]{1,2}月[0-9]{1,2}日\([月火水木金土日]\)' index.html | head -1 || true
+              grep -oE '本日分が未着のため[^<]*' index.html || true
+              exit 0
+            fi
+            echo "[retry] push 競合（${i}/3）"
+            sleep 10
+          done
+          echo "[push失敗]"
+          exit 1
