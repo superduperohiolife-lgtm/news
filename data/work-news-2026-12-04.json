@@ -1,0 +1,247 @@
+{
+ "date": "2026-12-04",
+ "sub": "金",
+ "cat": "work",
+ "articles": [
+  {
+   "field": "AI",
+   "sec": "規制・ガバナンス",
+   "badges": [
+    "us"
+   ],
+   "title": "主要AI・クラウド8社、耐量子暗号への移行加速を共同で呼びかけ",
+   "summary": "Microsoft、Google、OpenAI、Anthropic、Amazon、Apple、Cloudflare、Oracleの8社が12月2日、NIST標準の耐量子暗号（PQC）への移行を急ぐよう組織に求める共同声明を出した。発端はClaudeの研究モデルが暗号に使われる数学問題に関わる量子アルゴリズムを見つけたとするAnthropicの格子暗号研究。米ONCD・NSA・CISAも更新の前倒しを求めたが、現行NIST方式への実用的な攻撃手段にはならず「差し迫った広範な脅威ではない」としている。",
+   "insight": "車載ECU・OTA署名など長寿命製品の暗号移行計画の前倒し検討材料",
+   "meta": [
+    "署名 8社",
+    "声明日 12/2"
+   ],
+   "source": "GBHackers",
+   "sourceUrl": "https://gbhackers.com/microsoft-google-openai-and-anthropic-quantum-safe-encryption/",
+   "rank": 1
+  },
+  {
+   "field": "econ",
+   "sec": "市場",
+   "badges": [
+    "jp"
+   ],
+   "title": "日経平均は12月3日に977円高の6万1609円　6日続伸",
+   "summary": "12月3日の日経平均終値は前日比977.17円高の61,609.90円で、6日続伸となった。グーグルのデータセンター計画を材料にAI半導体株が買われ、アドバンテストとソフトバンクグループの2銘柄で約614円分押し上げた。",
+   "meta": [
+    "12/3終値 61,609.90円",
+    "前日比 +977.17円"
+   ],
+   "source": "財経新聞",
+   "sourceUrl": "https://www.zaikei.co.jp/article/20261203/880418.html",
+   "rank": 2
+  },
+  {
+   "field": "auto",
+   "sec": "米国販売",
+   "badges": [
+    "us"
+   ],
+   "title": "米新車販売11月、トヨタ・フォード・現代が減少　ホンダ・起亜・スバルは小幅増",
+   "summary": "Automotive Newsによると11月の米新車市場は減速し、ホンダ、起亜、スバルが小幅に伸ばす一方、トヨタ、フォード、現代、マツダは前年割れとなった。フォードの11月米国販売は150,255台で、前年同月比8.9%減（EVとSUVの減少が響いた）。",
+   "insight": "年末商戦前の需要減速。日系でも明暗が分かれた",
+   "meta": [
+    "フォード 150,255台",
+    "フォード 前年比-8.9%"
+   ],
+   "source": "Automotive News / CBT News",
+   "sourceUrl": "https://www.cbtnews.com/ford-u-s-sales-fall-8-9-in-nov/",
+   "rank": 3
+  },
+  {
+   "field": "econ",
+   "sec": "市場",
+   "badges": [
+    "us"
+   ],
+   "title": "米国株12月2日はまちまち　ダウは7日続伸、ナスダックは半導体安で反落",
+   "summary": "12月2日の米国市場は、ダウ平均が321.99ドル高（+0.63%）の51,257.32ドルで7日続伸。S&P500は2.94ポイント安（-0.04%）の7,401.26、ナスダック総合は半導体株の売りで下落した。エヌビディアは約3%安。",
+   "meta": [
+    "ダウ 12/2終値 51,257.32",
+    "S&P500 12/2終値 7,401.26"
+   ],
+   "source": "Seattle Times（AP） / N環球",
+   "sourceUrl": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-wednesday-12-2-2026/",
+   "rank": 4
+  },
+  {
+   "field": "ad",
+   "sec": "ロボタクシー",
+   "badges": [
+    "us"
+   ],
+   "title": "テスラのロボタクシー、自動運転走行が累計1000万マイル突破　高速道路走行へ",
+   "summary": "テスラのロボタクシーサービスが累計1000万マイルの自動運転走行を突破したと報じられた。マスク氏はオースティンでロボタクシーを高速道路にも広げる方針を示した。",
+   "meta": [
+    "累計 1000万マイル",
+    "対象 オースティン"
+   ],
+   "source": "TeslaNorth",
+   "sourceUrl": "https://teslanorth.com/2026/12/02/tesla-robotaxi-10-million-autonomous-miles/",
+   "rank": 5
+  },
+  {
+   "field": "india",
+   "sec": "市場",
+   "badges": [],
+   "title": "センセックス263ポイント安、ニフティは25,650割れ　RBI政策決定を前に3日続落",
+   "summary": "12月3日のインド株式市場はセンセックスが263ポイント安、ニフティ50は25,650を下回って取引を終えた。RBI金融政策の発表を前に様子見の売りが出た。",
+   "meta": [
+    "12/3 センセックス -263pt",
+    "ニフティ 25,650割れ"
+   ],
+   "source": "Kotak Neo",
+   "sourceUrl": "https://www.kotakneo.com/news/market-news/closing-bell-3-december-2026-sensex-falls-263-points-nifty-slips-below-25650-ahead-of-rbi-policy/",
+   "rank": 6
+  },
+  {
+   "field": "AI",
+   "sec": "企業・産業",
+   "badges": [
+    "us"
+   ],
+   "title": "アップル、OpenAIが少なくとも481件の営業秘密を盗用と主張",
+   "summary": "アップルは人材引き抜きを巡るOpenAIへの訴訟で訴状を修正し、少なくとも481件の営業秘密が盗まれたとの主張を加えた。OpenAIの反訴を受けた動き。主張は裁判で認定されたものではない。",
+   "meta": [
+    "主張 481件"
+   ],
+   "source": "The Neuron（Business Insider報道）",
+   "sourceUrl": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-2-2026/",
+   "rank": 7
+  },
+  {
+   "field": "AI",
+   "sec": "インフラ",
+   "badges": [
+    "us"
+   ],
+   "title": "エヌビディアとスペースX、宇宙向けAIハード「Kyber Galaxy」を発表",
+   "summary": "エヌビディアとスペースXは、Rubin GPU 72基とVera CPU 36基をつなぐ宇宙仕様のAIハードウェア「Kyber Galaxy」を公表した。地上の計算密度に約3分の1の容積で並ぶとされ、初打ち上げは2027年の計画。",
+   "meta": [
+    "GPU 72基",
+    "初打ち上げ 2027年予定"
+   ],
+   "source": "The Neuron（CNBC報道）",
+   "sourceUrl": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-2-2026/",
+   "rank": 8
+  },
+  {
+   "field": "india",
+   "sec": "自動車市場",
+   "badges": [],
+   "title": "インドの11月乗用車販売、前年比10.5%増",
+   "summary": "Autocar Indiaによると、インドの11月の乗用車販売は前年同月比10.5%増だった。祭事需要の一巡で前月比では減少したと報じられている。",
+   "meta": [
+    "前年比 +10.5%"
+   ],
+   "source": "Autocar India",
+   "sourceUrl": "https://www.autocarindia.com/industry/november-2026-car-sales-pv-sales-grow-105-percent-yoy-441469",
+   "rank": 9
+  },
+  {
+   "field": "auto",
+   "sec": "新車",
+   "badges": [
+    "jp"
+   ],
+   "title": "2026-2027日本カー・オブ・ザ・イヤーは日産「エルグランド」",
+   "summary": "12月3日、2026-2027日本カー・オブ・ザ・イヤーの「今年の一台」に日産の新型エルグランドが選ばれた。高級ミニバンとして初の大賞受賞で、静粛性や話題性が評価された。",
+   "meta": [
+    "決定 12/3"
+   ],
+   "source": "Car Watch",
+   "sourceUrl": "https://car.watch.impress.co.jp/docs/news/2161473.html",
+   "rank": 10
+  },
+  {
+   "field": "AI",
+   "sec": "製品・戦略",
+   "badges": [
+    "us"
+   ],
+   "title": "グーグル、2027年に検索の個人AIエージェント構想と報道",
+   "summary": "内部戦略文書によると、グーグルは2027年に検索の個人向けAIエージェントを始める計画。メール送信や買い物、店舗への電話を代行する構想で、検索・Gemini・Chrome・Workspaceの統合が必要になり、プライバシーと広告の論点が指摘されている。",
+   "meta": [
+    "開始 2027年（計画）"
+   ],
+   "source": "The Neuron（The Decoder報道）",
+   "sourceUrl": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-2-2026/",
+   "rank": 11
+  },
+  {
+   "field": "AI",
+   "sec": "業務活用",
+   "badges": [
+    "jp"
+   ],
+   "title": "三菱UFJ、AWSを主要AIプロバイダーの一つに選定",
+   "summary": "MUFGはAWSとのAI分野の提携を広げ、主要AIプロバイダーの一つにAWSを選んだ。MUFGは40超の国・地域で約2,300拠点を運営する。",
+   "meta": [
+    "拠点 約2,300"
+   ],
+   "source": "The Neuron（Amazon発表）",
+   "sourceUrl": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-2-2026/",
+   "rank": 12
+  },
+  {
+   "field": "AI",
+   "sec": "モデル・製品",
+   "badges": [
+    "us"
+   ],
+   "title": "エヌビディア、「Nemotron 4」発表　DGX Sparkは8台連結に対応",
+   "summary": "エヌビディアは同じ時間で最大5倍の処理を狙うNemotron 4を発表した。Nemotron 4 Superは2027年初め、Nemotron 3.5 Decisionは今月中の予定。DGX Sparkのクラスタは8台連結まで拡張可能になった。",
+   "meta": [
+    "Super 2027年初め予定"
+   ],
+   "source": "The Neuron（NVIDIAブログ）",
+   "sourceUrl": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-2-2026/",
+   "rank": 13
+  },
+  {
+   "field": "ad",
+   "sec": "中国勢",
+   "badges": [],
+   "title": "中国ロボタクシー拡大、事業モデルが新たな試練に",
+   "summary": "TechNodeは12月3日、中国のロボタクシー拡大で各社の事業モデルが新たな試練に直面していると報じた。具体的な数値は記事で要確認。",
+   "source": "TechNode",
+   "sourceUrl": "https://technode.com/2026/12/03/chinas-robotaxi-push-puts-its-business-models-to-a-new-test/",
+   "rank": 14
+  },
+  {
+   "field": "auto",
+   "sec": "SDV・車載",
+   "badges": [
+    "us"
+   ],
+   "title": "メルセデスとメタ、スマートグラスと車両の連携を計画",
+   "summary": "メルセデス・ベンツとメタは、MB.OS搭載車とメタのスマートグラスの音声連携を計画。運転者がグラスで通話しつつ車のスピーカーで音楽を流せるようにする。一般提供は未定。",
+   "meta": [
+    "対象 MB.OS搭載車"
+   ],
+   "source": "The Neuron（The Verge報道）",
+   "sourceUrl": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-2-2026/",
+   "rank": 15
+  },
+  {
+   "field": "india",
+   "sec": "IT・AI",
+   "badges": [],
+   "title": "CNBC「最先端AIでもインドIT産業は崩れない」と分析",
+   "summary": "CNBCは12月3日のニュースレターで、最先端AIの台頭がインドのIT産業を崩すことはないとの見方を取り上げた。Nifty IT指数の動向を背景にした分析。",
+   "source": "CNBC",
+   "sourceUrl": "https://www.cnbc.com/amp/2026/12/03/india-ai-software-niftyit-tech.html",
+   "rank": 16
+  }
+ ],
+ "weekly": [
+  "8社が耐量子暗号への移行加速を共同声明",
+  "日経平均6日続伸で61,609円",
+  "米11月新車販売、トヨタ・フォード・現代が減少"
+ ]
+}
