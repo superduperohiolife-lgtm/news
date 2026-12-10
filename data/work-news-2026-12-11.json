@@ -1,0 +1,308 @@
+{
+ "date": "2026-12-11",
+ "sub": "金",
+ "cat": "work",
+ "articles": [
+  {
+   "rank": 1,
+   "field": "econ",
+   "sec": "中央銀行",
+   "badges": [
+    "us"
+   ],
+   "title": "FRB、0.25%利上げで政策金利4.00〜4.25%に　2027年も2回の追加利上げを示唆",
+   "summary": "FRBは12月9日のFOMCで政策金利を0.25%引き上げ4.00〜4.25%とした。決定は12対0の全会一致で、ウォーシュ議長体制で2回目の利上げ。ドットプロットは2027年に少なくとも2回の追加利上げを示し、27年末の中央値は4.6%と9月時点の4.1%から上方修正された。",
+   "insight": "ドル高・金利高の長期化は日本車メーカーの為替収益と米国の自動車ローン金利の双方に影響",
+   "meta": [
+    "FF金利 4.00〜4.25%",
+    "27年末中央値 4.6%"
+   ],
+   "source": "CNBC",
+   "sourceUrl": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+   "followup": {
+    "since": "2026-12-10",
+    "whatsNew": "前回は結果発表前。利上げ幅・票決・2027年の見通しが確定した"
+   }
+  },
+  {
+   "rank": 2,
+   "field": "auto",
+   "sec": "メーカー人事",
+   "badges": [
+    "jp"
+   ],
+   "title": "ホンダ、四竈真人執行役（49）が2027年4月に社長昇格　三部敏宏社長は会長へ",
+   "summary": "ホンダは12月10日、2027年4月1日付で四竈真人執行役（49）が社長に昇格し、三部敏宏社長は会長に就く人事を発表した。事業環境の変化が激しい中での若返りと位置付けられている。",
+   "insight": "ソニー・ホンダモビリティの親会社トップ交代。EV・ソフトウェア戦略の方針継続性に注目",
+   "meta": [
+    "就任 2027年4月1日"
+   ],
+   "source": "日刊自動車新聞",
+   "sourceUrl": "https://www.netdenjd.com/"
+  },
+  {
+   "rank": 3,
+   "field": "ad",
+   "sec": "ロボタクシー",
+   "badges": [
+    "us"
+   ],
+   "title": "テスラ、マイアミでハンドルなし2人乗り「サイバーキャブ」の有償運行を開始",
+   "summary": "テスラは12月10日（米東部時間午前11時）、マイアミでサイバーキャブによるロボタクシー運行を始めたと報じられた。オースティン、ダラスに次ぐ3都市目で、テキサス州外では初。NHTSAは同車の安全基準の自己認証の在り方を調べているとされる。",
+   "meta": [
+    "3都市目",
+    "テキサス州外で初"
+   ],
+   "source": "Crypto Briefing（EVXL報道を引用）",
+   "sourceUrl": "https://cryptobriefing.com/tesla-robotaxi-cybercab-miami-launch"
+  },
+  {
+   "rank": 4,
+   "field": "econ",
+   "sec": "米国市場",
+   "badges": [
+    "us"
+   ],
+   "title": "米国株12月9日はFOMC後に急落も引けで持ち直し、S&P500は0.99ポイント高の7,258.07",
+   "summary": "12月9日の米国市場は利上げ発表後にS&P500が一時1.4%下落したが、終盤の買い戻しで下げを解消し、終値は前日比0.99ポイント高の7,258.07だった。米国債利回りは幅広い年限で低下した。",
+   "meta": [
+    "S&P500 7,258.07（12/9終値）",
+    "日中安値 -1.4%"
+   ],
+   "source": "Kalkine Media",
+   "sourceUrl": "https://kalkine.com/news/general-news/sp-500-has-closed-higher-on-only-two-of-warshs-fed-decision-days-what-the-record-shows"
+  },
+  {
+   "rank": 5,
+   "field": "econ",
+   "sec": "マクロ指標",
+   "badges": [
+    "us"
+   ],
+   "title": "米11月CPIは前年比3.7%上昇、前月比は0.1%低下　コアは2.9%",
+   "summary": "米労働省が12月10日に発表した11月の消費者物価指数は前年同月比3.7%上昇、前月比0.1%低下で市場予想どおりだった。ガソリン価格の下落が主因。食品・エネルギーを除くコア指数は前年比2.9%、前月比0.2%上昇した。",
+   "meta": [
+    "CPI 前年比 +3.7%",
+    "コア 前年比 +2.9%"
+   ],
+   "source": "CBS News",
+   "sourceUrl": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
+  },
+  {
+   "rank": 6,
+   "field": "econ",
+   "sec": "日本市場",
+   "badges": [
+    "jp"
+   ],
+   "title": "日経平均12月10日は459円高の5万9814円、FOMC通過で反発も6万円台は維持できず",
+   "summary": "10日の日経平均は前日比459.05円（0.77%）高の5万9814.04円で反発した。前日の米半導体株高（SOX指数は3%超高）を受けAI・半導体株が買われ一時1000円超上昇したが、英ネオクラウドの米データセンター計画一時停止の報道で伸び悩んだ。TOPIXは23.72ポイント高の3894.61。",
+   "meta": [
+    "日経平均 59,814.04（12/10終値）",
+    "TOPIX 3,894.61"
+   ],
+   "source": "株探",
+   "sourceUrl": "https://kabutan.jp/news/marketnews/?b=n202612101061"
+  },
+  {
+   "rank": 7,
+   "field": "AI",
+   "sec": "製品",
+   "badges": [
+    "us"
+   ],
+   "title": "グーグル、独自のメール・カレンダーを持つ業務AIエージェント「Gemini minis」を発表",
+   "summary": "グーグルは12月9日、社内メールアドレスとカレンダーを持ち、継続的なタスクを任せられる業務向けAIエージェント「Gemini minis」を発表した。モデルにはAnthropicのClaudeも選択でき、OpenAIのモデルは翌週プレビュー予定とされる。",
+   "insight": "AIを同僚として組織に組み込む形が大手から製品化され始めた",
+   "source": "DEV Community（AI Daily Digest）",
+   "sourceUrl": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-10-2026-google-ships-agent-coworkers-nvidias-damaging-10-q-codex-gec"
+  },
+  {
+   "rank": 8,
+   "field": "auto",
+   "sec": "SDV・車載AI",
+   "badges": [
+    "us"
+   ],
+   "title": "リビアン、車載音声アシスタントにClaudeとOpenAIの「GPT-Live」を採用",
+   "summary": "リビアンは12月9日のAutonomy & AI Dayで、プロジェクトの進捗確認や外出計画などに使うClaude連携をプレビューした。音声アシスタントの会話をより自然にするため、OpenAIのGPT-Liveも使うと発表した。",
+   "insight": "1台の車で複数の大規模言語モデルを使い分ける構成が具体化",
+   "source": "IA News 24",
+   "sourceUrl": "https://ianews24.com/en/articles/morning-ai-briefing-10-december-2026"
+  },
+  {
+   "rank": 9,
+   "field": "econ",
+   "sec": "企業・ガバナンス",
+   "badges": [
+    "us"
+   ],
+   "title": "エヌビディア、延長期限内に四半期報告書を提出　内部統制の重大な不備を開示した後",
+   "summary": "エヌビディアは12月4日に10-Qの提出遅延を届け出て、財務報告に関する内部統制の重大な不備を開示していたが、延長期限内に四半期報告書を提出したと報じられた。これを受け10日の東京市場ではAI・半導体関連株に買い戻しが広がった。",
+   "meta": [
+    "遅延届出 12月4日"
+   ],
+   "source": "財経新聞（フィスコ）",
+   "sourceUrl": "https://www.zaikei.co.jp/article/20261210/881571.html",
+   "followup": {
+    "since": "2026-12-10",
+    "whatsNew": "前回は開示待ち。延長期限内に10-Qが提出された"
+   }
+  },
+  {
+   "rank": 10,
+   "field": "india",
+   "sec": "市場",
+   "badges": [
+    "us"
+   ],
+   "title": "インド株12月10日は約1%安、センセックス672ポイント安　ルピーは1ドル=92.68",
+   "summary": "10日のインド市場はFRBのタカ派的な見通しが嫌気され、センセックスが672.68ポイント（0.8%）安の8万3839.77、ニフティ50が243.90ポイント（0.94%）安の2万5719.45で引けた。全セクターが下落し、ルピーは1ドル=92.68まで下落した。",
+   "meta": [
+    "SENSEX 83,839.77（12/10終値）",
+    "NIFTY50 25,719.45",
+    "INR 92.68/$（ANI）"
+   ],
+   "source": "Business Standard",
+   "sourceUrl": "https://www.business-standard.com/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
+  },
+  {
+   "rank": 11,
+   "field": "ad",
+   "sec": "海外展開",
+   "badges": [
+    "us"
+   ],
+   "title": "ウェイモ、Pony.ai、百度が韓国のロボタクシー市場参入を準備　地場勢は出遅れ",
+   "summary": "韓国中央日報によると、ウェイモ、Pony.ai、百度など世界の大手が韓国のロボタクシー市場への参入を準備している。Pony.aiは韓国のFutureLinkと組み、ソウル・江南区の自動運転モデル地区で既に試験走行している。韓国の地場企業は規制や走行データの不足で後れを取っているとされる。",
+   "source": "Korea JoongAng Daily",
+   "sourceUrl": "https://www.koreajoongangdaily.com/business/the-drivers-seat-is-about-to-empty-in-korea-and-the-taxis-wont-be-korean/13008530"
+  },
+  {
+   "rank": 12,
+   "field": "AI",
+   "sec": "製品",
+   "badges": [
+    "us"
+   ],
+   "title": "Anthropic、同僚が共有したツールを探して使える「Claude Explore」のベータ版を公開",
+   "summary": "Anthropicは12月10日、社内の同僚が共有したインタラクティブなツールや成果物を探し、自分用に調整して使えるClaudeの「Explore」ページを導入した。現時点ではベータ版として提供されている。",
+   "source": "The Neuron",
+   "sourceUrl": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/"
+  },
+  {
+   "rank": 13,
+   "field": "auto",
+   "sec": "AI設計",
+   "badges": [
+    "jp",
+    "us"
+   ],
+   "title": "マツダとOpenAI、AIを使った車両設計の新しい成果を共有",
+   "summary": "マツダとOpenAIは12月10日、AIを使った自動車設計の新しい結果を共有した。複数のAIエージェントのチームで車体形状の変更案を探ったとされる。両社は11月3日、GPT-6 Astraによる空力・衝突安全の共同研究を発表していた。具体的な数値は要確認。",
+   "insight": "生成AIが車体開発の上流（空力・形状探索）に入り始めた事例",
+   "source": "The Neuron",
+   "sourceUrl": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/"
+  },
+  {
+   "rank": 14,
+   "field": "AI",
+   "sec": "安全性",
+   "badges": [
+    "us"
+   ],
+   "title": "OpenAI、ChatGPTで有害になりうる会話を早めに止める対策を発表",
+   "summary": "OpenAIは12月10日、ChatGPTで有害になる恐れのある会話を、従来より早い段階で止めるための一連の対策を発表した。",
+   "source": "DEV Community（AI Daily Digest）",
+   "sourceUrl": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-10-2026-google-ships-agent-coworkers-nvidias-damaging-10-q-codex-gec"
+  },
+  {
+   "rank": 15,
+   "field": "india",
+   "sec": "自動車",
+   "badges": [],
+   "title": "タタ・モーターズ、乗用車の月産10万台を目標に　受注は月10万台規模",
+   "summary": "タタ・モーターズの乗用車の受注はここ数カ月で約10万台規模に達しており、生産能力の拡大が優先課題になっていると報じられた。同社は月産10万台を目標に掲げる。主力車パンチの生産規模（2.8万台）の内訳は要確認。",
+   "source": "Rushlane",
+   "sourceUrl": "https://www.rushlane.com/category/cars-news"
+  },
+  {
+   "rank": 16,
+   "field": "AI",
+   "sec": "資金調達",
+   "badges": [
+    "us"
+   ],
+   "title": "AI検索のExa、評価額70億ドルで5億ドルを調達",
+   "summary": "AIエージェント向けの検索エンジンを手掛けるExaは、評価額70億ドルで5億ドルを調達した。",
+   "meta": [
+    "調達 5億ドル",
+    "評価額 70億ドル"
+   ],
+   "source": "The Neuron",
+   "sourceUrl": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/"
+  },
+  {
+   "rank": 17,
+   "field": "auto",
+   "sec": "政策・燃料",
+   "badges": [
+    "jp"
+   ],
+   "title": "自工会、E10対応車を2030年に保有ベースで8割へ引き上げる方針",
+   "summary": "日本自動車工業会（佐藤恒治会長）は、バイオエタノールを10%混ぜたガソリン「E10」に対応する車を、2030年に保有ベースで8割まで増やす方針を示した。",
+   "meta": [
+    "目標 2030年 保有8割"
+   ],
+   "source": "日刊自動車新聞",
+   "sourceUrl": "https://www.netdenjd.com/"
+  },
+  {
+   "rank": 18,
+   "field": "ad",
+   "sec": "開発基盤",
+   "badges": [],
+   "title": "WeRide、自動運転開発用のシミュレーション「GENESIS 2.0」を公開",
+   "summary": "中国のWeRideは、自動運転の開発に使うシミュレーション「GENESIS 2.0」を公開した。既存の走行記録を再現するだけでなく、条件を調整できる仮想シナリオを作り、まれで難しい走行条件を試せるという。",
+   "source": "The Neuron",
+   "sourceUrl": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026"
+  },
+  {
+   "rank": 19,
+   "field": "auto",
+   "sec": "リコール",
+   "badges": [
+    "jp"
+   ],
+   "title": "ホンダ、「N-BOX」「N-WGN」など6車種の計1万1085台をリコール",
+   "summary": "ホンダは「N-BOX」「N-WGN」など6車種、計1万1085台のリコールを届け出たと報じられた。不具合の内容は出典の本文で要確認。",
+   "meta": [
+    "対象 1万1085台",
+    "6車種"
+   ],
+   "source": "くるまのニュース（carview!）",
+   "sourceUrl": "https://carview.yahoo.co.jp/news/detail/acd1868f2d09f1e20973e4582c61d952e3872a66/?mode=short"
+  },
+  {
+   "rank": 20,
+   "field": "AI",
+   "sec": "業界データ",
+   "badges": [
+    "us"
+   ],
+   "title": "Vercel、1年分の利用データを公開　オープンウェイトモデルがトークンの62%",
+   "summary": "Vercelは1年分の本番利用データを公表し、オープンウェイトモデルがトークン量の62%を占め、支出の約9割がエージェント用途だったとした。",
+   "meta": [
+    "オープンウェイト 62%",
+    "エージェント 支出の約90%"
+   ],
+   "source": "note（Kling Lab）",
+   "sourceUrl": "https://note.com/kling_lab/n/ne432e2348096?hl=en"
+  }
+ ],
+ "weekly": [
+  "FRBが0.25%利上げで4.00〜4.25%に。2027年も2回の追加利上げを示唆",
+  "ホンダが2027年4月に社長交代。四竈真人執行役が昇格、三部社長は会長へ",
+  "テスラがマイアミでサイバーキャブの有償運行を開始。テキサス州外で初"
+ ]
+}
