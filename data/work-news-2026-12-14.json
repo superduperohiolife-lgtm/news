@@ -1,0 +1,287 @@
+{
+ "date": "2026-12-14",
+ "sub": "月",
+ "cat": "work",
+ "articles": [
+  {
+   "rank": 1,
+   "field": "econ",
+   "sec": "市場",
+   "badges": [
+    "us"
+   ],
+   "title": "米国株12月10日に急落、ダウは1586ドル安の4万9148ドル　インフレとAI投資の資金調達不安",
+   "summary": "12月10日の米国株は全面安となり、ダウ工業株30種平均は前日比1586.58ドル（3.13%）安の4万9148.59ドルと11月5日以来の大幅安。S&P500は2.91%安の7046.57、ナスダック総合は3.03%安の2万3334.34。前日のFOMC利上げに続き、11月CPIで追加利上げ観測が強まったことと、AIデータセンター投資の資金調達への懸念が重なった。",
+   "source": "Fox Business",
+   "sourceUrl": "https://foxbusiness.com/markets/stocks-12-10-2026",
+   "meta": [
+    "ダウ 49,148.59（12/10終値）",
+    "S&P500 −2.91%",
+    "ナスダック −3.03%"
+   ],
+   "insight": "利上げ継続とAI投資の採算懸念が同時に意識され、ハイテク・資本財に売りが集中した"
+  },
+  {
+   "rank": 2,
+   "field": "econ",
+   "sec": "市場",
+   "badges": [
+    "jp"
+   ],
+   "title": "日経平均12月11日は2249円安の5万7564円、米AI株急落が波及",
+   "summary": "12月11日の日経平均は前日比2249円43銭（3.76%）安の5万7564円61銭で、11月26日以来の安値。TOPIXは115.37ポイント（2.96%）安の3779.24。前日の米AI関連株の急落を受けて取引開始直後に2000円超下げ、週間では前週末比2380円安となった。ドル円は16時42分時点で1ドル=161円23銭。",
+   "source": "株探",
+   "sourceUrl": "https://kabutan.jp/news/marketnews/?b=n202612111138",
+   "meta": [
+    "日経平均 57,564.61（12/11終値）",
+    "TOPIX 3,779.24",
+    "ドル円 161.23（12/11 16:42）"
+   ]
+  },
+  {
+   "rank": 3,
+   "field": "AI",
+   "sec": "モデル・製品",
+   "badges": [
+    "us"
+   ],
+   "title": "OpenAI、新フラッグシップ「GPT-6.3 Astra」を公開　最長24時間動く「persistent mode」を搭載",
+   "summary": "OpenAIは12月11日、GPT-6.3 Astraを公開し、ChatGPTとCodexのPlus/Pro/Business/Edu/Enterprise向けに順次提供、APIでは「gpt-6.3-astra」として利用可能にした。音声・動画の直接理解に対応し、CodexとAPIでは1件の依頼に長時間（24時間超も）取り組めるpersistent modeを追加。API価格は入力27.2万トークン未満で100万トークンあたり入力$8／出力$40とGPT-6.2 Astraから据え置き、Plus/Pro/Businessの利用枠は3倍に増やした。",
+   "source": "TestingCatalog",
+   "sourceUrl": "https://www.testingcatalog.com/openai-launches-gpt-6-3-astra-with-persistent-mode/",
+   "meta": [
+    "API $8/$40（27.2万トークン未満）",
+    "利用枠 3倍",
+    "persistent mode"
+   ],
+   "insight": "GPT-6.2の不評から約3週間での更新で、長時間の自律作業を前面に出した"
+  },
+  {
+   "rank": 4,
+   "field": "AI",
+   "sec": "規制・ガバナンス",
+   "badges": [
+    "us"
+   ],
+   "title": "Anthropic、AIによるAI研究自動化のリスク評価を「低」から「不確実」へ　次期モデルの事前学習は1月以降に",
+   "summary": "Anthropicは12月10日、8月のリスクレポートを更新し、AI研究開発の自動化による壊滅的リスクの評価を「低」から「不確実」に変更した。ミスアラインメントのリスクは「低」を維持したが、8月より高まったとしている。モデルの重みの保護とアラインメントの改善を理由に、次期フロンティアモデルの事前学習を1月まで延期しており、進捗が不十分ならさらに延ばすとしている。",
+   "source": "Interesting Engineering",
+   "sourceUrl": "https://interestingengineering.com/ai-robotics/anthropic-misalignment-risks-model-training-delay",
+   "meta": [
+    "AI R&Dリスク 低→不確実",
+    "事前学習 1月以降"
+   ]
+  },
+  {
+   "rank": 5,
+   "field": "econ",
+   "sec": "中央銀行",
+   "badges": [
+    "jp"
+   ],
+   "title": "日銀、今週17〜18日の会合で政策金利1.5%への利上げが焦点",
+   "summary": "日銀は12月17〜18日の金融政策決定会合で、政策金利を1.25%から1.5%へ引き上げる公算が大きいとロイターと共同通信が12月6〜7日に報じた。実施されれば1.5%は1995年以来の水準で、年3回の利上げは1989年以来。原油高と円安による物価上昇リスクへの対応で、連続利上げや大幅利上げには慎重な声が多いとされる。",
+   "source": "ニューズウィーク日本版（ロイター）",
+   "sourceUrl": "https://www.newsweekjapan.jp/articles/-/342446",
+   "meta": [
+    "会合 12/17〜18",
+    "1.25%→1.5%（観測）"
+   ],
+   "insight": "FRB利上げ後も円は161円台で、日米金利差と円相場への影響が注目点"
+  },
+  {
+   "rank": 6,
+   "field": "econ",
+   "sec": "市場",
+   "badges": [
+    "us"
+   ],
+   "title": "米国株12月11日は高安まちまち、S&P500は0.28%高の7066.17　週間では3%超下落",
+   "summary": "12月11日はS&P500が19.60ポイント（0.28%）高の7066.17、ナスダック総合が1.09%高の2万3587.96、ダウは154.71ドル（0.31%）安の4万8993.88ドル。原油安を受けて半導体や航空株が買われ、ブロードコムは8.7%高。週間ではS&P500が約3.2%安、ダウが約3.5%安、ナスダックが約2.5%安だった。",
+   "source": "Eurasia Business News",
+   "sourceUrl": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week/",
+   "meta": [
+    "S&P500 7,066.17（12/11終値）",
+    "ダウ 48,993.88",
+    "ナスダック 23,587.96"
+   ]
+  },
+  {
+   "rank": 7,
+   "field": "auto",
+   "sec": "リコール",
+   "badges": [
+    "us"
+   ],
+   "title": "ルーシッド、「Air」2万7826台をリコール　ジョイソン製助手席エアバッグに製造不良",
+   "summary": "NHTSAは12月11日、ルーシッドが米国で2万7826台をリコールすると発表した。対象は2022〜2026年式の「Air」で、助手席エアバッグモジュール内部の接合部に不良があり、正常に展開しないおそれがある。モジュールはジョイソン・セーフティ・システムズ製。",
+   "source": "Reuters（TradingView）",
+   "sourceUrl": "https://tradingview.com/news/reuters.com,2026:newsml_L6N47M0IU:0-lucid-to-recall-more-than-27-800-us-vehicles-over-air-bag-defect-nhtsa-says",
+   "meta": [
+    "対象 27,826台",
+    "2022〜2026年式 Air"
+   ],
+   "insight": "サプライヤー起因のエアバッグ不良で、同社製モジュールの他社展開も確認したい"
+  },
+  {
+   "rank": 8,
+   "field": "auto",
+   "sec": "当局",
+   "badges": [
+    "us"
+   ],
+   "title": "NHTSA、テスラ約220万台の急加速を巡るリコール請願を却下　ペダル踏み間違いの可能性が高いと判断",
+   "summary": "NHTSAは、2013〜2023年式のモデルS/3/X/Yの約220万台を対象に意図しない急加速を理由としたリコールを求めた請願を却下した。調査した事例は車両の系統的な不具合より、運転者のアクセルとブレーキの踏み間違いで説明できる可能性が高いとした。",
+   "source": "Latest EV News",
+   "sourceUrl": "https://www.latestevnews.com/articles/tesla-recall-of-22-million-cars-rejected",
+   "meta": [
+    "対象 約220万台",
+    "2013〜2023年式"
+   ]
+  },
+  {
+   "rank": 9,
+   "field": "india",
+   "sec": "自動車",
+   "badges": [
+    "jp"
+   ],
+   "title": "ホンダ、インド生産初のEV「ALPHA」を発表　2027年に日本へ導入",
+   "summary": "ホンダは新世代EVの第1弾「ALPHA」を発表した。開発・生産はホンダ・カーズ・インディアが担い、ラジャスタン州タプカラ工場で生産するグローバルモデルで、2027年に日本にも導入する。前輪のモーターは最高出力121kW・最大トルク196Nmで、モーター・インバーター・減速機を一体化した「3in1 e-アクスル」を採用する。",
+   "source": "carview!（Auto Prove）",
+   "sourceUrl": "https://carview.yahoo.co.jp/news/detail/02cf9c4032140806bd5b246be5020b14bbd6f5f7/",
+   "meta": [
+    "生産 タプカラ工場",
+    "121kW/196Nm",
+    "日本導入 2027年"
+   ],
+   "insight": "インドを輸出拠点にする動きで、日本市場への逆輸入EVにもなる"
+  },
+  {
+   "rank": 10,
+   "field": "ad",
+   "sec": "規制",
+   "badges": [
+    "us"
+   ],
+   "title": "カリフォルニア州CPUC、ロボタクシー事業者に運行設計領域（ODD）の公開を義務付け",
+   "summary": "CPUCは、4つの自動運転旅客プログラムのうち2つについて、事業者に運行する場所・時間・条件（ODD）の公開を求めると決めた。テスラは営業秘密だと反対したが退けられた。ただし、テスラは州の自動運転プログラムに未参加のため現時点では対象外。ウェイモ、Zoox、フォルクスワーゲンなども反対していた。",
+   "source": "Automotive World",
+   "sourceUrl": "https://automotiveworld.com/news/cpuc-requires-public-robotaxi-odds-despite-tesla-objections",
+   "meta": [
+    "対象 4プログラム中2つ"
+   ]
+  },
+  {
+   "rank": 11,
+   "field": "AI",
+   "sec": "企業動向",
+   "badges": [],
+   "title": "DeepSeek、上海IPOで評価額約2500億ドルを検討と報道　2月上旬までに申請",
+   "summary": "ロイターは12月10日、中国のDeepSeekが上海でのIPOで約2500億ドルの評価額を目指し、2月上旬までに申請書類を出す方針だと関係者2人の話として報じた。10月の資金調達での評価額（6000億元超、約900億ドル）の約3倍にあたる。会社は申請しておらず、報道ベース。",
+   "source": "Reuters（Zawya）",
+   "sourceUrl": "https://www.zawya.com/en/capital-markets/technology-telecom/deepseek-weighs-250bln-ipo-valuation-filing-by-early-february-people-say-2907800",
+   "meta": [
+    "評価額 約2,500億ドル（報道）",
+    "申請 2月上旬目標"
+   ]
+  },
+  {
+   "rank": 12,
+   "field": "auto",
+   "sec": "EV・政策",
+   "badges": [
+    "jp"
+   ],
+   "title": "トヨタ、欧州のEV優遇策から外れればHVにも逆風　2030年に制裁を受ける恐れと日経報道",
+   "summary": "日本経済新聞は12月12日、欧州で検討されているEV優遇策の対象からトヨタが外れた場合、HVにも逆風となり、2030年に制裁を受ける恐れがあると報じた。トヨタのフランス工場で体制見直しが視野に入るとしている。詳細は会員限定記事のため(要確認)。",
+   "source": "日本経済新聞",
+   "sourceUrl": "https://www.nikkei.com/business/vehicles-machinery/",
+   "meta": [
+    "2030年 制裁リスク（報道）"
+   ]
+  },
+  {
+   "rank": 13,
+   "field": "auto",
+   "sec": "リコール",
+   "badges": [
+    "us"
+   ],
+   "title": "フォードに集団訴訟、一酸化炭素が車内に入るおそれのリコールを巡り",
+   "summary": "フォードが12月2日に届け出たリコール（NHTSAキャンペーン26V782）を巡り、ニュージャージー州とミシガン州で集団訴訟が起こされた。原告は、触媒コンバーターの不良で一酸化炭素が車内に入るおそれをフォードが知りながら十分に警告しなかったと主張している。NHTSAの記録では、対策は2027年8月の見込み。",
+   "source": "DAX Street",
+   "sourceUrl": "https://daxstreet.com/news/453153/ford-faces-class-action-lawsuits-over-carbon-monoxide-recall/",
+   "meta": [
+    "NHTSA 26V782",
+    "対策 2027年8月見込み"
+   ]
+  },
+  {
+   "rank": 14,
+   "field": "india",
+   "sec": "市場",
+   "badges": [],
+   "title": "インド株12月11日は反発、センセックスは765ポイント高の8万4605",
+   "summary": "12月11日のインド株は朝安から持ち直し、センセックスは765.42ポイント（0.91%）高の8万4605.19、ニフティ50は202.35ポイント（0.79%）高の2万5921.80で引けた。自動車、銀行、金融株が上昇を主導した。",
+   "source": "The Hawk",
+   "sourceUrl": "https://www.thehawk.in/share-market-today/2026-12-11",
+   "meta": [
+    "センセックス 84,605.19（12/11終値）",
+    "ニフティ 25,921.80"
+   ]
+  },
+  {
+   "rank": 15,
+   "field": "ad",
+   "sec": "ロボタクシー",
+   "badges": [
+    "us"
+   ],
+   "title": "テスラ、無人運行の累計走行距離が1200万マイルに　マイアミのサイバーキャブは1回5ドル",
+   "summary": "テスラは12月10日にマイアミでハンドルのないサイバーキャブの有償運行を始め、全乗車を5ドルとした。同社は監視なしの無人運行の累計走行距離が1200万マイルに達したと明らかにした。数日前には運行エリアを2倍以上に広げていた。",
+   "source": "Teslarati",
+   "sourceUrl": "https://teslarati.com/tesla-expands-driverless-cybercab-robotaxi-miami",
+   "meta": [
+    "運賃 一律5ドル",
+    "無人走行 累計1,200万マイル"
+   ],
+   "followup": {
+    "since": "2026-12-11",
+    "whatsNew": "運賃が一律5ドルであることと、無人運行の累計走行距離1200万マイルが判明した"
+   }
+  },
+  {
+   "rank": 16,
+   "field": "india",
+   "sec": "IT・AI",
+   "badges": [],
+   "title": "インドIT株が週間で3.8%上昇、今週はインドのインフレ統計とRBI議事要旨に注目",
+   "summary": "12月7〜11日の週にニフティIT指数は3.8%上昇して3万4191となり、ニフティ50の0.8%上昇を上回った。AI導入が新しいサービス需要を生むとの期待が支えとなった。今週はインドのインフレ統計とRBIの議事要旨の公表が予定されている。",
+   "source": "Upstox",
+   "sourceUrl": "https://upstox.com/news/market-news/trading/week-ahead-india-inflation-rbi-minutes-us-tech-earnings-and-global-rate-decisions-in-focus/article-204952/",
+   "meta": [
+    "ニフティIT 34,191（12/11週末）",
+    "週間 +3.8%"
+   ]
+  },
+  {
+   "rank": 17,
+   "field": "india",
+   "sec": "IT・AI",
+   "badges": [],
+   "title": "米国のH-1B賃金基準引き上げで、インドIT各社がビザ更新を絞る可能性",
+   "summary": "米国がH-1Bビザの賃金基準（prevailing wage）を引き上げるため、インドのIT企業はビザ更新をより選別する可能性があり、海外人件費が増える見通しと報じられた。一方で、インフォシス、HCLテック、ウィプロはAIを使った攻撃の増加を受け、自律型AIエージェントによるサイバーセキュリティ事業を強化している。",
+   "source": "India IPO",
+   "sourceUrl": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-12th-december-2026",
+   "meta": [
+    "H-1B 賃金基準の引き上げ"
+   ]
+  }
+ ],
+ "weekly": [
+  "米国株はCPIとAI投資の資金調達不安で12月10日に急落、日経平均も11日に2249円安",
+  "OpenAIがGPT-6.3 Astraを公開、Anthropicは次期モデルの事前学習を1月以降に延期",
+  "今週は日銀会合（17〜18日）で1.5%への利上げが焦点"
+ ]
+}
