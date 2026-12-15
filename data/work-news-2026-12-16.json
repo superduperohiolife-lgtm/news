@@ -1,0 +1,337 @@
+{
+ "date": "2026-12-16",
+ "sub": "水",
+ "cat": "work",
+ "articles": [
+  {
+   "rank": 1,
+   "field": "auto",
+   "sec": "品質不正",
+   "badges": [
+    "jp"
+   ],
+   "title": "ニデック、延期していた決算2期分と半期報告書を12月16日に公表へ",
+   "summary": "不正会計と品質不正を受けて延期していた2026年4〜6月期と7〜9月期の決算を、16日に公表すると15日に発表した。4〜9月期の半期報告書も関東財務局に提出する。8月は品質不正と監査の遅れ、11月は北米拠点の過去決算の訂正遅れを理由に延期していた。",
+   "insight": "品質不正に伴う顧客対応費用などが決算にどう織り込まれるかが、取引先にとっての確認点となる。",
+   "meta": [
+    "公表予定 12月16日",
+    "対象 4〜6月期・7〜9月期"
+   ],
+   "source": "時事通信",
+   "sourceUrl": "https://www.jiji.com/jc/article?k=2026121501166&g=eco",
+   "followup": {
+    "since": "2026-11-17",
+    "whatsNew": "12月16日に延期していた期限を前に、会社が決算2期分の公表と半期報告書の提出を同日に行うと発表した。"
+   }
+  },
+  {
+   "rank": 2,
+   "field": "ad",
+   "sec": "ADAS規制",
+   "badges": [],
+   "title": "EU加盟国、テスラの運転支援「Assisted Driving」を域内全体で承認する案を可決",
+   "summary": "EUの自動車技術委員会（TCMV）が12月15日、テスラのレベル2運転支援システム（米国名FSD Supervised）にオランダ当局RDWの認可を全27カ国へ広げる案を特定多数決で可決した。テスラは事前に名称の変更と速度に関する制限を受け入れたと報じられている。展開は欧州委員会の正式決定の公表後となる。",
+   "insight": "名称の変更まで求めた点は、運転支援機能の呼称に対する規制当局の姿勢を示す。",
+   "meta": [
+    "対象 EU27カ国",
+    "SAEレベル2",
+    "採決 12月15日"
+   ],
+   "source": "Electrek",
+   "sourceUrl": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/"
+  },
+  {
+   "rank": 3,
+   "field": "india",
+   "sec": "通商",
+   "badges": [
+    "us"
+   ],
+   "title": "インドと米国、暫定貿易協定の交渉が実質妥結　対象品の米関税は17%の見込み",
+   "summary": "両国は12月14日、暫定貿易協定の交渉が実質的に妥結したと発表した。対象となるインド製品の米関税は17%となる見込みで、最恵国待遇の関税は別途残る。自動車部品には通商拡大法232条に基づく優遇関税割当が設けられる。",
+   "insight": "両政府の発表文に税率の明記はないとの報道もあり、最終税率は協定文での確認が要る（要確認）。",
+   "meta": [
+    "米関税 17%の見込み",
+    "自動車部品 優遇関税割当"
+   ],
+   "source": "Forbes India",
+   "sourceUrl": "https://www.forbesindia.com/business/geopolitics/india-us-announce-interim-trade-deal-article/3001623"
+  },
+  {
+   "rank": 4,
+   "field": "auto",
+   "sec": "リコール",
+   "badges": [
+    "us",
+    "jp"
+   ],
+   "title": "マツダ、米国で14万2024台をリコール　交換用のタカタ製助手席エアバッグが破裂する恐れ",
+   "summary": "対象は2000年代中盤を中心とするMazda6、Mazdaspeed6、MPV、RX-8。以前のリコールで交換部品として装着されたタカタ製インフレーターが、高温多湿に長くさらされて劣化し、破裂する恐れがある。NHTSAが12月15日に公表した。",
+   "insight": "トヨタとホンダの11月のリコールに続くもので、過去の対策部品そのものが対象になっている。",
+   "meta": [
+    "対象 142,024台",
+    "過去リコールの交換部品"
+   ],
+   "source": "Reuters（Investing.com）",
+   "sourceUrl": "https://investing.com/news/stock-market-news/mazda-recalls-more-than-142000-us-vehicles-over-takata-air-bag-rupture-risk-nhtsa-says-5086786"
+  },
+  {
+   "rank": 5,
+   "field": "econ",
+   "sec": "米国市場",
+   "badges": [
+    "us"
+   ],
+   "title": "米国株12月14日は3指数そろって下落、ダウは494ドル安の4万8499ドル",
+   "summary": "12月14日終値はダウが494.33ドル安の48,499.55ドル、S&P500が81.59ポイント安の6,984.58。朝方の上昇が続かず、AI投資への懸念で半導体と大型ハイテクが売られ、利上げ観測を背景に銀行株も下げた。米国債利回りは小幅に低下した。",
+   "meta": [
+    "ダウ 48,499.55（14日終値）",
+    "S&P500 6,984.58（14日終値）"
+   ],
+   "source": "Closing Look",
+   "sourceUrl": "https://closinglook.substack.com/p/monday-december-14-2026"
+  },
+  {
+   "rank": 6,
+   "field": "econ",
+   "sec": "日本市場",
+   "badges": [
+    "jp"
+   ],
+   "title": "日経平均12月15日は485円安の5万8198円　米ハイテク株安を受け反落",
+   "summary": "12月15日終値は前日比485.35円安の58,198.21円。下げ幅は一時700円近くに広がったが、5万8000円割れの水準では買いが入った。個別では半数前後の銘柄が値上がりした。ドル円は16時30分時点で161.85円。",
+   "insight": "日銀の金融政策決定会合は17〜18日で、1.5%への利上げが広く予想されている。",
+   "meta": [
+    "日経平均 58,198.21円（15日終値）",
+    "ドル円 161.85円（15日16:30時点）"
+   ],
+   "source": "株探",
+   "sourceUrl": "https://kabutan.jp/news/marketnews/?b=n202612151022"
+  },
+  {
+   "rank": 7,
+   "field": "AI",
+   "sec": "製品",
+   "badges": [
+    "us"
+   ],
+   "title": "グーグル、日常業務を先回りでこなす「Geminiエージェント」を提供開始",
+   "summary": "予定の管理、緊急メールの通知、返信の下書き、価格比較、店舗への電話などを、連携したグーグルのアプリやウェブをまたいで実行する。米国、カナダ、オーストラリア、韓国の対象ユーザーに追加料金なしで順次提供する。Gemini Liveも世界で更新した。",
+   "insight": "日本は初期の提供国に含まれていない。",
+   "meta": [
+    "提供国 米・加・豪・韓",
+    "追加料金なし"
+   ],
+   "source": "AI Agent Store",
+   "sourceUrl": "https://aiagentstore.ai/ai-agent-news/this-week"
+  },
+  {
+   "rank": 8,
+   "field": "auto",
+   "sec": "人事",
+   "badges": [
+    "us"
+   ],
+   "title": "GM、製品責任者スターリング・アンダーソン氏を社長に　ロイス社長は副会長へ",
+   "summary": "GMが12月15日に発表した。アンダーソン氏はテスラ出身で、自動運転のオーロラを共同創業し、2025年6月にGMへ入社した。製品開発の全工程を統括し、車両・ソフトウェア製品とエンジニアリングも引き続き率いる。就任は1月。",
+   "insight": "バーラCEOの後継候補をめぐる観測が続くなかでの昇格となる。",
+   "meta": [
+    "就任 1月",
+    "前職 Aurora共同創業者"
+   ],
+   "source": "CNBC",
+   "sourceUrl": "https://cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html"
+  },
+  {
+   "rank": 9,
+   "field": "AI",
+   "sec": "製品",
+   "badges": [
+    "us"
+   ],
+   "title": "OpenAI、声や文字の指示でMacをリアルタイムに操作する「Skydive」を公開",
+   "summary": "ChatGPTが利用者のMacの画面を、音声またはテキストの指示に沿ってその場で操作する新しいインターフェース。12月14日（米国時間）に発表した。同じ時期にグーグルもエージェント機能を投入しており、パソコン操作の自動化で競争が強まっている。",
+   "meta": [
+    "対象 Mac",
+    "音声・テキスト指示"
+   ],
+   "source": "The Neuron",
+   "sourceUrl": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/"
+  },
+  {
+   "rank": 10,
+   "field": "AI",
+   "sec": "企業・産業",
+   "badges": [
+    "us"
+   ],
+   "title": "クラウドフレア、米AI大手と7年・86億ドル超の契約　うち79億ドルはCPU計算基盤",
+   "summary": "12月14日に発表した。契約は79億ドルのCPU計算インフラと、7億5000万ドル超のクラウドサービス利用枠からなる。相手企業の名前は「米国の有力AI企業」とだけ示した。同社はAIエージェントの処理でCPU需要が増えると説明している。",
+   "insight": "AI投資の対象がGPUだけでなくCPUにも広がっていることを示す契約である。",
+   "meta": [
+    "総額 86億ドル超",
+    "期間 7年"
+   ],
+   "source": "Cloudflare（SEC提出資料）",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm"
+  },
+  {
+   "rank": 11,
+   "field": "auto",
+   "sec": "通商・規制",
+   "badges": [
+    "us"
+   ],
+   "title": "中国商務省、コネクテッドカー規制法案をめぐり米自動車メーカーを呼び出し　GMを名指し",
+   "summary": "中国商務省は12日、米国の「2026年コネクテッドカー安全法案」に関して複数の米メーカーを呼び出したと明らかにし、GMだけを名指しした。GMは中国系メーカーの米国販売禁止を支持する一方、上海汽車との合弁を2047年まで更新している。",
+   "meta": [
+    "合弁更新 2047年まで",
+    "法案 Connected Vehicle Security Act"
+   ],
+   "source": "The Truth About Cars",
+   "sourceUrl": "https://www.thetruthaboutcars.com/cars/news-blog/gm-pushes-15-year-chinese-car-ban-it-just-renewed-abroad-45137458"
+  },
+  {
+   "rank": 12,
+   "field": "ad",
+   "sec": "ロボタクシー",
+   "badges": [
+    "us"
+   ],
+   "title": "Waymo、年内8000台の目標に3000台超届かない見通し　米専門メディアが試算",
+   "summary": "NHTSAへの届け出で、無人運行が可能な車両は11月20日受理のリコール時点で4,488台だった。6月の届け出の3,871台から1日約4台の増加で、このペースなら12月末は約4,650台にとどまる。8000台は報道ベースの目標で、見通しは同メディアの試算である。",
+   "meta": [
+    "届け出 4,488台",
+    "年末試算 約4,650台"
+   ],
+   "source": "EV",
+   "sourceUrl": "https://eletric-vehicles.com/waymo/waymo-on-pace-to-miss-reported-8000-robotaxi-goal-by-more-than-3000"
+  },
+  {
+   "rank": 13,
+   "field": "econ",
+   "sec": "企業決算",
+   "badges": [
+    "us"
+   ],
+   "title": "オラクルの第2四半期売上高は221億ドル、38%増　時間外で株価上昇",
+   "summary": "12月14日の米国市場の取引終了後に発表した。売上高は221億ドルで前年同期比38%増となり、新たなクラウド契約も公表した。株価は時間外取引で上昇した。AI投資の採算への懸念で市場全体が下げた日の発表だった。",
+   "meta": [
+    "売上高 221億ドル",
+    "前年同期比 +38%"
+   ],
+   "source": "When Do Markets Open",
+   "sourceUrl": "https://www.whendomarketsopen.com/market-history/2026-12-14/"
+  },
+  {
+   "rank": 14,
+   "field": "ad",
+   "sec": "ロボタクシー",
+   "badges": [
+    "us"
+   ],
+   "title": "Waymoの走行距離の49%が乗客なし　カリフォルニア州への9月分の報告で判明",
+   "summary": "Waymoがカリフォルニア州公益事業委員会に提出した報告によると、9月の走行1310万マイルのうち646万マイルは乗客が乗っていなかった。同社は車両拠点の増加などで、乗客を乗せた走行の割合は上がるとの見方を示している。",
+   "insight": "空車走行の比率は、ロボタクシー事業の採算と渋滞規制の両方で論点になる。",
+   "meta": [
+    "空車走行 646万マイル",
+    "総走行 1310万マイル（9月）"
+   ],
+   "source": "The Washington Times",
+   "sourceUrl": "https://washingtontimes.com/news/2026/dec/14/nearly-half-waymo-robotaxi-miles-riderless-california-report-says"
+  },
+  {
+   "rank": 15,
+   "field": "auto",
+   "sec": "規制",
+   "badges": [
+    "jp"
+   ],
+   "title": "国交省、排出ガス規制に粒子数（PN）の規制を導入　保安基準の細目告示を改正",
+   "summary": "国土交通省が12月15日に発表した。10月に示した改正案では、定格出力19kW以上560kW未満のディーゼル特殊自動車を対象に、粒子状物質の質量規制を強め、粒子数の規制を新設する内容だった。案の適用時期は新型車が2027年12月1日、継続生産車が2030年12月1日で、確定内容は(要確認)。",
+   "meta": [
+    "案の対象 ディーゼル特殊自動車",
+    "案の適用 新型車2027年12月1日"
+   ],
+   "source": "国土交通省",
+   "sourceUrl": "https://www.mlit.go.jp/pressrelease.html"
+  },
+  {
+   "rank": 16,
+   "field": "AI",
+   "sec": "モデル",
+   "badges": [],
+   "title": "DeepSeek、AIモデル「V4.1 Flash」の更新版を重み公開で提供",
+   "summary": "12月14日付の更新版「V4.1-Flash-1214」で、モデルの重みを公開した。開発作業の評価「SWE-sweep」で13.1%となり、GPT-6.2 Solの11.6%を上回ったとされる。数値は二次報道によるもので、第三者の検証は(要確認)。",
+   "meta": [
+    "SWE-sweep 13.1%",
+    "オープンウェイト"
+   ],
+   "source": "wpnews",
+   "sourceUrl": "https://wpnews.pro/news/ai-news-december-15-2026-deepseek-flash-1214-tops-swe-sweep-at-13-1-google-and"
+  },
+  {
+   "rank": 17,
+   "field": "india",
+   "sec": "市場",
+   "badges": [],
+   "title": "インド株12月15日は続落、センセックスは143ポイント安の8万4459",
+   "summary": "12月15日終値はセンセックスが142.64ポイント安の84,459.91、ニフティ50が30.90ポイント安の25,900.60。米国との暫定貿易協定を好感して朝方は約300ポイント上げたが、続かなかった。ルピーは朝方、対ドルで20パイサ上昇した。",
+   "meta": [
+    "センセックス 84,459.91（15日終値）",
+    "ニフティ 25,900.60（15日終値）"
+   ],
+   "source": "The Hawk（IANS）",
+   "sourceUrl": "https://www.thehawk.in/share-market-today/2026-12-15"
+  },
+  {
+   "rank": 18,
+   "field": "auto",
+   "sec": "知財",
+   "badges": [],
+   "title": "BYD、JLR「ディフェンダー」の意匠権の有効性を英裁判所で争う",
+   "summary": "BYDが英国の裁判所で、JLRが持つディフェンダーの意匠権に異議を申し立てた。これに先立ちオランダの裁判所は、BYDの「Ti7」がディフェンダーの意匠を侵害すると判断し、EUでの販売を禁じていた。",
+   "meta": [
+    "対象車 BYD Ti7",
+    "先行判断 オランダ・EU販売禁止"
+   ],
+   "source": "Automotive News",
+   "sourceUrl": "https://www.autonews.com/news/"
+  },
+  {
+   "rank": 19,
+   "field": "econ",
+   "sec": "物価・金利",
+   "badges": [
+    "us"
+   ],
+   "title": "米生産者物価、コアが市場予想を上回る　2027年の追加利上げ観測が強まる",
+   "summary": "コアの生産者物価が予想を上回り、FRBが2027年に複数回の利上げに動くとの警戒が広がった。12月15日の米国株は取引時間中にダウが一時400ドル安となり、エヌビディアは年初来安値をつけた。いずれも取引時間中の値で、終値ではない。",
+   "meta": [
+    "ダウ 一時400ドル安（15日取引時間中）"
+   ],
+   "source": "CNBC",
+   "sourceUrl": "https://cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+  },
+  {
+   "rank": 20,
+   "field": "india",
+   "sec": "IT・AI",
+   "badges": [
+    "us"
+   ],
+   "title": "米印暫定協定、インドのAI・データセンター投資には追い風　H-1Bビザの緩和は含まず",
+   "summary": "AI関連のハードウェアやデータセンターの費用が下がる可能性がある一方、IT人材が求めてきたH-1Bビザの緩和は盛り込まれなかった。発表内容にTCSやインフォシスなどIT大手の増収を保証するものはないと、現地紙は分析している。",
+   "meta": [
+    "H-1B緩和 なし"
+   ],
+   "source": "The Free Press Journal",
+   "sourceUrl": "https://www.freepressjournal.in/tech/india-us-trade-deal-how-will-it-impact-indias-tech-it-sectors"
+  }
+ ],
+ "weekly": [
+  "ニデック、延期していた決算2期分と半期報告書を12月16日に公表へ",
+  "EU加盟国がテスラの運転支援を域内全体で承認する案を可決、展開は欧州委の正式決定後",
+  "インドと米国の暫定貿易協定が実質妥結、自動車部品に優遇関税割当"
+ ]
+}
