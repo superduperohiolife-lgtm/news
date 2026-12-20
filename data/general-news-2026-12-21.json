@@ -32,7 +32,7 @@
         "都心の初雪は平年より14日早い",
         "23区で多い所5センチ予想"
       ],
-      "source": "福井新聞",
+      "source": "福井新聞（運休区間はmediadogs.jp）",
       "sourceUrl": "https://www.fukuishimbun.co.jp/articles/-/2777248",
       "followup": {
         "since": "2026-12-18",
@@ -165,15 +165,15 @@
       "badges": [
         "jp"
       ],
-      "title": "全国高校駅伝、男子は埼玉栄が39年ぶり優勝　女子は長野東が大会新で3連覇",
-      "summary": "20日に京都で行われた全国高校駅伝で、男子は埼玉栄が2時間1分27秒で39年ぶりの優勝。2位の佐久長聖とは3秒差。女子は長野東が1時間5分57秒の大会新記録で3連覇。",
+      "title": "全国高校駅伝、男子は埼玉栄が39年ぶり優勝　女子は長野東が大会新記録",
+      "summary": "20日に京都で行われた全国高校駅伝で、男子は埼玉栄が2時間1分27秒で39年ぶりの優勝。2位の佐久長聖とは3秒差。女子は長野東が1時間5分57秒の大会新記録で優勝。",
       "insight": "男子3位は洛南、女子2位は大阪薫英女学院。",
       "meta": [
         "男子は3秒差の決着",
         "女子は高校最高・大会新"
       ],
-      "source": "スポーツ速報サイト sposoku",
-      "sourceUrl": "https://www.sposoku.com/koukouekiden/"
+      "source": "oyaji-sports.com（結果速報まとめ）",
+      "sourceUrl": "https://oyaji-sports.com/2026/09/16/zenkoku-koukou-ekiden-2026/"
     }
   ],
   "weekly": [
