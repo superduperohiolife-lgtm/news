@@ -1,0 +1,338 @@
+{
+ "date": "2026-12-21",
+ "sub": "月",
+ "cat": "work",
+ "articles": [
+  {
+   "rank": 1,
+   "field": "auto",
+   "sec": "品質不正",
+   "badges": [
+    "jp"
+   ],
+   "title": "ニデック子会社の冷蔵庫部品に法令違反　6社が約2230万台分の自主回収を届け出、2019年に把握も申告せず",
+   "summary": "18日に公表された。ニデックインスツルメンツ製の自動製氷機用の給水ポンプで、一部の歯車から食品衛生法の材質基準(1グラムあたり500マイクログラム)を超えるビスフェノールA類が検出された。同社は2019年6月に社内調査で違反を把握したが、納入先に申告していなかった。厚生労働省は冷蔵庫の使用継続に支障はないとしており、健康被害の報告もない。",
+   "insight": "部品メーカーが違反を知りながら納入先に伝えなかった事例で、完成車メーカーの仕入先管理にもそのまま当てはまる。台数は製造・販売台数で、基準を超えた部品が使われた台数ではない。",
+   "meta": [
+    "届け出 6社・約2230万台分",
+    "検出 最大830μg/g(基準500)",
+    "車載品ではない"
+   ],
+   "source": "coki",
+   "sourceUrl": "https://coki.jp/article/column/102518/",
+   "followup": {
+    "since": "2026-11-17",
+    "whatsNew": "調査委員会が9月に認定した重要品質事案の1つが消費者向けに公表され、納入先6社の自主回収に発展した。"
+   }
+  },
+  {
+   "rank": 2,
+   "field": "econ",
+   "sec": "金融政策",
+   "badges": [
+    "jp"
+   ],
+   "title": "日銀、政策金利を1.5%へ引き上げ決定　賛成7・反対2、年3回の利上げは37年ぶり",
+   "summary": "18日の金融政策決定会合で、政策金利を1.25%程度から1.5%程度に引き上げた。適用は21日から。植田総裁は会見で、円安が物価に与える影響は大きいとし、為替の動きを政策判断の「非常に重要な要因の一つ」と述べた。次の利上げの時期やペースは決まっていないとも説明したと報じられた。",
+   "meta": [
+    "1.25%→1.5%",
+    "採決 7対2",
+    "21日から適用"
+   ],
+   "source": "中日新聞",
+   "sourceUrl": "https://www.chunichi.co.jp/article/1355253",
+   "followup": {
+    "since": "2026-12-14",
+    "whatsNew": "見通しの段階から正式決定となり、採決が7対2だったことと総裁の為替への発言が明らかになった。"
+   }
+  },
+  {
+   "rank": 3,
+   "field": "auto",
+   "sec": "リコール",
+   "badges": [
+    "us"
+   ],
+   "title": "フォード、米国でマスタング34万3122台をリコール　助手席エアバッグが正しく開かないおそれ",
+   "summary": "NHTSAが18日に公表した。対象は2018〜2023年に製造された一部のマスタング。助手席エアバッグが膨らむとき、計器盤のふたが設計どおりに開かない可能性がある。フォードは負傷1件の報告を把握しており、対策は開発中としている。",
+   "meta": [
+    "対象 34万3122台",
+    "負傷報告 1件",
+    "対策は開発中"
+   ],
+   "source": "Reuters(NewsBreak)",
+   "sourceUrl": "https://www.newsbreak.com/reuters-555486/5077570762925-ford-recalls-more-than-343-100-mustangs-in-the-us-over-airbag-deployment-issue-nhtsa-says"
+  },
+  {
+   "rank": 4,
+   "field": "econ",
+   "sec": "通商",
+   "badges": [
+    "us"
+   ],
+   "title": "米国のカナダ製自動車への50%関税、1月1日の期限を延期する可能性　駐カナダ米大使が発言",
+   "summary": "フックストラ大使は17日、通商交渉が進めば期限を短期間延ばす可能性があると述べた。一方で、カナダは関税の警告を「非常に真剣に」受け止めるべきだとも語った。トランプ大統領は8月、カナダ製の乗用車・トラック・部品への関税を50%に上げると表明したが、大統領令はまだ出ていない。GM、フォード、ステランティスは両政府に合意を求めている。",
+   "insight": "実施されれば、北米で国境を越えて動く部品の調達費に直接影響する。",
+   "meta": [
+    "期限 2027年1月1日",
+    "実施は未確定"
+   ],
+   "source": "AP(WCAX)",
+   "sourceUrl": "https://www.wcax.com/2026/12/18/trump-could-delay-50-tariffs-canadian-vehicles-us-ambassador-says/"
+  },
+  {
+   "rank": 5,
+   "field": "AI",
+   "sec": "規制・ガバナンス",
+   "badges": [
+    "us"
+   ],
+   "title": "Anthropic、次期OpusでLLMの事前学習の研究を遮断へ　安全策か競合の締め出しかで論争",
+   "summary": "共同創業者のサム・マキャンドリッシュ氏が18日に発表した。遮断されたときは利用者に通知し、旧モデルで作業を続けられるようにする。AI研究のすべてが対象ではなく、金融モデルなどの開発は妨げない方針。Epic GamesのCEOらは、競争を妨げる行為だと批判している。",
+   "meta": [
+    "対象 次期Opus",
+    "遮断時は利用者に通知"
+   ],
+   "source": "TechCrunch",
+   "sourceUrl": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+  },
+  {
+   "rank": 6,
+   "field": "econ",
+   "sec": "市場",
+   "badges": [
+    "us"
+   ],
+   "title": "米国株12月18日は3日続伸、S&P500は1.46%高の7301　週間では3.3%上昇",
+   "summary": "18日終値はダウが600.84ドル高の4万9574.63ドル、ナスダック総合が1.92%高の2万4888.18だった。S&P500は3日間で約5.9%上昇し、10月6日につけた最高値との差は約6.6%に縮まった。米10年国債利回りは約4.98%と高い水準が続いている。",
+   "meta": [
+    "12月18日終値",
+    "S&P500 7,301.33",
+    "米10年債 約4.98%"
+   ],
+   "source": "The Company Chronicle",
+   "sourceUrl": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+  },
+  {
+   "rank": 7,
+   "field": "econ",
+   "sec": "市場",
+   "badges": [
+    "jp"
+   ],
+   "title": "日経平均12月18日は716円高の6万482円　日銀の利上げは織り込み済みで6万円台を回復",
+   "summary": "18日終値は前日比716円39銭高の6万482円35銭で、続伸した。前日の米国株高を受けて朝から買いが先行し、前場は6万352円で終えた。昼休みに日銀の利上げが発表されたが、後場の値動きは小さかった。TOPIXは28.41ポイント高の3844.38だった。",
+   "meta": [
+    "12月18日終値",
+    "日経平均 60,482.35円"
+   ],
+   "source": "OANDA証券",
+   "sourceUrl": "https://www.oanda.jp/lab-education/market_news/mn_1049722_202612181753/"
+  },
+  {
+   "rank": 8,
+   "field": "AI",
+   "sec": "モデル・製品",
+   "badges": [
+    "us"
+   ],
+   "title": "Google、軽量モデル「Gemini Helium」を公開　コーディング費用を20〜30%削減とうたう",
+   "summary": "Googleは、前のモデルHydrogenに比べて費用が下がり、応答は最大2倍速いと説明している。大きなモデルが計画を立て、Heliumがバグ修正やコードの確認といった小さな作業を受け持つ使い方を想定する。Geminiアプリ、検索、Workspaceに順次展開する。性能と費用の数値は同社の発表による。",
+   "meta": [
+    "費用 20〜30%減(同社発表)",
+    "速度 最大2倍(同社発表)"
+   ],
+   "source": "Rio Rundown",
+   "sourceUrl": "https://riorundown.substack.com/p/ai-news-dec-19-2026-open-models-and"
+  },
+  {
+   "rank": 9,
+   "field": "ad",
+   "sec": "事故・当局調査",
+   "badges": [
+    "us"
+   ],
+   "title": "テスラのロボタクシー、テキサス州2都市で配車停止　無人のサイバーキャブが防護設備に衝突",
+   "summary": "オースティン近郊のラウンドロックで15日、乗客のいないサイバーキャブが道路の衝撃緩和設備にぶつかった。けが人はいない。その後、ラウンドロックとフルーガービルはアプリで「サービス停止」と表示された。どちらも約2週間前に加わったばかりの地域だった。テスラは事故との関係や再開時期を公表しておらず、一部で配車が戻ったとの報道もある(要確認)。",
+   "insight": "16日のマイアミビーチでの歩道進入と同じ週に起きており、区域を広げる速さと走行の検証が釣り合っているかが問われる。",
+   "meta": [
+    "事故 12月15日",
+    "けが人なし"
+   ],
+   "source": "CBS Austin",
+   "sourceUrl": "https://cbsaustin.com/news/local/tesla-robotaxi-app-blocks-rides-in-round-rock-and-pflugerville-after-cybercab-crash"
+  },
+  {
+   "rank": 10,
+   "field": "auto",
+   "sec": "企業動向・M&A",
+   "badges": [
+    "jp"
+   ],
+   "title": "インド部品大手マザーサン、曙ブレーキの子会社化に向け資本業務提携と伝えられる",
+   "summary": "自動車調査会社マークラインズが18日付の業界ニュースで伝えた。マザーサンは、IMIの過半数の株式を取得することも発表したという。出資額、比率、完了時期は確認できていない(要確認)。",
+   "insight": "ブレーキ部品の供給元の資本が変わる案件で、採用している完成車メーカーは供給と品質の体制を確認する必要がある。",
+   "meta": [
+    "条件は要確認"
+   ],
+   "source": "マークラインズ",
+   "sourceUrl": "https://www.marklines.com/ja/e-newsletter/latest-contents-20261218"
+  },
+  {
+   "rank": 11,
+   "field": "AI",
+   "sec": "企業動向",
+   "badges": [
+    "us"
+   ],
+   "title": "Anthropic、時価総額が初めて2兆ドルを超える　21日にナスダック100へ採用",
+   "summary": "18日の終値は約12.8%高の155.07ドルだった。11月の上場時の時価総額は約1.8兆ドルで、Metaを上回る規模になった。指数への採用を前にした買いと、ハイテク株全体の回復が背景とされる。",
+   "meta": [
+    "12月18日終値",
+    "時価総額 2兆ドル超"
+   ],
+   "source": "CNBC",
+   "sourceUrl": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+  },
+  {
+   "rank": 12,
+   "field": "india",
+   "sec": "通商・自動車",
+   "badges": [],
+   "title": "インド、EU製乗用車の低関税枠で既存の欧州メーカーを優先できる権利を確保　中国勢の利用を警戒",
+   "summary": "16日に署名したEUとの自由貿易協定の詳細が分かった。中国メーカーがEUの工場を経由してインドに輸出するのを防ぐため、インドは低関税枠の対象を従来の欧州メーカーに絞れる。枠はエンジン車など年10万台から始まり、EVとプラグインハイブリッド車の関税引き下げは5年目から始まる。",
+   "meta": [
+    "初年度の枠 10万台",
+    "EVは5年目から"
+   ],
+   "source": "Business Standard",
+   "sourceUrl": "https://www.business-standard.com/amp/economy/news/india-eu-fta-china-on-mind-duty-tariff-quota-to-cover-some-eu-carmakers-126121701491_1.html",
+   "followup": {
+    "since": "2026-12-17",
+    "whatsNew": "低関税枠を既存の欧州メーカーに絞れる規定と、初年度の枠の台数、EVの扱いが明らかになった。"
+   }
+  },
+  {
+   "rank": 13,
+   "field": "auto",
+   "sec": "リコール",
+   "badges": [
+    "us"
+   ],
+   "title": "ラム、ピックアップ6万2874台を米国でリコール　エアバッグのガス発生装置が破裂するおそれ",
+   "summary": "NHTSAへの届け出によると、対象はラム1500が2万8756台、2500が2万5444台、3500が8644台など。ステランティスは、実際に不具合があるのは約0.1%と推定している。事故や負傷は把握していないという。米国以外の車両も対象に含まれる。",
+   "meta": [
+    "対象 6万2874台",
+    "不具合率 約0.1%(推定)"
+   ],
+   "source": "EDC TIPS",
+   "sourceUrl": "https://www.edctips.com/616106/ram-airbag-recall-affects-62874-trucks-in-the-u-s/"
+  },
+  {
+   "rank": 14,
+   "field": "ad",
+   "sec": "ADAS・企業動向",
+   "badges": [
+    "jp"
+   ],
+   "title": "トヨタ、AI中心の運転支援「レベル2++」の投入が近いと豪メディアが報道",
+   "summary": "CarsGuideが18日に報じた。世界で約4000万台のつながる車から集めた走行データでAIを学習させ、ルールに基づく安全の仕組みも併用する。テスラの監視付きFSDや小鵬汽車のシステムに対抗する位置づけとされる。搭載車種と時期は本記事では確認できていない(要確認)。",
+   "meta": [
+    "学習データ 約4000万台"
+   ],
+   "source": "CarsGuide",
+   "sourceUrl": "https://carsguide.com.au/car-news/toyota-confirms-self-driving-tech-is-imminent-with-ai-based-system-to-take-on-teslas-full"
+  },
+  {
+   "rank": 15,
+   "field": "auto",
+   "sec": "生産",
+   "badges": [
+    "jp"
+   ],
+   "title": "11月の国内自動車生産は7.1%増　RAV4の増産でトヨタが11.2%増、マツダと三菱は減少",
+   "summary": "マークラインズの集計による。トヨタグループは31万9743台、ホンダは1.7%増の6万320台、日産は9.4%増の5万9096台、スバルは33.5%増の5万3626台だった。一方、マツダは12.2%減、三菱は11.0%減となった。",
+   "meta": [
+    "国内 +7.1%",
+    "RAV4 4万8937台"
+   ],
+   "source": "マークラインズ",
+   "sourceUrl": "https://www.marklines.com/ja/e-newsletter/latest-contents-20261218"
+  },
+  {
+   "rank": 16,
+   "field": "AI",
+   "sec": "モデル・製品",
+   "badges": [
+    "us"
+   ],
+   "title": "OpenAI、映像も扱える音声AI「GPT-Live-1.2」を公開　ChatGPTとAPIで提供",
+   "summary": "話しながら相手の音声とカメラ映像、スマートフォンの共有画面を同時に処理できる。複雑な推論は別のモデルに任せる仕組み。API料金は映像込みで1分0.07ドルと伝えられている(要確認)。",
+   "meta": [
+    "ChatGPT・API対応"
+   ],
+   "source": "Sam on AI",
+   "sourceUrl": "https://samonai.substack.com/p/ai-brief-december-19-2026"
+  },
+  {
+   "rank": 17,
+   "field": "india",
+   "sec": "市場",
+   "badges": [],
+   "title": "インド株12月18日は小幅高、ニフティは2万5728　週間では0.5%下落",
+   "summary": "18日終値はセンセックスが67.85ポイント高の8万3654.40、ニフティ50が68.30ポイント高の2万5728.55だった。国営銀行株が上昇を引っ張り、IT株は6日続いた下落が止まった。原油高が重荷となり、週間では両指数とも下げた。",
+   "meta": [
+    "12月18日終値",
+    "センセックス 83,654.40"
+   ],
+   "source": "NewsDrum",
+   "sourceUrl": "https://www.newsdrum.in/business/sensex-nifty-stock-market-closing-december-18-2026-12921959"
+  },
+  {
+   "rank": 18,
+   "field": "econ",
+   "sec": "商品",
+   "badges": [],
+   "title": "ブレント原油は12月18日に90ドル前後　ホルムズ海峡の輸送不安で前日に4%上昇",
+   "summary": "北海ブレントは17日の清算値が4.04%高の1バレル89.66ドル、米国産WTIは4.05%高の81.51ドルだった。18日もブレントは90ドル前後で推移した。海運への攻撃で供給への不安が強まっている。",
+   "meta": [
+    "ブレント 89.66ドル(17日清算値)"
+   ],
+   "source": "House of Saud",
+   "sourceUrl": "https://houseofsaud.com/brent-near-90-after-four-percent-oil-rally-december-2026/"
+  },
+  {
+   "rank": 19,
+   "field": "ad",
+   "sec": "ロボタクシー",
+   "badges": [],
+   "title": "百度の「Apollo Go」、ドバイの営業区域を200平方キロメートルに拡大",
+   "summary": "15日の発表によると、新たに3地区を加え、毎日の営業時間も午前7時から午後11時までに延ばした。ドバイでは2026年3月に運転者のいない有償運行を始めている。香港や英国など右ハンドルの市場でも試験を進めている。",
+   "meta": [
+    "区域 200平方km",
+    "営業 7〜23時"
+   ],
+   "source": "Gasgoo",
+   "sourceUrl": "https://autonews.gasgoo.com/articles/news/apollo-go-expands-dubai-robotaxi-service-area-to-200-square-kilometers-extends-operating-hours-2133741278600556545"
+  },
+  {
+   "rank": 20,
+   "field": "india",
+   "sec": "自動車市場",
+   "badges": [],
+   "title": "インドの11月自動車生産は0.2%減　スズキ2.4%減、トヨタ22.5%減、ホンダは約2倍",
+   "summary": "マークラインズの集計による。最大手のスズキは20万2810台、トヨタは2万6894台だった。現代・起亜は5.5%増の10万1314台、マヒンドラは3.8%増の5万8764台。ホンダはSUV「エレベイト」の増産で1万659台に増えた。",
+   "meta": [
+    "全体 -0.2%",
+    "ホンダ +107.8%"
+   ],
+   "source": "マークラインズ",
+   "sourceUrl": "https://www.marklines.com/ja/e-newsletter/latest-contents-20261218"
+  }
+ ],
+ "weekly": [
+  "ニデック子会社の冷蔵庫部品で法令違反、6社が約2230万台分の自主回収を届け出",
+  "日銀が政策金利を1.5%へ引き上げ、年3回の利上げは37年ぶり",
+  "フォードがマスタング34万3122台をエアバッグの不具合で米国リコール"
+ ]
+}
