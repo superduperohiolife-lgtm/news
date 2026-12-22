@@ -1,0 +1,282 @@
+{
+ "date": "2026-12-23",
+ "sub": "水",
+ "cat": "work",
+ "articles": [
+  {
+   "rank": 1,
+   "field": "AI",
+   "sec": "モデル・製品",
+   "badges": [
+    "us"
+   ],
+   "title": "Anthropic、「Claude Opus 5.6」「Sonnet 5.6」を発表　トークン単価は据え置き",
+   "summary": "Anthropicが12月21日（米国時間）、新モデルOpus 5.6とSonnet 5.6を発表した。トークン単価は前モデルと同じで、Sonnet 5.6は無料プランの既定モデルになった。同社はOpus 5.6がGPT-6.3 AstraやGemini 4 Neonを複数のベンチマークで上回ると主張している（会社発表）。",
+   "insight": "同日にOpenAIも新モデルを発表しており、競争の間隔が一段と短くなっている",
+   "meta": [
+    "API ID claude-opus-5-6 / claude-sonnet-5-6",
+    "価格 据え置き"
+   ],
+   "source": "The Decoder",
+   "sourceUrl": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"
+  },
+  {
+   "rank": 2,
+   "field": "AI",
+   "sec": "規制・ガバナンス",
+   "badges": [
+    "us"
+   ],
+   "title": "対中AI半導体の輸出規制強化法案、米下院でも可決　東京市場で半導体株に売り",
+   "summary": "上院に続き、米下院でも先端半導体の輸出規制を強める法案が可決された。22日の東京市場ではこれが利益確定売りのきっかけとなり、半導体や電子部品などAI関連株が下落した。",
+   "source": "株探ニュース",
+   "sourceUrl": "https://kabutan.jp/news/marketnews/?b=n202612221294",
+   "followup": {
+    "since": "2026-12-22",
+    "whatsNew": "上院に続き下院でも可決され、市場で半導体株の売り材料になった"
+   }
+  },
+  {
+   "rank": 3,
+   "field": "econ",
+   "sec": "市場",
+   "badges": [
+    "jp"
+   ],
+   "title": "日経平均12月22日は425円安の6万1013円　4日ぶり反落、TOPIXは上昇",
+   "summary": "22日の日経平均は前日比425.16円（0.69%）安の6万1013.60円で、4日ぶりに反落した。AI・半導体株が売られた一方、TOPIXは11.82ポイント高の3921.51と上昇し、33業種中23業種が上がった。東証プライムの売買代金は7兆314億円（概算）。",
+   "meta": [
+    "日経平均 61,013.60（12/22終値）",
+    "TOPIX 3,921.51（12/22終値）"
+   ],
+   "source": "株探ニュース",
+   "sourceUrl": "https://kabutan.jp/news/marketnews/?b=n202612221294"
+  },
+  {
+   "rank": 4,
+   "field": "ad",
+   "sec": "ロボタクシー",
+   "badges": [
+    "us"
+   ],
+   "title": "Waymo、週の乗車が92.5万回を超える　車両は7000台超に",
+   "summary": "Waymoは22日、先週の乗車回数が92万5000回を超えたと明らかにした。車両数は7000台を超え、年末までに週100万回とする目標に近づいている。",
+   "meta": [
+    "週乗車 92.5万回超",
+    "車両 7,000台超"
+   ],
+   "source": "EV (eletric-vehicles.com)",
+   "sourceUrl": "https://eletric-vehicles.com/waymo/waymo-fleet-tops-7000-robotaxis-as-weekly-rides-reach-925000"
+  },
+  {
+   "rank": 5,
+   "field": "econ",
+   "sec": "市場",
+   "badges": [
+    "us"
+   ],
+   "title": "米国株12月21日はダウ225ドル高、S&P500は0.66%高　4日続伸",
+   "summary": "21日の米国市場はダウ平均が225.20ドル高の4万9799.83ドル、S&P500が0.66%高の7349.16で取引を終えた。AI関連株の買い戻しが続いた。22日は半導体株の上昇が一服し、主要指数は安く始まった（22日朝時点）。",
+   "meta": [
+    "ダウ 49,799.83（12/21終値）",
+    "S&P500 7,349.16（12/21終値）"
+   ],
+   "source": "Yahoo Finance (Zacks)",
+   "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-22-105700499.html"
+  },
+  {
+   "rank": 6,
+   "field": "auto",
+   "sec": "企業動向",
+   "badges": [],
+   "title": "ステランティス、仏工場の操業停止を延長　レンヌは2月を全休、CES 2027も出展取りやめ",
+   "summary": "ステランティスは在庫の積み上がりを受け、レンヌ工場を2月の1カ月間止め、ソショー、ミュルーズ、ポワシーの停止期間も延ばす。コスト削減の一環としてCES 2027への出展も取りやめ、フィローザCEOの基調講演も中止した。",
+   "meta": [
+    "レンヌ 2月全休",
+    "CES 2027 出展中止"
+   ],
+   "source": "Automotive News",
+   "sourceUrl": "https://www.autonews.com/news/"
+  },
+  {
+   "rank": 7,
+   "field": "econ",
+   "sec": "為替",
+   "badges": [
+    "jp"
+   ],
+   "title": "円相場は1ドル=161円台後半で小動き　介入への警戒で慎重な取引",
+   "summary": "22日の東京外国為替市場で、午後5時時点の円相場は前日比21銭の円高・ドル安となる1ドル=161円52〜54銭だった。為替介入への警戒感から、値動きは小幅にとどまった。",
+   "meta": [
+    "161.52〜54円（12/22 17時）"
+   ],
+   "source": "NHK",
+   "sourceUrl": "https://news.web.nhk/newsweb/na/nd-20261222de95887"
+  },
+  {
+   "rank": 8,
+   "field": "india",
+   "sec": "市場",
+   "badges": [],
+   "title": "インド株12月22日は続落、センセックスは446ポイント安の8万2831",
+   "summary": "センセックスは前日比446.26ポイント（0.54%）安の8万2831.56、ニフティ50は97.35ポイント安の2万5465.20となり、2日続けて下げた。ブレント原油が1バレル90ドル前後にあることや、米国の金利が高止まりしていることが重荷になった。終値を8万2806.55と伝える媒体もある（要確認）。",
+   "meta": [
+    "Sensex 82,831.56（12/22終値・要確認）",
+    "Nifty50 25,465.20（12/22終値・要確認）"
+   ],
+   "source": "HDFC Sky",
+   "sourceUrl": "https://hdfcsky.com/news/market-close-report-today-december-22-2026-sensex-nifty-decline-for-second-day-as-oil-remains-on-boil"
+  },
+  {
+   "rank": 9,
+   "field": "ad",
+   "sec": "ADAS規制",
+   "badges": [],
+   "title": "テスラの運転支援「TAD」、ドイツが承認　EUの承認後で最初の国",
+   "summary": "ドイツ当局は、テスラの運転支援機能「Tesla Assisted Driving（TAD）」を12月22日付で承認したと発表した。12月15日のEU全体での採決を受け、加盟国として最初の承認となった。",
+   "source": "Teslarati",
+   "sourceUrl": "https://teslarati.com/tesla-assisted-driving-gets-first-approval-following-eu-wide-green-light-germany"
+  },
+  {
+   "rank": 10,
+   "field": "AI",
+   "sec": "企業動向",
+   "badges": [
+    "us"
+   ],
+   "title": "OpenAI、新しい能力を一部企業に先行提供する「Voyager」を開始　まずGPT-Ada",
+   "summary": "OpenAIは12月21日、選ばれた企業や研究機関に開発中の能力を先行して提供する枠組み「Voyager」を発表した。最初の対象はGPT-Adaで、一般向けAPIとしての提供ではない。",
+   "source": "join.dev",
+   "sourceUrl": "https://join.dev/news/ai/2026-12-22/"
+  },
+  {
+   "rank": 11,
+   "field": "ad",
+   "sec": "ロボタクシー",
+   "badges": [
+    "us"
+   ],
+   "title": "Zoox、サンフランシスコで無人タクシーの有料運行をCPUCに申請　テスラに先行",
+   "summary": "Zooxは、サンフランシスコで無人のロボタクシーを有料運行するため、カリフォルニア州公益事業委員会（CPUC）に申請した。異議申し立ての期限は1月7日。同州で無人走行試験の許可をまだ待っているテスラより先に進んだ形となる。",
+   "meta": [
+    "異議期限 1月7日"
+   ],
+   "source": "Drive Tesla Canada",
+   "sourceUrl": "https://driveteslacanada.ca/news/zoox-cpuc-paid-driverless-rides-san-francisco"
+  },
+  {
+   "rank": 12,
+   "field": "india",
+   "sec": "IT・AI",
+   "badges": [],
+   "title": "インドIT株が下落　CLSAが10〜12月期の利益率悪化を警告",
+   "summary": "TCSやインフォシスなどのインドIT株が22日に下げた。CLSAは10〜12月期の需要はおおむね横ばいとみる一方、ルピーが四半期初めから対ドルで約4%上昇しており、利益率を押し下げると指摘した。",
+   "meta": [
+    "ルピー 四半期初来 約4%高"
+   ],
+   "source": "CNBC TV18 (TradingView)",
+   "sourceUrl": "https://www.tradingview.com/news/cnbctv:8b522d5e5094b:0/"
+  },
+  {
+   "rank": 13,
+   "field": "auto",
+   "sec": "通商",
+   "badges": [],
+   "title": "英国とEU、EVの原産地規則による関税を再び延期　少なくとも2028年末まで無関税",
+   "summary": "英国とEUは、ブレグジット後のEV関税の適用を再び延期することで合意した。条件を満たすEVと電池は、少なくとも2028年末まで英EU間で関税ゼロが続く。",
+   "source": "新浪汽車",
+   "sourceUrl": "https://k.sina.com.cn/article_7857201856_1d45362c001908xnnp.html"
+  },
+  {
+   "rank": 14,
+   "field": "auto",
+   "sec": "SDV・車載AI",
+   "badges": [],
+   "title": "ボッシュとマイクロソフト、AIコックピットで協業を拡大　CES 2027で共通基盤を公開へ",
+   "summary": "ボッシュはマイクロソフトとAIコックピットの分野で協業を広げると発表した。両社で作る共通プラットフォームをCES 2027で初めて公開する。",
+   "source": "マークラインズ",
+   "sourceUrl": "https://www.marklines.com/ja/e-newsletter/latest-contents-20261222"
+  },
+  {
+   "rank": 15,
+   "field": "india",
+   "sec": "自動車",
+   "badges": [],
+   "title": "インドのEV乗用車、2026年の伸びの約7割をタタとマヒンドラが占める",
+   "summary": "2026年1〜11月のインドのEV乗用車登録は前年より約15万台増え、そのうちタタ・モーターズが6万2854台、マヒンドラが4万1657台分を占めた。両社はバッテリーを貸し出す方式（BaaS）などで購入時の負担を下げている。",
+   "meta": [
+    "タタ +62,854台",
+    "マヒンドラ +41,657台"
+   ],
+   "source": "Autocar Professional",
+   "sourceUrl": "https://www.autocarpro.in/news/tata-motors-mahindra-account-for-nearly-70-percent-of-indias-electric-car-market-growth-in-2026-136273"
+  },
+  {
+   "rank": 16,
+   "field": "auto",
+   "sec": "新車・EV",
+   "badges": [
+    "jp"
+   ],
+   "title": "レクサス、3列シートの新型BEV「TZ」を発売",
+   "summary": "レクサスが3列シートの新型電気自動車（BEV）「TZ」を発売した。全員が快適に乗れることを打ち出している。価格や航続距離は出典で確認できていない。",
+   "source": "@DIME（carview!）",
+   "sourceUrl": "https://carview.yahoo.co.jp/news/"
+  },
+  {
+   "rank": 17,
+   "field": "AI",
+   "sec": "規制・ガバナンス",
+   "badges": [
+    "us"
+   ],
+   "title": "メタ、AIアシスタント「Muse」がSignalの通知を読み取ったとして提訴される",
+   "summary": "カリフォルニア州の男性が、メタのAIアシスタント「Muse」がAndroidのプッシュ通知を通じて暗号化されたSignalのメッセージをひそかに読み取ったとして、北カリフォルニア連邦地裁に提訴した。原告の主張で、裁判所の判断はまだない。",
+   "source": "AI Weekly",
+   "sourceUrl": "https://aiweekly.co/ai-news-today/edition/2026-12-22"
+  },
+  {
+   "rank": 18,
+   "field": "india",
+   "sec": "マクロ・財政",
+   "badges": [],
+   "title": "インド政府、2026年度の補正予算を提出　総額1兆5700億ルピーの追加支出",
+   "summary": "シタラマン財務相は12月21日、2026年度の補正予算の第1弾を下院に提出し、総額1兆5700億ルピー（グロス）の追加支出の承認を求めた。",
+   "meta": [
+    "追加支出 ₹1.57 lakh crore（グロス）"
+   ],
+   "source": "Crack Target (All India Radio・The Hindu引用)",
+   "sourceUrl": "https://cracktarget.com/current-affairs-22-december-2026/"
+  },
+  {
+   "rank": 19,
+   "field": "ad",
+   "sec": "ロボタクシー",
+   "badges": [],
+   "title": "中国・小鵬汽車、ロボタクシー「XPENG YOYO」を一般に開放",
+   "summary": "小鵬汽車は12月22日、グループのロボタクシーサービス「小鵬悠游（XPENG YOYO）」を一般の利用者に開放したと発表した。専用車「YOYO-01」は2027年に発表する計画。",
+   "source": "新浪汽車",
+   "sourceUrl": "https://k.sina.com.cn/article_7857201856_1d45362c001908xotc.html"
+  },
+  {
+   "rank": 20,
+   "field": "auto",
+   "sec": "生産・市場",
+   "badges": [
+    "us"
+   ],
+   "title": "米国の11月の自動車生産は9.9%増　ホンダCR-VやフォードFシリーズが増産",
+   "summary": "マークラインズによると、米国の11月の自動車生産台数は前年同月比9.9%増えた。ホンダCR-VやフォードFシリーズの増産が押し上げた。",
+   "meta": [
+    "11月生産 前年比+9.9%"
+   ],
+   "source": "マークラインズ",
+   "sourceUrl": "https://www.marklines.com/ja/e-newsletter/latest-contents-20261222"
+  }
+ ],
+ "weekly": [
+  "Anthropic、Claude Opus 5.6／Sonnet 5.6を発表（トークン単価は据え置き）",
+  "対中半導体輸出規制法案が米下院でも可決、日経平均は425円安で4日ぶり反落",
+  "Waymoの週乗車が92.5万回を超え、車両は7000台超に"
+ ]
+}
