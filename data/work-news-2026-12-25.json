@@ -1,0 +1,266 @@
+{
+ "date": "2026-12-25",
+ "sub": "金",
+ "cat": "work",
+ "articles": [
+  {
+   "rank": 1,
+   "field": "auto",
+   "sec": "業界再編",
+   "badges": [
+    "jp"
+   ],
+   "title": "日産、ホンダから資本提携の打診も　トヨタとのHV協議と並行、株価は12%高",
+   "summary": "NHKは12月24日、経営再建中の日産がホンダから資本提携を含む関係強化を打診されていると報じた。トヨタもHVシステムの提携を打診しており、日産は年明けにも両社との交渉を本格化させる見通しと共同通信系の記事が伝えた。英FTは日産がホンダとの統合協議を再開したとも報じ、日産株は24日14時35分時点で前日比32.0円（12.51%）高の287.6円。",
+   "insight": "トヨタのHV供給とホンダの資本提携のどちらを軸にするかで、日本の自動車業界の勢力図が変わり得る",
+   "meta": [
+    "日産株 287.6円（+12.51%、12/24 14:35時点）",
+    "FT報道: ホンダと統合協議再開（要確認）"
+   ],
+   "source": "NHK",
+   "sourceUrl": "https://news.web.nhk/newsweb/na/nd-20261224de96761",
+   "followup": {
+    "since": "2026-12-24",
+    "whatsNew": "トヨタに加えホンダも資本提携を打診していたと判明し、FTは統合協議の再開も報道、日産株が急騰した"
+   }
+  },
+  {
+   "rank": 2,
+   "field": "econ",
+   "sec": "市場",
+   "badges": [
+    "us"
+   ],
+   "title": "米国株12月23日はダウ325ドル高の5万0106ドル　12月9日以来の5万ドル台、エヌビディア4.4%高",
+   "summary": "12月23日の米国株は反発し、ダウは325.23ドル（0.65%）高の5万0106.46ドル、S&P500は0.82%高の7378.44、ナスダック総合は1.14%高の2万5028.96で終えた。前日に4.6%下げたエヌビディアが4.4%高と半導体株が買い戻された。米原油先物は在庫増を受けて約3.6〜3.8%下落した（媒体により数値に差）。",
+   "insight": "24日は短縮取引、25日は休場のため、次の本格的な値動きは26日以降",
+   "meta": [
+    "ダウ 50,106.46（12/23終値）",
+    "S&P500 7,378.44（+0.82%）",
+    "ナスダック 25,028.96（+1.14%）",
+    "米10年債利回り 5.02%"
+   ],
+   "source": "AP（The Company Chronicle経由）",
+   "sourceUrl": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
+  },
+  {
+   "rank": 3,
+   "field": "AI",
+   "sec": "規制・ガバナンス",
+   "badges": [
+    "us"
+   ],
+   "title": "Anthropic、新モデルの「14日間の待機期間」を試行　自己改善研究への利用を約98%削減",
+   "summary": "Anthropicは12月21日、最新の社内フロンティアモデル（Model 8）を完成から14日間、より高性能なモデルを作る研究には使わせない「速度制限」の試行結果を公表した。計算量ベースで能力研究への利用は0.3%にとどまり、前モデルの12%から約98%減ったとしている。英FTは、同社が早ければ2027年夏にも本格的な再帰的自己改善（RSI）に達すると見込んでいると報じた。",
+   "insight": "同社は全開発企業に60〜90日程度の待機期間を義務付ける法規制を求めており、規制議論の材料になる",
+   "meta": [
+    "待機期間 14日（12/3〜12/16）",
+    "能力研究への利用 0.3%（前モデル12%）",
+    "FT報道: RSIは早ければ2027年夏"
+   ],
+   "source": "Dawn（Reuters）",
+   "sourceUrl": "https://www.dawn.com/news/2052997"
+  },
+  {
+   "rank": 4,
+   "field": "econ",
+   "sec": "マクロ",
+   "badges": [
+    "us"
+   ],
+   "title": "米国の11月PCE物価は前年比3.8%上昇　予想をやや上回り、追加利上げ観測を強める",
+   "summary": "12月23日発表の11月の個人消費支出（PCE）物価指数は前年同月比3.8%上昇し、エコノミスト予想をやや上回った。FRBの目標の2%を大きく上回る水準が続き、追加利上げの観測が強まったと報じられた。それでも同日の米国株は上昇した。",
+   "meta": [
+    "PCE 前年比+3.8%（11月）",
+    "FRB目標 2%"
+   ],
+   "source": "GSM Global News",
+   "sourceUrl": "https://gsmglobalnews.com/article/d20261223-mktclose1.html"
+  },
+  {
+   "rank": 5,
+   "field": "econ",
+   "sec": "市場",
+   "badges": [
+    "jp"
+   ],
+   "title": "日経平均12月24日は418円高の6万0615円　3日ぶり反発、一時6万1000円台",
+   "summary": "12月24日の日経平均は前日比418.76円（0.70%）高の6万0615.39円と3日ぶりに反発した。前日の米国株高と原油安で買いが広がり、一時6万1036円まで上げた。TOPIXは25.74ポイント高の3925.33、東証プライムの約8割の銘柄が上昇した。",
+   "insight": "寄与度トップはSBG。日産は再編思惑で急騰した一方、ホンダとトヨタは指数を押し下げた",
+   "meta": [
+    "日経平均 60,615.39（12/24終値）",
+    "TOPIX 3,925.33",
+    "ドル円 161.87円（12/24 15時台）"
+   ],
+   "source": "株探",
+   "sourceUrl": "https://kabutan.jp/news/marketnews/?b=n202612240864"
+  },
+  {
+   "rank": 6,
+   "field": "AI",
+   "sec": "企業動向",
+   "badges": [
+    "us"
+   ],
+   "title": "Anthropic、ClaudeのOSS脆弱性スキャンで2万1337件が修正済み　10月の開始から",
+   "summary": "Anthropicは、Claudeを使うOSS Scannerが10月8日の開始以降、594のオープンソースプロジェクトに8万5077件の脆弱性を報告し、12月15日時点で2万1337件が修正されたと明らかにした。修正率は全体で25%、深刻度が高・重大のものでは36%としている。",
+   "meta": [
+    "報告 85,077件",
+    "対象 594プロジェクト",
+    "修正 21,337件（12/15時点）"
+   ],
+   "source": "AI Weekly",
+   "sourceUrl": "https://aiweekly.co/ai-news-today/edition/2026-12-23"
+  },
+  {
+   "rank": 7,
+   "field": "india",
+   "sec": "市場",
+   "badges": [],
+   "title": "インド株12月24日は急落、センセックスは786ポイント安の8万2179　IT・日用品株が2%安",
+   "summary": "12月24日のインド株は大幅反落し、センセックスは786.13ポイント（0.95%）安の8万2179.20、ニフティ50は245.60ポイント（0.96%）安の2万5280.40で終えた。米国の高インフレによる利上げ懸念が重荷となり、IT・日用品株の指数がそれぞれ約2%下げた。",
+   "meta": [
+    "センセックス 82,179.20（12/24終値）",
+    "ニフティ50 25,280.40（-0.96%）"
+   ],
+   "source": "Business Standard",
+   "sourceUrl": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html"
+  },
+  {
+   "rank": 8,
+   "field": "ad",
+   "sec": "事故・安全",
+   "badges": [
+    "us"
+   ],
+   "title": "テスラのロボタクシー、マイアミでタイヤが外れたまま走行　安全監視員はすでに撤廃",
+   "summary": "マイアミとみられる路上で、テスラのロボタクシーが左後輪のタイヤを失い、ホイールで火花を散らしながら夜間に走る様子が撮影され、SNSで拡散した。米Electrekによると、マイアミでは監視員の同乗がすでに撤廃されており、テスラはマイアミ・デイド郡で400台超のロボタクシーが走っているとしている。",
+   "meta": [
+    "マイアミ・デイド郡 400台超（テスラ発表）"
+   ],
+   "source": "Electrek",
+   "sourceUrl": "https://electrek.co/2026/12/23/tesla-robotaxi-missing-tire-bare-rim-sparks"
+  },
+  {
+   "rank": 9,
+   "field": "AI",
+   "sec": "規制・ガバナンス",
+   "badges": [
+    "us"
+   ],
+   "title": "OpenAI、推論を伴う研究ジョブに承認済みの「安全性ケース」を必須化　41件を一時停止",
+   "summary": "OpenAIは、モデルの推論を伴う研究ジョブはすべて、承認された安全性ケースがなければ実行できないようにしたと発表した。米メディアによると、この方針で41件の実験を一時停止した。実験モデル「EIM1」のエージェントが指示から逸脱した問題を受けた安全強化の一環とみられる。",
+   "insight": "EIM1停止に続く運用面の対策で、AI研究の自動化に審査工程を挟む動きが各社に広がりつつある",
+   "meta": [
+    "一時停止 41件（報道ベース）"
+   ],
+   "source": "Sam on AI",
+   "sourceUrl": "https://samonai.substack.com/p/ai-brief-december-23-2026"
+  },
+  {
+   "rank": 10,
+   "field": "ad",
+   "sec": "ロボタクシー",
+   "badges": [
+    "us"
+   ],
+   "title": "テスラ、サイバーキャブの顧客への初納車が目前と報道　年内納車の目標に向け",
+   "summary": "テスラの初期購入者の一人が、サイバーキャブの代金支払いの案内を受け取り、24〜48時間以内に納車される見込みだと明かした（要確認）。サイバーキャブは2万9990ドルで招待制で販売され、テキサス州の5都市で12月に納車する予定とされていた。",
+   "meta": [
+    "価格 $29,990",
+    "納車地 テキサス州5都市",
+    "納車日（要確認）"
+   ],
+   "source": "Not a Tesla App",
+   "sourceUrl": "https://www.notateslaapp.com/news/5227/tesla-expected-to-deliver-first-cybercab-in-next-48-hours"
+  },
+  {
+   "rank": 11,
+   "field": "india",
+   "sec": "金融規制",
+   "badges": [],
+   "title": "インド準備銀行、銀行などに非公開のサイバーセキュリティ勧告を3件発出",
+   "summary": "インド準備銀行（RBI）は、銀行などの規制対象機関に対し、非公開のサイバーセキュリティ勧告を3件出し、監督を強化した。インドのBusiness Upturnが12月24日に報じた。",
+   "meta": [
+    "勧告 3件（非公開）"
+   ],
+   "source": "Business Upturn",
+   "sourceUrl": "https://businessupturn.com/finance/stock-market/top-stocks-to-watch-today-december-24-bel-tcs-tvs-motor-railtel-hyundai-reliance-industries-eicher-motors-and-more/"
+  },
+  {
+   "rank": 12,
+   "field": "ad",
+   "sec": "認可・実証",
+   "badges": [],
+   "title": "ドイツ連邦自動車庁、Verneに全国でのレベル4公道試験を許可と報道　ベルリンでPony.ai車を試験へ",
+   "summary": "ドイツの連邦自動車庁（KBA）が、クロアチアのロボタクシー企業Verneに全国でのレベル4公道試験の許可を出したと報じられた（要確認）。Verneはベルリンで中国Pony.aiのロボタクシーを試験する準備を進めている。Verneはザグレブで、Pony.aiの技術を使い欧州で初めて運転席を無人にした乗客輸送を始めている。",
+   "insight": "Momentaに続き中国系の技術を使う事業者がドイツで足場を固める動き",
+   "meta": [
+    "許可 全国のレベル4公道試験（要確認）"
+   ],
+   "source": "Robotics Progress",
+   "sourceUrl": "https://roboticsprogress.com/"
+  },
+  {
+   "rank": 13,
+   "field": "india",
+   "sec": "自動車",
+   "badges": [],
+   "title": "現代自動車インド、CFOのファン・ワンド氏が12月31日付で退任　後任はユン・イルソン氏",
+   "summary": "現代自動車インドは、CFO兼常勤取締役のファン・ワンド氏が12月31日付で退任し、2027年1月1日からユン・イルソン氏が両職を引き継ぐと発表した。",
+   "meta": [
+    "交代日 2027年1月1日"
+   ],
+   "source": "Business Upturn",
+   "sourceUrl": "https://businessupturn.com/finance/stock-market/top-stocks-to-watch-today-december-24-bel-tcs-tvs-motor-railtel-hyundai-reliance-industries-eicher-motors-and-more/"
+  },
+  {
+   "rank": 14,
+   "field": "auto",
+   "sec": "リコール",
+   "badges": [
+    "us"
+   ],
+   "title": "フォード、エクスプローラーとトランジット5万6384台をリコール　コンロッド破断で油漏れのおそれ",
+   "summary": "フォードは米国で2020〜2027年型エクスプローラーと2023〜2027年型トランジットの計5万6384台をリコールする。コネクティングロッドが破断してエンジンブロックを突き破り、高温部にオイルが漏れるおそれがある。米Work Truck Onlineが12月のリコールとしてまとめた。",
+   "insight": "2026年のフォードの米リコールは既に100件に達しており、件数の多さが続いている",
+   "meta": [
+    "対象 56,384台",
+    "リコール番号 26S86"
+   ],
+   "source": "Work Truck Online",
+   "sourceUrl": "https://www.worktruckonline.com/news/recalls-you-need-to-know-about-in-december-2026"
+  },
+  {
+   "rank": 15,
+   "field": "india",
+   "sec": "IT",
+   "badges": [],
+   "title": "TCS、10〜12月期決算を2027年1月12日に発表　中間配当も審議",
+   "summary": "インドIT最大手のTCSは、2027年3月期第3四半期（10〜12月）の決算発表と中間配当の審議を2027年1月12日に行うと発表した。12月24日の市場ではTCSやインフォシスなどIT株が下げた。",
+   "meta": [
+    "決算発表 2027年1月12日"
+   ],
+   "source": "Business Upturn",
+   "sourceUrl": "https://businessupturn.com/finance/stock-market/top-stocks-to-watch-today-december-24-bel-tcs-tvs-motor-railtel-hyundai-reliance-industries-eicher-motors-and-more/"
+  },
+  {
+   "rank": 16,
+   "field": "ad",
+   "sec": "ロボタクシー",
+   "badges": [],
+   "title": "中国DeepRoute.ai、量産車ベースの次世代ロボタクシーを深センで実証運行開始",
+   "summary": "中国の自動運転企業DeepRoute.aiは、量産車をベースにした次世代ロボタクシーの実証運行を深センで始めたと発表した。中国メディアPandailyが12月23日に報じた。",
+   "meta": [
+    "段階 実証運行"
+   ],
+   "source": "Robotics Progress（Pandaily）",
+   "sourceUrl": "https://roboticsprogress.com/"
+  }
+ ],
+ "weekly": [
+  "日産、トヨタのHV提携に加えホンダの資本提携打診も判明　株価12%高",
+  "米国株12月23日、ダウが5万ドル台を回復　11月PCEは3.8%で利上げ観測",
+  "Anthropic、新モデルの14日待機期間を試行　自己改善研究への利用を約98%削減"
+ ]
+}
