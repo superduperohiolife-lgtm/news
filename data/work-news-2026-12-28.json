@@ -1,0 +1,299 @@
+{
+ "date": "2026-12-28",
+ "sub": "月",
+ "cat": "work",
+ "articles": [
+  {
+   "rank": 1,
+   "field": "auto",
+   "sec": "業界再編",
+   "badges": [
+    "jp"
+   ],
+   "title": "日産、ホンダとトヨタに出資を要請　ホンダは数％を検討、トヨタは資本参加に慎重",
+   "summary": "共同通信によると、日産自動車は来年2月に公表する経営計画の策定に向け、ホンダとトヨタ自動車に出資を要請していた。ホンダは数％の出資を検討しているが、2025年に破談した経営統合交渉の再開には否定的。日経はトヨタが資本参加に慎重で、事業面の提携には意欲と報じた。",
+   "source": "共同通信（ライブドアニュース）",
+   "sourceUrl": "https://news.livedoor.com/topics/detail/33155815/",
+   "insight": "日産の提携先選びが、ルノーとの関係も含めた国内メーカーの勢力図を左右する。",
+   "meta": [
+    "経営計画 2027年2月公表予定",
+    "ホンダ 数％出資を検討"
+   ],
+   "followup": {
+    "since": "2026-12-25",
+    "whatsNew": "打診を受けた側だけでなく、日産が両社に出資を要請していたことが判明し、ホンダは数％出資を検討、トヨタは慎重姿勢と報じられた"
+   }
+  },
+  {
+   "rank": 2,
+   "field": "econ",
+   "sec": "通商・地政学",
+   "badges": [
+    "us"
+   ],
+   "title": "米中、貿易休戦を6カ月延長　2027年7月10日まで現行関税を維持",
+   "summary": "米国と中国は貿易休戦を6カ月延長し、期限を2027年7月10日とした。現行の関税は据え置かれ、中国製EVへの100％関税も維持される。合意を受けて米国株は12月24日に上昇した。",
+   "source": "Market Sunrise（Buttondown）",
+   "sourceUrl": "https://buttondown.com/marketsunrise/archive/market-sunrise-saturday-december-26-sp-500-gains/",
+   "insight": "関税水準は変わらず、自動車サプライチェーンの前提は来夏まで現状のまま。",
+   "meta": [
+    "新期限 2027年7月10日",
+    "中国製EV関税 100％維持"
+   ]
+  },
+  {
+   "rank": 3,
+   "field": "AI",
+   "sec": "セキュリティ",
+   "badges": [],
+   "title": "中国の第三者決済機関50社超の口座にAIを使ったサイバー攻撃　1社は数百万元の損失",
+   "summary": "財新が12月26日に業界関係者の話として報じたところでは、AIツールを使う攻撃者がクリスマスイブに、中国の第三者決済機関50社超に関連する決済口座を攻撃した。ERPやOA（業務）システムの脆弱性を突いてコードを改ざんし、銀行に不正な支払い指示を送ったという。中国の銀行は、中国人民銀行の警告を受けて、法人顧客にオンライン送金の承認手続きを追加するよう求めた。",
+   "source": "Business Standard",
+   "sourceUrl": "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html",
+   "insight": "社内の業務システムから支払い指示を乗っ取る手口で、決済の承認フローを見直すきっかけになる。",
+   "meta": [
+    "対象 50社超",
+    "損失 1社で数百万元"
+   ]
+  },
+  {
+   "rank": 4,
+   "field": "econ",
+   "sec": "市場",
+   "badges": [
+    "us"
+   ],
+   "title": "米国株12月24日（短縮取引）は続伸、ダウ432ドル高の5万0539ドル　S&P500は11月13日以来の高値",
+   "summary": "12月24日はクリスマスイブで短縮取引となり、ダウ平均は432.69ドル（0.86％）高の50,539.15ドル、S&P500は0.71％高の7,430.93、ナスダック総合は0.63％高の25,187.15で引けた。S&P500の週間上昇率は1.78％。25日はクリスマスで休場だった。",
+   "source": "Market Sunrise（Buttondown）",
+   "sourceUrl": "https://buttondown.com/marketsunrise/archive/market-sunrise-saturday-december-26-sp-500-gains/",
+   "meta": [
+    "ダウ 50,539.15（12/24終値）",
+    "S&P500 7,430.93（12/24終値）",
+    "週間 S&P +1.78%"
+   ]
+  },
+  {
+   "rank": 5,
+   "field": "AI",
+   "sec": "半導体",
+   "badges": [],
+   "title": "SKハイニックス、HBM4Eの量産を開始　8段32GB・1ピン16Gbps超",
+   "summary": "SKハイニックスはAIアクセラレータ向けのHBM4Eの量産を始めたと発表した。8段積層で容量32GB、1ピンあたり16Gbps超で、電力効率はHBM4比で20％以上改善したとしている。サムスンは2027年3月にHBM4Eを量産する計画と報じられている。",
+   "source": "AI Affairs",
+   "sourceUrl": "https://www.aiaffairs.com/audio/2026-12-27/",
+   "insight": "次世代GPU向けメモリーの量産でSKハイニックスがサムスンに先行した。",
+   "meta": [
+    "8段 32GB",
+    "16Gbps超/ピン",
+    "電力効率 +20%超（対HBM4）"
+   ]
+  },
+  {
+   "rank": 6,
+   "field": "econ",
+   "sec": "市場",
+   "badges": [
+    "jp"
+   ],
+   "title": "日経平均12月25日は370円安の6万0245円　AI・半導体株に売り、売買代金は今年最低",
+   "summary": "25日の日経平均は前日比370円35銭（0.61％）安の60,245円04銭で引けて反落した。TOPIXは14.37ポイント安の3,910.96。前日の米半導体株安や、トランプ米大統領が半導体の輸出規制を強化する法案に署名するとの報道を受け、アドバンテストなどが売られた。海外勢の多くが休暇中で商いは薄かった。",
+   "source": "野村證券（NQN）",
+   "sourceUrl": "https://advance.quote.nomura.co.jp/meigara/nomura2/qsearch.exe?F=users%2Fnomura%2Ftse",
+   "meta": [
+    "日経平均 60,245.04（12/25終値）",
+    "TOPIX 3,910.96（12/25終値）"
+   ]
+  },
+  {
+   "rank": 7,
+   "field": "india",
+   "sec": "AI政策",
+   "badges": [],
+   "title": "インドIT省、AI規制の枠組みについて意見募集　サイバー能力を持つモデルやAIエージェントの停止手段も論点",
+   "summary": "インド電子・IT省（MeitY）は12月24日、「インドにおけるAI規制の枠組み」と題する協議文書を公表した。意見は2027年1月31日まで募集する。重要インフラ向けにサイバー能力を持つAIモデルへのアクセスを義務化するか、自律型AIエージェントをどう識別・制限・停止するか、責任の分担、高度なモデルの安全性試験の義務化、AI単独法の要否などが論点になっている。",
+   "source": "Crypto Briefing",
+   "sourceUrl": "https://cryptobriefing.com/india-meity-ai-models-cybersecurity-consultation/",
+   "insight": "インドでAIエージェントを使う企業には、ID管理や停止機能などの義務が加わる可能性がある。",
+   "meta": [
+    "意見募集 〜2027年1月31日"
+   ]
+  },
+  {
+   "rank": 8,
+   "field": "ad",
+   "sec": "ロボタクシー",
+   "badges": [
+    "us"
+   ],
+   "title": "アマゾン傘下Zoox、サンフランシスコで有料の無人配車を申請",
+   "summary": "Zooxは、サンフランシスコで一般客から運賃を取って無人の配車を行う許可をカリフォルニア州公益事業委員会（CPUC）に申請した。CPUCは申請を12月18日に受理した。州内で完全無人の有料配車が認められているのは現在Waymoだけ。",
+   "source": "Yahoo News",
+   "sourceUrl": "https://yahoo.com/news/us/articles/zoox-amazons-robotaxi-company-seeks-162531398.html",
+   "meta": [
+    "CPUC受理 12月18日"
+   ]
+  },
+  {
+   "rank": 9,
+   "field": "econ",
+   "sec": "為替・物価",
+   "badges": [
+    "jp"
+   ],
+   "title": "円相場が一時1ドル＝162円台　日銀の利上げ後も円安が続く",
+   "summary": "25日の外国為替市場で円は一時1ドル＝162円台まで下落し、東京株式市場の大引け時点でも161円90銭台で推移した。日銀は18日に政策金利を1.25％から1.5％へ引き上げたが、米国の長期金利が5％台と高く、円安が止まらない。同日発表の東京都区部の消費者物価は3.1％上昇と報じられた（指数の区分は要確認）。",
+   "source": "日本インタビュ新聞",
+   "sourceUrl": "https://www.media-ir.com/news/?p=192764",
+   "meta": [
+    "円 一時162円台（12/25）",
+    "政策金利 1.5%（12/18〜）"
+   ]
+  },
+  {
+   "rank": 10,
+   "field": "auto",
+   "sec": "通商",
+   "badges": [
+    "us"
+   ],
+   "title": "欧州メーカーの対米EV輸出に関税の壁、7万ドルのEVで約8000ドル上乗せ　米国生産を検討",
+   "summary": "BMW、メルセデス、ボルボが競争力のある電動SUVを投入する一方、米国の関税は推定7万ドルのEVに約8,000ドルを上乗せする。BMWとメルセデスはそれぞれ前年に10億ドル超の米関税を支払っており、各社は関税を避けるため米国での生産を検討している。",
+   "source": "Matrix News",
+   "sourceUrl": "https://web.matrixnews.in/news/z3ji7yux763pq/european-automakers-face-a-tariff-hurdle-in-the-us-ev-market",
+   "meta": [
+    "関税負担 約$8,000/台",
+    "BMW・メルセデス 各$1B超（前年）"
+   ]
+  },
+  {
+   "rank": 11,
+   "field": "ad",
+   "sec": "ADAS",
+   "badges": [
+    "us"
+   ],
+   "title": "テスラ、FSD v15.2で画面をタップして駐車位置を指定する機能を予告",
+   "summary": "テスラは12月24日、FSD（Supervised）v15.2で、ドライバーが画面上の場所をタップすると、車がそこまで走って駐車する機能を提供すると発表した。",
+   "source": "EV（eletric-vehicles.com）",
+   "sourceUrl": "https://eletric-vehicles.com/"
+  },
+  {
+   "rank": 12,
+   "field": "auto",
+   "sec": "EV",
+   "badges": [
+    "jp"
+   ],
+   "title": "BYDの軽EV「ラッコ」、受注が日本での目標の4分の1未満",
+   "summary": "BYDが日本で売り出した軽EV「ラッコ」は、受注が目標の4分の1に届いていない。EV需要の弱さ、納車の遅れ、少ない販売店網が響いているという。",
+   "source": "Latest EV News",
+   "sourceUrl": "https://www.latestevnews.com/briefing/2026-12-26",
+   "insight": "中国メーカーでも日本の軽市場の壁は高い。"
+  },
+  {
+   "rank": 13,
+   "field": "econ",
+   "sec": "商品・地政学",
+   "badges": [],
+   "title": "ホルムズ海峡でタンカー火災の報告相次ぐ　原油は1バレル90ドル前後、ブレントは年間49％高へ",
+   "summary": "イランは、機雷に触れたタンカーで火災が起きたと相次いで主張している。海峡を通る船舶は平常時を大きく下回るが、原油価格はクリスマス休暇を前に1バレル90ドル前後で推移した。年間ではブレントが49％、米国産原油が41％の上昇となる見通し。",
+   "source": "IBTimes Australia",
+   "sourceUrl": "https://www.ibtimes.com.au/iran-attacks-shipping-strait-hormuz-1881866",
+   "meta": [
+    "原油 90ドル前後",
+    "ブレント 年間+49%見通し"
+   ]
+  },
+  {
+   "rank": 14,
+   "field": "AI",
+   "sec": "セキュリティ",
+   "badges": [],
+   "title": "トルコの暗号資産取引所Paribu、AIを使ったSQLインジェクション攻撃で1358万ドルが流出",
+   "summary": "トルコの暗号資産取引所Paribuは、AIを使ったSQLインジェクション攻撃によって、ホットウォレットから12分間で1,358万ドルが引き出されたと明らかにした。",
+   "source": "AI Weekly",
+   "sourceUrl": "https://aiweekly.co/ai-news-today",
+   "meta": [
+    "被害 $13.58M",
+    "所要 12分"
+   ]
+  },
+  {
+   "rank": 15,
+   "field": "ad",
+   "sec": "ロボタクシー",
+   "badges": [],
+   "title": "小鵬（Xpeng）、広州の一部で配車サービス「Yoyo」を一般公開　当初はセーフティドライバー同乗",
+   "summary": "Xpengは自動運転の配車サービス「Yoyo」を広州市の一部地域で一般利用者に開放した。当初はセーフティドライバーが乗り、本格的な商用運行は今後になる。",
+   "source": "Latest EV News",
+   "sourceUrl": "https://www.latestevnews.com/briefing/2026-12-26"
+  },
+  {
+   "rank": 16,
+   "field": "india",
+   "sec": "自動車市場",
+   "badges": [],
+   "title": "テスラ、インド参入から1年でプレミアムEV販売はBYD・BMW・メルセデスに及ばず",
+   "summary": "テスラのインドでの12月の登録台数は12月25日時点で204台で、プレミアムEV市場ではBYD、BMW、メルセデス・ベンツを下回っている。価格設定が最大の課題とされる。テスラもBYDもインドでは生産していない。",
+   "source": "Business Today",
+   "sourceUrl": "https://businesstoday.in/auto/story/a-year-after-india-foray-tesla-trails-byd-bmw-and-mercedes-benz-in-premium-ev-sales-575730-2026-12-26",
+   "meta": [
+    "12月登録 204台（12/25時点）"
+   ]
+  },
+  {
+   "rank": 17,
+   "field": "AI",
+   "sec": "モデル・製品",
+   "badges": [
+    "jp"
+   ],
+   "title": "国立情報学研究所、公開LLM「llm-jp-4.2」の8Bモデルが自身の33Bモデルを上回ると発表",
+   "summary": "国立情報学研究所（NII）は、公開している国産LLM「llm-jp-4.2」の8Bモデルが、同研究所の33Bモデルの性能を上回ったとしている。",
+   "source": "Emergent News",
+   "sourceUrl": "https://emergent.sh/news/vercel-ai-gateway-auto-routing-public-beta",
+   "insight": "小型モデルで実用に足る性能が出れば、オンプレミスでの業務利用がしやすくなる。"
+  },
+  {
+   "rank": 18,
+   "field": "ad",
+   "sec": "ADAS",
+   "badges": [],
+   "title": "テスラ、旧型HW3車向けに「FSD v14 Lite」を豪州・ニュージーランドで配信",
+   "summary": "テスラは、旧世代のHardware 3を積む車両向けに、FSD（Supervised）v14 Liteを豪州とニュージーランドで配信し始めた。",
+   "source": "Latest EV News",
+   "sourceUrl": "https://www.latestevnews.com/briefing/2026-12-26"
+  },
+  {
+   "rank": 19,
+   "field": "india",
+   "sec": "自動車市場",
+   "badges": [],
+   "title": "インドの自動車小売台数、2026年は暦年で初めて3000万台を突破",
+   "summary": "インドの自動車小売台数は2026年に暦年で初めて3クロール（3,000万台）を超え、過去最高で年を終える見通し。乗用車、二輪車、三輪車、商用車のいずれも回復した。GST（物品サービス税）の引き下げが追い風になった。",
+   "source": "Squawk News",
+   "sourceUrl": "https://squawknews.com/news/1154874-india-s-auto-retail-sales-cross-3-crore-for-first-time-in-2026-industry-gears-up-for-2",
+   "meta": [
+    "2026年 3クロール超（初）"
+   ]
+  },
+  {
+   "rank": 20,
+   "field": "AI",
+   "sec": "業務活用",
+   "badges": [
+    "us"
+   ],
+   "title": "マイクロソフト、Windows 11「フォト」のギャラリー機能をAIエージェントが開発したと説明",
+   "summary": "マイクロソフトは、Windows 11の「フォト」アプリのギャラリー機能をAIエージェントが開発したとしている（開発工程の詳細は要確認）。",
+   "source": "Emergent News",
+   "sourceUrl": "https://emergent.sh/news/vercel-ai-gateway-auto-routing-public-beta"
+  }
+ ],
+ "weekly": [
+  "日産がホンダ・トヨタに出資を要請、ホンダは数％を検討",
+  "米中が貿易休戦を2027年7月10日まで延長、関税は据え置き",
+  "中国の決済機関50社超にAIを使ったサイバー攻撃"
+ ]
+}
