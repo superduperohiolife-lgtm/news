@@ -1,0 +1,244 @@
+{
+ "date": "2026-12-29",
+ "sub": "火",
+ "cat": "work",
+ "articles": [
+  {
+   "rank": 1,
+   "field": "AI",
+   "sec": "規制・半導体",
+   "badges": [
+    "us"
+   ],
+   "title": "トランプ氏、対中AI半導体の輸出規制法に署名せず成立を容認　「不要で対中関係を損なう」",
+   "summary": "トランプ米大統領は12月27日、上下両院が全会一致で可決した「Export Controls Modernization Act of 2026」に署名しないと表明する一方、署名なしでの成立は容認するとした。同法は最先端AI半導体の対中輸出を少なくとも18カ月禁じ、位置確認技術などの新たな安全策を求める。法案は12月21日に大統領へ送付されており、10日以内に署名も拒否権行使もなければ自動的に成立する。",
+   "source": "CNBC",
+   "sourceUrl": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+   "insight": "成立は確定的だが、大統領が運用を緩める余地を示唆しており、執行の度合いが半導体株の焦点に",
+   "meta": [
+    "対中禁輸 少なくとも18カ月",
+    "送付 12月21日",
+    "成立 10日経過で自動"
+   ],
+   "followup": {
+    "since": "2026-12-22",
+    "whatsNew": "24日時点で「未決定」としていたトランプ氏が、27日に署名しないまま成立させると表明した"
+   }
+  },
+  {
+   "rank": 2,
+   "field": "econ",
+   "sec": "市場",
+   "badges": [
+    "jp"
+   ],
+   "title": "日経平均12月28日は297円安の5万9947円　6万円割れは17日以来、半導体株に売り",
+   "summary": "28日の日経平均株価は前週末比297円77銭（0.49%）安の5万9947円27銭で取引を終え、終値で6万円を下回るのは17日以来となった。米国による半導体輸出規制の影響を懸念した売りで値がさの半導体関連株が軟調だった一方、TOPIXは5.61ポイント高の3916.57と小幅に上昇し、プライム市場では値上がり銘柄が約6割を占めた。",
+   "source": "日本経済新聞",
+   "sourceUrl": "https://www.nikkei.com/article/DGXZQOFL282B30Y6A221C2000000/",
+   "meta": [
+    "日経平均 59,947.27（12/28終値）",
+    "TOPIX 3,916.57（12/28終値）",
+    "ドル円 162.44円付近（12/28 15時）"
+   ]
+  },
+  {
+   "rank": 3,
+   "field": "ad",
+   "sec": "ADAS・中国",
+   "badges": [],
+   "title": "BYD、運転支援「天神之眼C」に市街地ナビ機能を無償配信　300万人超の利用者が対象",
+   "summary": "BYDは12月28日、運転支援システム「天神之眼C」で市街地での自動ナビゲーション走行（城市領航）機能を解禁し、新規・既存の利用者に無償で提供すると発表した。人気SUV「宋Pro DM-i」からOTA配信を始める。あわせて基盤モデル「MoE-B6」を発表し、運転支援性能を高めたとしている。",
+   "source": "新浪汽車（快科技）",
+   "sourceUrl": "https://k.sina.com.cn/article_7857201856_1d45362c001908y25e.html",
+   "insight": "市街地NOAを廉価帯まで無償で広げる動きで、中国のL2+競争の基準がさらに上がる",
+   "meta": [
+    "対象 300万人超",
+    "配信 OTA・無償"
+   ]
+  },
+  {
+   "rank": 4,
+   "field": "india",
+   "sec": "自動車・部品",
+   "badges": [],
+   "title": "インドの自動車部品メーカー、中国企業との技術提携が2026年は少なくとも7件に　前年の4件以下から増加",
+   "summary": "Business Standardによると、インドの自動車部品メーカーは2026年に中国企業と少なくとも7件の技術提携を結び、2025年の4件以下から増えた。分野はADAS、車載電子機器、EVコネクター、パワーステアリングなどに及ぶ。12月28日にはミンダ・コーポレーションが北京経緯恒潤（Beijing Jingwei Hirain）と車載電子・コネクティビティ・EV技術で提携した。",
+   "source": "Business Standard",
+   "sourceUrl": "https://www.business-standard.com/industry/auto/china-dominates-indian-auto-component-makers-technology-tie-ups-in-2026-126122800845_1.html",
+   "insight": "インドのサプライチェーンで中国技術への依存が進んでおり、日系OEMの調達リスク評価に関わる",
+   "meta": [
+    "2026年 7件以上",
+    "2025年 4件以下"
+   ]
+  },
+  {
+   "rank": 5,
+   "field": "auto",
+   "sec": "中国市場",
+   "badges": [],
+   "title": "中国の自動車製造業、1〜11月の利益が28.5%減　国家統計局",
+   "summary": "中国国家統計局の発表として、1〜11月の自動車製造業の利益が前年同期比28.5%減ったと伝えられた。統計局は今後も「穏中求進（安定を保ちながら前進を図る）」を堅持するとしている。中国ではディーラーの在庫過多や逆ざや販売、店舗閉鎖も報じられている。",
+   "source": "新浪（汽車要聞まとめ）",
+   "sourceUrl": "https://www.sina.cn/weibo/detail/5380994748385463.html",
+   "insight": "価格競争による収益悪化が続いており、中国勢の輸出攻勢がさらに強まる可能性",
+   "meta": [
+    "1〜11月 利益28.5%減"
+   ]
+  },
+  {
+   "rank": 6,
+   "field": "econ",
+   "sec": "通商",
+   "badges": [],
+   "title": "アルゼンチンで中国製EV・HVの輸入を10年間禁じる法案　フォード、GM、テスラにも影響のおそれ",
+   "summary": "アルゼンチン下院に、中国で生産されたEVとハイブリッド車の輸入を10年間禁じる法案が提出されている。中国ブランドだけでなく、中国生産の「テリトリー・ハイブリッド」を扱うフォードのほか、GMやテスラの車種にも及ぶ可能性がある。ブラジルで生産されるBYD車は対象外となる。",
+   "source": "CarNewsChina",
+   "sourceUrl": "https://carnewschina.com/2026/12/27/argentina-china-built-ev-ban-ford-gm-tesla/",
+   "meta": [
+    "禁止期間 10年",
+    "ブラジル生産のBYD車は対象外"
+   ]
+  },
+  {
+   "rank": 7,
+   "field": "AI",
+   "sec": "製品",
+   "badges": [
+    "us"
+   ],
+   "title": "Anthropic、Claudeにログイン情報を保存して代わりにサインインする「Saved Logins」ベータ　米国の有料プランで段階提供",
+   "summary": "Anthropicは、Claudeが暗号化したウェブサイトのログイン情報を保存し、利用者の代わりにサインインする「Saved Logins」のベータ版を、米国のPro・Max・Ultra契約者に順次提供し始めた。Web・iOS・Macで使え、AndroidとWindowsは未対応。「Always Allow」モードではセッションごとの承認なしにサインインできる。",
+   "source": "AI Weekly",
+   "sourceUrl": "https://aiweekly.co/ai-news-today",
+   "insight": "エージェントに認証を任せる流れが進み、社内での利用ルールや権限管理の整備が必要になる",
+   "meta": [
+    "対象 Pro/Max/Ultra（米国）",
+    "Android・Windows 未対応"
+   ]
+  },
+  {
+   "rank": 8,
+   "field": "india",
+   "sec": "市場",
+   "badges": [],
+   "title": "インド株12月28日は反発、SENSEXは340ポイント高の8万2519　IT・銀行株が上昇",
+   "summary": "28日のインド株式市場は序盤の下げを取り戻して上昇し、SENSEXは339.88ポイント（0.41%）高の8万2519.08、Nifty 50は110.25ポイント（0.44%）高の2万5390.65で引けた。銀行、IT、不動産株が買われた。一方、ルピーは1ドル＝93.50ルピーまで下落したとの報道がある（要確認）。",
+   "source": "Kotak Neo",
+   "sourceUrl": "https://www.kotakneo.com/news/market-news/closing-bell-28-december-2026-bse-sensex-and-nifty-50-finish-higher-after-recovering-from-early-losses/",
+   "meta": [
+    "SENSEX 82,519.08（12/28終値）",
+    "Nifty 50 25,390.65（12/28終値）"
+   ]
+  },
+  {
+   "rank": 9,
+   "field": "ad",
+   "sec": "ロボタクシー",
+   "badges": [
+    "us"
+   ],
+   "title": "ルーシッド、Uber・Nuro向け量産仕様のロボタクシー「Gravity」の初回分をカリフォルニアへ出荷",
+   "summary": "ルーシッドは、UberとNuroと組む商用サービスに向けて、量産仕様のGravityロボタクシーの初回出荷分をカリフォルニア州へ送ったとTechCrunchに認めた。車両は一般向けと同じラインで組み立てた後、約15マイル離れた別の拠点で自動運転用ハードウエアを取り付ける。サービス開始は2027年1〜3月期の予定。",
+   "source": "The Motley Fool",
+   "sourceUrl": "https://fool.com/investing/2026/12/28/lucid-is-surprisingly-about-to-get-a-head-start-on-rivian-in-a-key-strategy",
+   "meta": [
+    "開始予定 2027年1〜3月期"
+   ]
+  },
+  {
+   "rank": 10,
+   "field": "auto",
+   "sec": "企業動向",
+   "badges": [
+    "us"
+   ],
+   "title": "BYD副社長、フォードCEOの「中国EVは存亡の脅威」発言に反論　米CBSの番組で",
+   "summary": "BYDのステラ・リー副社長は、12月27日に放送された米CBSのインタビューで、フォードのジム・ファーリーCEOが中国製EVを米自動車産業にとって「存亡の脅威」と警告したことに反論した。中国車の締め出しが米メーカーを強くするのか、一時的に利益を押し上げるだけなのかが論点になっている。",
+   "source": "24/7 Wall St.",
+   "sourceUrl": "https://247wallst.com/investing/2026/12/28/ford-stopped-chasing-evs-to-make-money-a-ban-on-chinese-cars-could-reward-that-decision/"
+  },
+  {
+   "rank": 11,
+   "field": "india",
+   "sec": "政策",
+   "badges": [],
+   "title": "インド、2027年4月に新しい燃費規制を導入　5年で燃費16.7%の改善を求める",
+   "summary": "ANIが伝えた業界専門家の見方によると、2027年4月に施行される新しい燃費規制は、自動車メーカーに5年間で燃費を16.7%改善するよう求める。EVや代替燃料車の普及を後押しするとみられる。2025〜26年度の乗用車販売は7.9%増えて過去最高だった。",
+   "source": "ANI",
+   "sourceUrl": "https://www.aninews.in/news/business/tighter-fuel-efficiency-rules-technology-shifts-to-shape-auto-sector-in-2027-experts20261228131806/",
+   "insight": "マルチ・スズキなど日系の主要車種でも、HVやCNG、EVの比率をどう配分するかが問われる",
+   "meta": [
+    "施行 2027年4月",
+    "改善幅 5年で16.7%"
+   ]
+  },
+  {
+   "rank": 12,
+   "field": "ad",
+   "sec": "FSD",
+   "badges": [],
+   "title": "テスラ、台湾でFSDの公道試験の承認を取得　12月28日から",
+   "summary": "テスラは、台湾で運転支援機能FSDの公道試験を12月28日から行う承認を得たと報じられた。",
+   "source": "EV（eletric-vehicles.com）",
+   "sourceUrl": "https://eletric-vehicles.com/",
+   "meta": [
+    "試験開始 12月28日"
+   ]
+  },
+  {
+   "rank": 13,
+   "field": "ad",
+   "sec": "規制",
+   "badges": [
+    "jp"
+   ],
+   "title": "テスラ、Cybercabの日本投入時期は「未定」と政府の会議で説明　日本はハンドル規定を緩和",
+   "summary": "テスラは日本政府の会議で、ハンドルやペダルのないロボタクシー「Cybercab」の日本での投入時期は未定だと説明した。日本はハンドルに関する規定を緩和しつつある。",
+   "source": "EV（eletric-vehicles.com）",
+   "sourceUrl": "https://eletric-vehicles.com/",
+   "insight": "国内の基準整備は進んでいるが、テスラの日本参入はまだ時期が見えない"
+  },
+  {
+   "rank": 14,
+   "field": "AI",
+   "sec": "企業動向",
+   "badges": [
+    "us"
+   ],
+   "title": "エヌビディアのフアンCEO「フロンティアAIモデルの会社になる」　OpenAIやAnthropicと同じ土俵へ",
+   "summary": "エヌビディアのジェンスン・フアンCEOは、12月22日に公開されたポッドキャスト「No Priors」で、同社が「フロンティアAIモデルの会社」になると述べた。OpenAIやAnthropicは汎用モデルで非常に強いとしつつ、自社も最先端モデルに取り組む姿勢を示した。最大の顧客と報じられるSpaceX（xAI）とも競合する形になる。",
+   "source": "Yahoo Finance",
+   "sourceUrl": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-nvidia-going-frontier-155126937.html"
+  },
+  {
+   "rank": 15,
+   "field": "auto",
+   "sec": "EV",
+   "badges": [
+    "us"
+   ],
+   "title": "GM、「シボレー・ブレイザーEV」の次期型を開発しない可能性　小型の「エクイノックスEV」に絞るか",
+   "summary": "GM Authorityが関係者の話として伝えたところ、GMはブレイザーEVの次世代モデルの開発を見送る可能性がある（要確認）。EVの2列シートのクロスオーバーは、小型のエクイノックスEVが担う見通し。GMは12月、現代自動車とのEV共同開発の解消も報じられていた。",
+   "source": "GM Authority",
+   "sourceUrl": "https://gmauthority.com/blog/2026/12/this-chevy-ev-might-not-get-a-next-generation"
+  },
+  {
+   "rank": 16,
+   "field": "ad",
+   "sec": "ロボタクシー",
+   "badges": [
+    "us"
+   ],
+   "title": "テスラ、マイアミでのCybercabの5ドル均一運賃を16日で終了",
+   "summary": "テスラは、マイアミで一般の乗客を乗せ始めた2人乗りのロボタクシー「Cybercab」の5ドル均一の初回運賃を、運行開始から16日で終えた。12月26日に利用者のアプリ画面で確認された。",
+   "source": "EV（eletric-vehicles.com）",
+   "sourceUrl": "https://eletric-vehicles.com/"
+  }
+ ],
+ "weekly": [
+  "トランプ氏が対中AI半導体の輸出規制法を署名なしで成立させる意向",
+  "日経平均が12月17日以来の6万円割れ、半導体株に売り",
+  "BYDが市街地ナビの運転支援を300万人超に無償配信"
+ ]
+}
