@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-31",
+ "sub": "木",
+ "cat": "work",
+ "articles": [
+  {
+   "rank": 1,
+   "field": "AI",
+   "sec": "企業動向",
+   "badges": [
+    "us"
+   ],
+   "title": "OpenAI、第4四半期の社内目標に届かず　直近四半期の現金流出は135億ドルとFT報道",
+   "summary": "英FTは12月28日、OpenAIの第4四半期の業績が社内目標を下回り、直近四半期の現金流出が135億ドルに達したと報じた。2030年までに約6000億ドルを計算基盤に投じる計画を抱えており、一部の投資家は2027年に予定する上場を疑問視しているという。",
+   "source": "Stock Analysis（Financial Times報道）",
+   "sourceUrl": "https://stockanalysis.com/news/openai-burns-13-5b-trails-q4-targets/",
+   "meta": [
+    "四半期の現金流出 135億ドル",
+    "計算基盤 約6000億ドル（〜2030年）"
+   ],
+   "insight": "AI投資の採算への疑問が、オラクルやCoreWeaveなど関連銘柄の重荷になっている"
+  },
+  {
+   "rank": 2,
+   "field": "econ",
+   "sec": "市場",
+   "badges": [
+    "jp"
+   ],
+   "title": "日経平均の大納会終値は6万1060円　年間の上げ幅1万720円は過去最大",
+   "summary": "2026年最後の取引となった12月30日、日経平均は前日比304円65銭（0.50%）高の6万1060円46銭で終えた。年末として初の6万円台で、年末終値の最高値更新は3年連続。年間の上げ幅は1万720円98銭（上昇率21.30%）で、2年連続で過去最大となった。",
+   "source": "日本経済新聞",
+   "sourceUrl": "https://www.nikkei.com/article/DGXZQOUB292OKTZ21C26A2000000/",
+   "meta": [
+    "12/30終値 61,060.46円",
+    "年間 +10,720.98円（+21.30%）",
+    "終値の最高値 72,366円（6月25日）"
+   ],
+   "insight": "6月の最高値からは約15.6%低い水準で年を越す"
+  },
+  {
+   "rank": 3,
+   "field": "econ",
+   "sec": "市場",
+   "badges": [
+    "us"
+   ],
+   "title": "米国株12月29日は続落、ナスダック0.61%安　マイクロン安と10年債利回り5%台が重荷",
+   "summary": "12月29日の米国株は、S&P500が0.34%安の7393.40、ダウ平均が0.05%安の5万455.94、ナスダック総合が0.61%安の2万4936.33で終えた。マイクロン（4.54%安）などの半導体株やアルファベットが下げを主導し、7年債入札の需要が弱く10年債利回りは5.07%に上がった。",
+   "source": "Avalon Capital Research",
+   "sourceUrl": "https://avaloncapitalresearch.substack.com/p/closing-bell-dec-29-2026",
+   "meta": [
+    "S&P500 7,393.40（-0.34%）",
+    "ダウ 50,455.94（-0.05%）",
+    "ナスダック 24,936.33（-0.61%）",
+    "米10年債 5.07%（12/29）"
+   ],
+   "insight": "対中半導体輸出規制法が1月に成立する見通しで、半導体株に売りが出た"
+  },
+  {
+   "rank": 4,
+   "field": "AI",
+   "sec": "セキュリティ",
+   "badges": [
+    "us"
+   ],
+   "title": "グーグル、クラウドの試験環境への侵入でGeminiのコードが盗まれたとSECに開示",
+   "summary": "アルファベットは米証券取引委員会への提出書類で、クラウドの試験環境に侵入されGemini関連のコードが盗まれたと開示した。グーグルはモデルの改ざんや、顧客・利用者・学習データへのアクセスの形跡はないとしている。詳しい手口や被害の範囲は(要確認)。",
+   "source": "AI Affairs",
+   "sourceUrl": "https://www.aiaffairs.com/audio/2026-12-30/",
+   "insight": "12月29日の米国株ではアルファベットの下落要因の一つになった"
+  },
+  {
+   "rank": 5,
+   "field": "ad",
+   "sec": "ロボタクシー",
+   "badges": [
+    "us"
+   ],
+   "title": "Waymo、ペンシルベニア州から無人運行の承認　フィラデルフィアで数週間内に走行開始へ",
+   "summary": "ペンシルベニア州交通局（PennDOT）は12月28日、Waymoに対しアレゲニー、デラウェア、モンゴメリー、フィラデルフィアの4郡の一部自治体で、高度自動運転車の無人運行を承認した。Waymoはまずフィラデルフィアで車両を走らせ、ピッツバーグには2027年に広げる計画。一般客の乗車にはさらに別の許可が要る。",
+   "source": "WPSU",
+   "sourceUrl": "https://radio.wpsu.org/2026-12-29/driverless-rideshare-app-waymo-approved-for-parts-of-pennsylvania",
+   "meta": [
+    "承認 12月28日",
+    "根拠 州法Act 130（2022年）"
+   ],
+   "insight": "雪や凍結の多い東部での運行は、技術の新たな試験になる"
+  },
+  {
+   "rank": 6,
+   "field": "econ",
+   "sec": "為替",
+   "badges": [
+    "jp"
+   ],
+   "title": "円相場、1ドル=162円台で推移　米軍のキューバ攻撃で有事のドル買い、介入警戒も",
+   "summary": "12月30日の東京外国為替市場で、円は1ドル=162円台の円安水準で取引された。午後5時時点は前日比23銭円高の162円45〜48銭。米軍のキューバ攻撃を受けた有事のドル買いが続く一方、163円に近づくなかで政府・日銀の為替介入への警戒が上値を抑えた。",
+   "source": "NHK",
+   "sourceUrl": "https://news.web.nhk/newsweb/na/nd-20261230de99523",
+   "meta": [
+    "12/30 17時 162.45〜48円",
+    "ユーロ 172.64〜68円"
+   ]
+  },
+  {
+   "rank": 7,
+   "field": "AI",
+   "sec": "半導体",
+   "badges": [
+    "us"
+   ],
+   "title": "オラクル、OpenAIと共同開発のAIチップ導入に最大160億ドル借り入れと報道",
+   "summary": "米The Informationは、オラクルがOpenAIのために開発されたAIチップ「Jalapeño」の導入に向け、最大160億ドルを借り入れると報じた。チップの開発に関わったブロードコムが、導入資金の大半を支える方向という。金額や条件は報道ベース(要確認)。",
+   "source": "AI Affairs（The Information報道）",
+   "sourceUrl": "https://www.aiaffairs.com/audio/2026-12-30/",
+   "meta": [
+    "借り入れ 最大160億ドル（報道）"
+   ]
+  },
+  {
+   "rank": 8,
+   "field": "india",
+   "sec": "市場",
+   "badges": [],
+   "title": "インド株12月30日は続落、SENSEXは636ポイント安の8万1546　ルピーも1カ月超ぶりの安値圏",
+   "summary": "12月30日のインド株は朝高の後に売られ、SENSEXが635.55ポイント（0.77%）安の8万1546.42、Nifty50が196.20ポイント（0.78%）安の2万5078.65で終えた。金属、金融、FMCGが下げを主導した。ルピーは1ドル=93.6750で終え、1カ月超ぶりの安値近辺にとどまった。",
+   "source": "HDFC Sky",
+   "sourceUrl": "https://hdfcsky.com/news/market-close-report-today-december-30-2026-sensex-nifty-plunge-as-oil-fails-to-inspire-initial-gains",
+   "meta": [
+    "SENSEX 81,546.42（-0.77%）",
+    "Nifty50 25,078.65（-0.78%）",
+    "ルピー 93.6750/ドル（12/30終値）"
+   ],
+   "insight": "2026年の取引は残り1日。ルピーは年間で約4%安の見通し"
+  },
+  {
+   "rank": 9,
+   "field": "india",
+   "sec": "IT",
+   "badges": [],
+   "title": "インドの2026年の株式市場、IT株が不振　インフォシス32.81%安、TCS23.42%安",
+   "summary": "インド国立証券取引所（NSE）の12月30日時点のデータでは、2026年は医薬・ヘルスケア株が最も上がり、IT株とFMCG株が大きく遅れた。個別ではインフォシスが32.81%安と最大の下落となり、TCSも23.42%下げた。",
+   "source": "Zee Business",
+   "sourceUrl": "https://www.zeebiz.com/market-news/news-bank-it-defence-fmcg-or-pharma-which-sectors-stocks-delivered-best-returns-in-2026-full-list-407866",
+   "meta": [
+    "インフォシス -32.81%",
+    "TCS -23.42%",
+    "NSEデータ 12/30時点"
+   ],
+   "insight": "生成AIがITサービスの受託ビジネスを置き換えるとの懸念が重荷とみられる(推定)"
+  },
+  {
+   "rank": 10,
+   "field": "ad",
+   "sec": "ロボタクシー",
+   "badges": [
+    "us"
+   ],
+   "title": "Waymo、嵐でベイエリア全域の運行を停止　再開は1月1日の見込み、6週間で少なくとも3回目",
+   "summary": "Waymoは12月29日から、サンフランシスコ周辺のベイエリア全域でロボタクシーの運行を止めた。大雨や強風、土砂崩れの恐れがある予報のためで、天候が回復する元日の再開を見込む。悪天候による運行停止は6週間で少なくとも3回目。",
+   "source": "SFist",
+   "sourceUrl": "https://sfist.com/2026/12/29/waymo-suspends-service-across-bay-area-due-to-stormy-weather",
+   "meta": [
+    "停止 12/29〜",
+    "再開見込み 1/1"
+   ],
+   "insight": "冠水路への対応など、悪天候は無人運行の弱点として残る"
+  },
+  {
+   "rank": 11,
+   "field": "auto",
+   "sec": "SDV",
+   "badges": [
+    "jp",
+    "us"
+   ],
+   "title": "2026年のSDV、トヨタは「Arene」を50車種・1000万台以上に　日産・ホンダは車載OSを共同開発",
+   "summary": "レスポンスは2026年のSDV（ソフトウェア定義車）の動きを振り返った。トヨタは新型RAV4に初めて採用した独自ソフト基盤「Arene」を50車種・1000万台以上に広げる見通しを示した。日産とホンダは次世代SDV向けのECUと車載OSの共同開発契約を結び、2029年度以降の搭載を目指す。テスラは販売済みの車に対話型AI「Grok」を無線更新で配った。",
+   "source": "レスポンス",
+   "sourceUrl": "https://response.jp/article/2026/12/30/420872.html",
+   "meta": [
+    "Arene 50車種・1000万台以上",
+    "日産・ホンダ 2029年度以降搭載"
+   ]
+  },
+  {
+   "rank": 12,
+   "field": "ad",
+   "sec": "中国勢",
+   "badges": [],
+   "title": "Pony.ai、ロボタクシーアプリの中国登録者が200万人を超える　2025年末の2倍以上",
+   "summary": "Pony.aiは、ロボタクシーアプリ「PonyPilot」の中国での登録者数が12月28日時点で200万人を超えたと発表した。2025年末の2倍以上にあたる。トヨタのbZ4Xを使ったロボタクシーは広州で完全無人の商用運行に入っている。",
+   "source": "Stock Titan",
+   "sourceUrl": "https://www.stocktitan.net/news/PONY/pony-ai-inc-s-pony-pilot-tops-2-million-registered-users-in-13mruyb26dv7.html",
+   "meta": [
+    "登録者 200万人超（12/28時点）"
+   ]
+  },
+  {
+   "rank": 13,
+   "field": "ad",
+   "sec": "ADAS",
+   "badges": [
+    "us"
+   ],
+   "title": "テスラ、FSD v15.2.1を年内に配信へ　速度と駐車を改善、マレーシアにもFSD導入",
+   "summary": "テスラでFSDの開発を率いるフィル・ドゥアン氏は12月29日、速度と駐車を改善したFSD v15.2.1のモデルが完成し、年内にアーリーアクセスの利用者へ配信すると明らかにした。テスラ・マレーシアは12月30日、FSD（Supervised）V14を近く同国で提供すると発表した。いずれも運転者の監視が必要なレベル2の機能。",
+   "source": "Not a Tesla App",
+   "sourceUrl": "https://notateslaapp.com/news/5271/tesla-fsd-v1521-coming-before-new-year-with-speed-parking-improvements",
+   "meta": [
+    "v15.2.1 年内配信",
+    "マレーシア V14（サブスク）"
+   ]
+  },
+  {
+   "rank": 14,
+   "field": "AI",
+   "sec": "規制",
+   "badges": [
+    "us"
+   ],
+   "title": "米下院、大手テック5社のCEOを招きAI安全性の公聴会へ",
+   "summary": "米下院エネルギー・商業委員会は、大手テック企業5社のCEOが出席するAI安全性の公聴会を開く見通し。AIの安全性に加え、各社の市場支配力の拡大や、新たな規制を支持するかどうかを問うとみられる。開催日や出席者の名前は(要確認)。",
+   "source": "AI Affairs",
+   "sourceUrl": "https://www.aiaffairs.com/audio/2026-12-30/"
+  }
+ ],
+ "weekly": [
+  "日経平均は大納会で6万1060円、年間上げ幅は過去最大の1万720円",
+  "OpenAIが第4四半期の社内目標に届かず、AI投資の採算に疑問",
+  "Waymoがペンシルベニア州で無人運行の承認、東部へ拡大"
+ ]
+}
